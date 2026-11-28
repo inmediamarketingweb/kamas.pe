@@ -1,0 +1,100 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "camas",
+            "tamaño": "2 plazas",
+            "línea": "circulares",
+            "madera": "pino",
+            "nombre": "CAMA CIRCULAR 2 PLAZAS + CABECERA PEDESTAL CAPITONEADA - FUCSIA",
+            "fotos": "/assets/imagenes/productos/camas-box-tarimas/2-plazas/circulares/1/",
+            "precioRegular": 3899,
+            "precioNormal": 3399,
+            "precioVenta": 2999,
+            "stock": 15,
+            "sku": "K210MCTC10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "camas",
+                    "tamaño": "2 plazas",
+                    "línea": "circulares",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "piecera": "no",
+                    "colchón": "no",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "capitoneado"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "camas",
+            "tamaño": "2 plazas",
+            "línea": "circulares",
+            "madera": "pino",
+            "nombre": "CAMA CIRCULAR 2 PLAZAS + CABECERA PEDESTAL CAPITONEADA - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/camas-box-tarimas/2-plazas/circulares/2/",
+            "precioRegular": 3899,
+            "precioNormal": 3399,
+            "precioVenta": 2999,
+            "stock": 15,
+            "sku": "K210MCTC11",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "camas",
+                    "tamaño": "2 plazas",
+                    "línea": "circulares",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "piecera": "no",
+                    "colchón": "no",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "capitoneado"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "camas",
+            "tamaño": "2 plazas",
+            "línea": "circulares",
+            "madera": "pino",
+            "nombre": "CAMA CIRCULAR 2 PLAZAS + CABECERA PEDESTAL CAPITONEADA + 2 PUFF - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/camas-box-tarimas/2-plazas/circulares/3/",
+            "precioRegular": 4199,
+            "precioNormal": 3699,
+            "precioVenta": 3299,
+            "stock": 15,
+            "sku": "K210MCTC12",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "camas",
+                    "tamaño": "2 plazas",
+                    "línea": "circulares",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "piecera": "no",
+                    "colchón": "no",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "capitoneado"
+                }
+            ]
+        }
+    ]
+}
