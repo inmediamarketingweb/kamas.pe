@@ -1,0 +1,150 @@
+.envios-items{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.envios-item{
+    border: 1px solid var(--component);
+    overflow: hidden;
+    border-radius: 4px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 10px;
+
+    cursor: pointer;
+}
+
+.envios-item img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: flex;
+}
+
+.envios-tag-modal-container{
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    background: var(--body);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--component);
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    z-index: 102;
+}
+
+.envios-tag-banner-container{
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+
+.envios-tag-modal-button{
+    position: absolute;
+    top: 50%;
+    translate: 0 -50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-1);
+    width: 48px;
+    height: auto;
+    aspect-ratio: 1/1;
+    border-radius: 100%;
+    z-index: 1;
+
+    background: var(--component);
+    cursor: pointer;
+}
+
+.envios-tag-modal-button-1{
+    left: 10px;
+}
+
+.envios-tag-modal-button-2{
+    right: 10px;
+}
+
+.envios-tag-modal-banner{
+    display: flex;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.envios-tag-modal-list{
+    width: 100%;
+    height: 80px;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 5px;
+}
+
+.envios-tag-modal-list div{
+    cursor: pointer;
+
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.envios-thumb-video{
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.envios-tag-modal-list div img,
+.envios-thumb-video video{
+    width: 100%;
+    height: 80px;
+    border-radius: 8px;
+    display: flex;
+}
+
+.envios-tag-modal-list .envios-thumb-video video{
+    object-fit: cover;
+}
+
+.envios-thumb-video span{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    font-size: 40px;
+}
+
+.envios-tag-layer{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background: rgba(0 0 0 / 0.15);
+    transition: var(--t-200ms-linear);
+    backdrop-filter: blur(2px);
+
+    z-index: 101;
+
+    opacity: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+.envios-tag-layer.active{
+    opacity: 1;
+    pointer-events: unset;
+    user-select: unset;
+}
