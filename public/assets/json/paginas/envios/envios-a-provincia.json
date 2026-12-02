@@ -106,15 +106,70 @@
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/8/video/1.mp4"
                 },
                 {
-                    "departamento": "Puno",
-                    "provincia": "San Román",
-                    "distrito": "Juliaca",
+                    "departamento": "Ica",
+                    "provincia": "Chincha",
+                    "distrito": "Chincha alta",
                     "agencia": "Transportes Gil",
                     "fotos":[
                         "/assets/imagenes/paginas/envios/provincia/2025/abril/9/1.jpg",
                         "/assets/imagenes/paginas/envios/provincia/2025/abril/9/2.jpg"
                     ],
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "La Unión",
+                    "agencia": "Cavassa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Ancash",
+                    "provincia": "Huaraz",
+                    "distrito": "San Marcos",
+                    "agencia": "Julio César",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Talara",
+                    "distrito": "El Alto",
+                    "agencia": "Transportes Lamas",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Chocano cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/abril/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/14/video/1.mp4"
                 }
             ]
         }
