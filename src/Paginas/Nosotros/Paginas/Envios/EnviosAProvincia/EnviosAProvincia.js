@@ -1,40 +1,91 @@
-import { useEffect, useState } from 'react';
+import '../Envios.css';
+
 import { Helmet } from 'react-helmet';
+import { useState, useEffect, useCallback } from 'react';
 
-import '../EnviosALimaYCallao/EnviosALimaYCallao.css';
-
-function EnviosAProvincia(){
-    const [destinos, setDestinos] = useState([]);
-
+function EnviosAProvincia() {
+    const [envios, setEnvios] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState(null);
+    const [modalAbierto, setModalAbierto] = useState(false);
+    const [envioActivo, setEnvioActivo] = useState(null);
+    const [indiceMedia, setIndiceMedia] = useState(0);
     useEffect(() => {
-        fetch('/assets/json/paginas/envios/envios-a-lima-y-callao.json')
-        .then((response) => {
-            if (!response.ok) {
-                throw new Error('Error al obtener la información');
+        const cargarEnvios = async () => {
+            try {
+                const res = await fetch('/assets/json/paginas/envios/envios-a-provincia.json');
+                if (!res.ok) throw new Error(`Error HTTP: ${res.status}`);
+                const data = await res.json();
+
+                const lista = [];
+                (data.provincia || []).forEach((anioObj) => {
+                    Object.values(anioObj).forEach((items) => {
+                        (items || []).forEach((item) => {
+                            const fotos = (item.fotos || []).map((url) => ({
+                                tipo: 'imagen',
+                                src: url,
+                            }));
+
+                            const esVideo = item.ruta && /\.(mp4|webm|ogg|mov)$/i.test(item.ruta);
+                            const video = esVideo ? [{ tipo: 'video', src: item.ruta }] : [];
+                            const media = [...fotos, ...video];
+
+                            lista.push({ ...item, media, portada: media[0]?.src, portadaTipo: media[0]?.tipo, });
+                        });
+                    });
+                });
+
+                setEnvios(lista);
+            } catch (err) {
+                console.error('Error cargando envíos:', err);
+                setError(err.message);
+            } finally {
+                setLoading(false);
             }
-            return response.json();
-        })
-        .then((data) => setDestinos(data))
-        .catch((error) => console.error('Error fetching destinos JSON:', error));
+        };
+
+        cargarEnvios();
     }, []);
+
+    const abrirModal = (envio) => {
+        if (!envio.media?.length) return;
+        setEnvioActivo(envio);
+        setIndiceMedia(0);
+        setModalAbierto(true);
+        document.body.style.overflow = 'hidden';
+    };
+
+    const cerrarModal = useCallback(() => {
+        setModalAbierto(false);
+        setEnvioActivo(null);
+        setIndiceMedia(0);
+        document.body.style.overflow = '';
+    }, []);
+
+    const siguiente = useCallback(() => {
+        if (!envioActivo?.media?.length) return;
+        setIndiceMedia((i) => (i + 1) % envioActivo.media.length);
+    }, [envioActivo]);
+
+    const anterior = useCallback(() => {
+        if (!envioActivo?.media?.length) return;
+        setIndiceMedia(
+            (i) => (i - 1 + envioActivo.media.length) % envioActivo.media.length
+        );
+    }, [envioActivo]);
 
     useEffect(() => {
-        let script;
-        if (!document.getElementById('tiktok-embed-script')){
-            script = document.createElement('script');
-            script.id = 'tiktok-embed-script';
-            script.src = 'https://www.tiktok.com/embed.js';
-            script.async = true;
-            document.body.appendChild(script);
-        }
-        return () => {
-            if (script && document.getElementById('tiktok-embed-script')) {
-            document.body.removeChild(script);
-        }
+        if (!modalAbierto) return;
+        const onKey = (e) => {
+            if (e.key === 'Escape') cerrarModal();
+            if (e.key === 'ArrowRight') siguiente();
+            if (e.key === 'ArrowLeft') anterior();
         };
-    }, []);
+        window.addEventListener('keydown', onKey);
+        return () => window.removeEventListener('keydown', onKey);
+    }, [modalAbierto, cerrarModal, siguiente, anterior]);
 
-    return(
+    return (
         <>
             <Helmet>
                 <title>Envíos a provincia | Kamas</title>
@@ -42,50 +93,138 @@ function EnviosAProvincia(){
 
             <main>
                 <div className="block-container">
-                    <section className="block-content d-flex-column gap-20">
-                        <img className="page-banner-img" src="/assets/imagenes/paginas/envios/envios-a-provincia.jpg" alt="Envíos para Lima y Callao | Kamas"/>
+                    <section className="block-content">
+                        {loading && <p className="text">Cargando envíos...</p>}
 
-                        <div className="envios-page">
-                            <div className="d-flex-column gap-10">
-                                <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@kamas.pe/video/7643851361968278804" data-video-id="7643851361968278804">
-                                    <section>
-                                        <a target="_blank" rel="noreferrer" title="@kamas.pe" href="https://www.tiktok.com/@kamas.pe?refer=embed">@kamas.pe</a> ¡Duerme como un
-                                        <a title="king" target="_blank" rel="noreferrer" href="https://www.tiktok.com/tag/king?refer=embed">#king</a> ¡ 🤴👸 
-                                        <a title="dormitorio" target="_blank" rel="noreferrer" href="https://www.tiktok.com/tag/dormitorio?refer=embed">#dormitorio</a> 
-                                        3 PLAZAS <a title="kamas" target="_blank" rel="noreferrer" href="https://www.tiktok.com/tag/kamas?refer=embed">#KAMAS</a> 
-                                        <a target="_blank" rel="noreferrer" title="♬ sonido original - kamas" href="https://www.tiktok.com/music/sonido-original-7643851454415964935?refer=embed">♬ sonido original - kamas</a>
-                                    </section>
-                                </blockquote>
+                        {error && (
+                            <p className="text color-color-2">No se pudieron cargar los envíos: {error}</p>
+                        )}
 
-                                <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@kamas.pe/video/7656851390819503380" data-video-id="7656851390819503380">
-                                    <section>
-                                        <a target="_blank" title="@kamas.pe" rel="noreferrer" href="https://www.tiktok.com/@kamas.pe?refer=embed">@kamas.pe</a>
-                                        🛏️ Muchos tienen una cama de 3 plazas... pero muy pocos disfrutan una de 4 plazas. 😏 🔥 Dormitorio Kamas 4 Plazas a tan sololo S&#47;2,299 ✅ El dormitorio más grande del país 🎨 Más de 80 colores para elegir 🛋️ Amplia variedad de diseños de cabeceras 🚚 Envíos a nivel nacional 
-                                        <a title="dormitorio4plazas" target="_blank" rel="noreferrer" href="https://www.tiktok.com/tag/dormitorio4plazas?refer=embed">#Dormitorio4Plazas</a> 
-                                        <a title="cama4plazas" target="_blank" rel="noreferrer" href="https://www.tiktok.com/tag/cama4plazas?refer=embed">#cama4plazas</a> 
-                                        <a title="kamas" target="_blank" rel="noreferrer" href="https://www.tiktok.com/tag/kamas?refer=embed">#Kamas</a> 
-                                        <a target="_blank" title="♬ sonido original - kamas" rel="noreferrer" href="https://www.tiktok.com/music/sonido-original-7656851425600670485?refer=embed">♬ sonido original - kamas</a>
-                                    </section>
-                                </blockquote>
+                        {!loading && !error && envios.length === 0 && (
+                            <p className="text">No hay envíos disponibles.</p>
+                        )}
 
-                                <script async src="https://www.tiktok.com/embed.js"></script>
-                            </div>
+                        <div className="envios-items">
+                            {envios.map((envio, idx) => ( <div key={envio.id || `${envio.distrito}-${idx}`} className={`envios-item envios-item-${idx + 1}`} onClick={() => abrirModal(envio)} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && abrirModal(envio) }>
+                                    {envio.portada ? (
+                                        envio.portadaTipo === 'video' ? (
+                                            <video src={envio.portada} muted playsInline className="envios-item-portada"/>
+                                        ) : (
+                                            <img src={envio.portada} alt={`Envío a ${envio.distrito}`} />
+                                        )
+                                    ) : (
+                                        <div className="envios-item-sin-media" />
+                                    )}
 
-                            <div className="envios-page-destinos">
-                                {destinos.map((destino, idx) => (
-                                    <div key={idx} className="d-flex-column d-flex-center-center gap-10">
-                                        <div>
-                                            <img src={destino.imgOne} alt={`Imagen de ${destino.provincia} - 1`}/>
-                                            <img src={destino.imgTwo} alt={`Imagen de ${destino.provincia} - 2`}/>
-                                        </div>
-                                        <p className="text">{destino.provincia}</p>
+                                    <div className="d-flex-column d-flex-center-center">
+                                        <p className="title-outfit">{envio.distrito}</p>
+                                        <p className="text">{envio.departamento} - {envio.provincia}</p>
                                     </div>
-                                ))}
-                            </div>
+                                </div>
+                            ))}
                         </div>
                     </section>
                 </div>
             </main>
+
+            <div className={`envios-tag-layer ${modalAbierto && envioActivo ? 'active' : ''}`} onClick={() => modalAbierto && cerrarModal()}></div>
+
+            {modalAbierto && envioActivo && (
+                <div
+                    className="envios-tag-modal-container"
+                    onClick={cerrarModal}
+                >
+                    <div className="envios-tag-modal-inner d-flex-column gap-10" onClick={(e) => e.stopPropagation()}>
+                        <div className="d-flex-center-between">
+                            <div className="d-flex-center-left gap-10">
+                                <span className="material-symbols-outlined color-color-1">location_on</span>
+
+                                <div className="d-flex-column">
+                                    <p className="title color-color-1">{envioActivo.distrito}</p>
+                                    <div className="d-flex-center-left gap-5">
+                                        <p className="text">{envioActivo.departamento},</p>
+                                        <p className="text">{envioActivo.provincia}</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <span className="material-symbols-outlined color-color-2 cursor-pointer" onClick={cerrarModal} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && cerrarModal()}>close</span>
+                        </div>
+
+                        <div className="envios-tag-banner-container">
+                            {envioActivo.media[indiceMedia].tipo === 'video' ? (
+                                <video
+                                    src={envioActivo.media[indiceMedia].src}
+                                    className="envios-tag-modal-banner"
+                                    controls
+                                    autoPlay
+                                    playsInline
+                                />
+                            ) : (
+                                <img
+                                    src={envioActivo.media[indiceMedia].src}
+                                    className="envios-tag-modal-banner"
+                                    alt={`${envioActivo.distrito} - ${indiceMedia + 1}`}
+                                />
+                            )}
+
+                            {envioActivo.media.length > 1 && (
+                                <>
+                                    <span
+                                        className="material-symbols-outlined envios-tag-modal-button envios-tag-modal-button-1"
+                                        onClick={anterior}
+                                        role="button"
+                                        tabIndex={0}
+                                        onKeyDown={(e) =>
+                                            e.key === 'Enter' && anterior()
+                                        }
+                                    >
+                                        chevron_left
+                                    </span>
+                                    <span
+                                        className="material-symbols-outlined envios-tag-modal-button envios-tag-modal-button-2"
+                                        onClick={siguiente}
+                                        role="button"
+                                        tabIndex={0}
+                                        onKeyDown={(e) =>
+                                            e.key === 'Enter' && siguiente()
+                                        }
+                                    >
+                                        chevron_right
+                                    </span>
+                                </>
+                            )}
+                        </div>
+
+                        {/* Miniaturas (imágenes y video) */}
+                        <div className="envios-tag-modal-list">
+                            {envioActivo.media.map((m, i) => (
+                                <div
+                                    key={i}
+                                    className={`d-flex ${i === indiceMedia ? 'active' : ''}`}
+                                    onClick={() => setIndiceMedia(i)}
+                                    role="button"
+                                    tabIndex={0}
+                                    onKeyDown={(e) =>
+                                        e.key === 'Enter' && setIndiceMedia(i)
+                                    }
+                                >
+                                    {m.tipo === 'video' ? (
+                                        <div className="envios-thumb-video">
+                                            <video src={m.src} muted playsInline />
+                                            <span className="material-symbols-outlined envios-thumb-play">
+                                                play_circle
+                                            </span>
+                                        </div>
+                                    ) : (
+                                        <img src={m.src} alt={`Miniatura ${i + 1}`} />
+                                    )}
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            )}
         </>
     );
 }
