@@ -131,7 +131,7 @@
                     "departamento": "Ancash",
                     "provincia": "Huaraz",
                     "distrito": "San Marcos",
-                    "agencia": "Julio César",
+                    "agencia": "Transportes Julio César",
                     "fotos":[
                         "/assets/imagenes/paginas/envios/provincia/2025/abril/11/1.jpg",
                         "/assets/imagenes/paginas/envios/provincia/2025/abril/11/2.jpg"
@@ -357,6 +357,239 @@
                         "/assets/imagenes/paginas/envios/provincia/2025/agosto/10/2.jpg"
                     ],
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "Puno",
+                    "distrito": "Puno",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Huanuco",
+                    "provincia": "2 de mayo",
+                    "distrito": "La Unión",
+                    "agencia": "Armonía Express Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Ica",
+                    "distrito": "Ica",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Ica",
+                    "distrito": "Ica",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Huaraz",
+                    "distrito": "Huaraz",
+                    "agencia": "Transportes Julio César",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Chanchamayo",
+                    "distrito": "Pichanaki",
+                    "agencia": "Transportes Cobaldi",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/8/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "San Martín",
+                    "distrito": "Tarapoto",
+                    "agencia": "Ñoño cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Cañete",
+                    "distrito": "San Vicente de Cañete",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Transamazonica",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Casma",
+                    "distrito": "Casma",
+                    "agencia": "Chimbote express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Sullana",
+                    "distrito": "Sullana",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/15/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/15/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/15/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Pasco",
+                    "distrito": "Cerro de pasco",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/16/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/16/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/16/video/1.mp4"
+                },
+                {
+                    "departamento": "Lima",
+                    "provincia": "Cañete",
+                    "distrito": "Mala",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/17/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/17/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/17/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Pasco",
+                    "distrito": "Chaupimarca",
+                    "agencia": "Viajes del Perú",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/18/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/18/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/18/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/19/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/19/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/19/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Nazca",
+                    "distrito": "Nazca",
+                    "agencia": "Transportes Estela del Sur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/20/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/20/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/20/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/21/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/21/2.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/21/3.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/21/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/22/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/22/2.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/diciembre/22/3.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/22/video/1.mp4"
                 }
             ]
         }
