@@ -247,6 +247,116 @@
                         "/assets/imagenes/paginas/envios/provincia/2025/abril/21/2.jpg"
                     ],
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2025/abril/21/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Canchis",
+                    "distrito": "Sicuani",
+                    "agencia": "Chankas cargueros",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Grupo Alcimar",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Huancavelica",
+                    "provincia": "Huancavelica",
+                    "distrito": "Huancavelica",
+                    "agencia": "Espinoza",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Caylloma",
+                    "distrito": "Majes Pedregal",
+                    "agencia": "Transportes Transmotar",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/7/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "San Martín",
+                    "distrito": "Moyobamba",
+                    "agencia": "Apolo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/8/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "Mariscal Cáceres",
+                    "distrito": "Juanjui",
+                    "agencia": "Romero Cargo Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "La Convención",
+                    "distrito": "Pichari",
+                    "agencia": "",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/agosto/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/agosto/10/video/1.mp4"
                 }
             ]
         }
