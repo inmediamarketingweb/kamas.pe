@@ -1426,6 +1426,193 @@
                         "/assets/imagenes/paginas/envios/provincia/2025/noviembre/20/2.jpg"
                     ],
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2025/noviembre/20/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Talara",
+                    "distrito": "Mancora",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Transamazonica",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Espinar",
+                    "distrito": "Espinar",
+                    "agencia": "Expreso Alfredito",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Sullana",
+                    "distrito": "Sullana",
+                    "agencia": "Cavassa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Nazca",
+                    "distrito": "Nazca",
+                    "agencia": "Transportes Estela del Sur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/8/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Virú",
+                    "distrito": "Virú",
+                    "agencia": "El Santeñito",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Ayacucho",
+                    "provincia": "Paucar del Sara Sara",
+                    "distrito": "Paucar del Sara Sara",
+                    "agencia": "Vía Sac",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "Puno",
+                    "distrito": "Puno",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Lima",
+                    "provincia": "Huaura",
+                    "distrito": "Huaura",
+                    "agencia": "Expreso Lobato",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Satipo",
+                    "distrito": "Pangoa",
+                    "agencia": "Expreso Lobato",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Arequipa",
+                    "distrito": "Arequipa",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Carrasos",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/15/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/15/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/15/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Ascope",
+                    "distrito": "Paijan",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/16/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/16/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/16/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/17/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/17/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/17/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/18/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/octubre/18/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/18/video/1.mp4"
                 }
             ]
         }
