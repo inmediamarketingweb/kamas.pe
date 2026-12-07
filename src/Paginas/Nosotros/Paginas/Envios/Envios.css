@@ -5,7 +5,7 @@
 }
 
 .envios-item{
-    border: 1px solid var(--component);
+    border: 2px solid var(--component);
     overflow: hidden;
     border-radius: 4px;
 
@@ -32,7 +32,9 @@
     background: var(--body);
     padding: 20px;
     border-radius: 10px;
-    border: 1px solid var(--component);
+    border: 2px solid var(--component);
+
+    width: auto;
 
     display: flex;
     flex-direction: column;
@@ -84,7 +86,7 @@
 
 .envios-tag-modal-list{
     width: 100%;
-    height: 80px;
+    height: auto;
     display: grid;
     grid-template-columns: repeat(8, 1fr);
     gap: 5px;
@@ -102,7 +104,7 @@
     position: relative;
     display: flex;
     width: 100%;
-    height: 100%;
+    height: 80px;
 }
 
 .envios-tag-modal-list div img,
@@ -243,6 +245,42 @@
 
 .env-prov-filter-button.active p{
     color: var(--white);
+}
+
+.envios-items-lima .envios-item video{
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.envios-tag-modal-banner-video{
+    width: 100%;
+    border-radius: 25px;
+
+    object-fit: contain !important;
+}
+
+.envios-thumb-play{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: auto;
+    aspect-ratio: 1/1;
+    font-size: 24px !important;
+
+    border-radius: 100%;
+
+    background: var(--color-1);
+    color: var(--white);
+}
+
+.envios-thumb-video-lima video{
+    width: 80px !important;
+    height: auto !important;
+    object-fit: contain !important;
 }
 
 @media screen and (max-width: 800px){
