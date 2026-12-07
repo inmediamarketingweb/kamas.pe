@@ -148,3 +148,126 @@
     pointer-events: unset;
     user-select: unset;
 }
+
+.env-prov-search-bar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    position: relative;
+}
+
+.env-prov-search-bar input{
+    width: 400px;
+    height: 44px;
+    padding: 0 12px;
+    border-radius: 25px;
+    outline: 0;
+    border: 2px solid var(--component);
+}
+
+.env-prov-search-bar button{
+    padding: 0 !important;
+    width: 44px !important;
+    height: auto;
+    aspect-ratio: 1/1 !important;
+    border-radius: 25px;
+}
+
+.env-prov-search-bar-results{
+    position: absolute;
+    left: 0;
+    top: calc(100% + 10px);
+
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+
+    background: var(--body);
+    border: 1px solid var(--color-1);
+    overflow: hidden;
+    overflow-y: scroll;
+    border-radius: 10px 5px 5px 10px;
+
+    z-index: 10;
+}
+
+.env-prov-search-bar-results::-webkit-scrollbar{
+    width: 5px;
+}
+
+.env-prov-search-bar-results::-webkit-scrollbar-thumb{
+    background: var(--color-1);
+    border-radius: 10px;
+}
+
+.env-prov-search-bar-results li{
+    padding: 10px;
+
+    cursor: pointer;
+    transition: var(--t-200ms-linear);
+}
+
+.env-prov-search-bar-results li:hover{
+    background: var(--component);
+}
+
+.env-prov-filters{
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.env-prov-filter-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 6px 14px;
+    border-radius: 25px;
+    background: var(--component);
+}
+
+.env-prov-filter-button.active{
+    background: var(--color-1);
+}
+
+.env-prov-filter-button p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.env-prov-filter-button.active p{
+    color: var(--white);
+}
+
+@media screen and (max-width: 800px){
+    .envios-items{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px){
+    .envios-items{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .env-prov-search-bar-container{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .env-prov-search-bar{
+        width: 100%;
+        display: grid !important;
+        grid-template-columns: 1fr auto !important;
+    }
+
+    .env-prov-search-bar input{
+        width: 100%;
+    }
+}

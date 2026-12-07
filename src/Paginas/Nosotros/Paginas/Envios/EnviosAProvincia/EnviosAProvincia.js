@@ -1,7 +1,9 @@
 import '../Envios.css';
 
 import { Helmet } from 'react-helmet';
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
+
+const normalizar = (str = '') => str.toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 
 function EnviosAProvincia() {
     const [envios, setEnvios] = useState([]);
@@ -10,6 +12,11 @@ function EnviosAProvincia() {
     const [modalAbierto, setModalAbierto] = useState(false);
     const [envioActivo, setEnvioActivo] = useState(null);
     const [indiceMedia, setIndiceMedia] = useState(0);
+    const [busqueda, setBusqueda] = useState('');
+    const [anioActivo, setAnioActivo] = useState('todos');
+    const [mostrarResultados, setMostrarResultados] = useState(false);
+    const searchRef = useRef(null);
+
     useEffect(() => {
         const cargarEnvios = async () => {
             try {
@@ -19,7 +26,7 @@ function EnviosAProvincia() {
 
                 const lista = [];
                 (data.provincia || []).forEach((anioObj) => {
-                    Object.values(anioObj).forEach((items) => {
+                    Object.entries(anioObj).forEach(([anio, items]) => {
                         (items || []).forEach((item) => {
                             const fotos = (item.fotos || []).map((url) => ({
                                 tipo: 'imagen',
@@ -30,7 +37,13 @@ function EnviosAProvincia() {
                             const video = esVideo ? [{ tipo: 'video', src: item.ruta }] : [];
                             const media = [...fotos, ...video];
 
-                            lista.push({ ...item, media, portada: media[0]?.src, portadaTipo: media[0]?.tipo, });
+                            lista.push({
+                                ...item,
+                                anio, // guardamos el año para filtrar
+                                media,
+                                portada: media[0]?.src,
+                                portadaTipo: media[0]?.tipo,
+                            });
                         });
                     });
                 });
@@ -47,11 +60,75 @@ function EnviosAProvincia() {
         cargarEnvios();
     }, []);
 
+    // ---- Filtrado combinado (texto + año) para el grid principal ----
+    const enviosFiltrados = useMemo(() => {
+        const q = normalizar(busqueda);
+
+        return envios.filter((envio) => {
+            const coincideAnio =
+                anioActivo === 'todos' || envio.anio === anioActivo;
+
+            if (!coincideAnio) return false;
+            if (!q) return true;
+
+            const distrito = normalizar(envio.distrito);
+            const provincia = normalizar(envio.provincia);
+            const departamento = normalizar(envio.departamento);
+
+            return (
+                distrito.includes(q) ||
+                provincia.includes(q) ||
+                departamento.includes(q)
+            );
+        });
+    }, [envios, busqueda, anioActivo]);
+
+    // ---- Resultados agrupados (únicos) para el dropdown ----
+    const resultadosDropdown = useMemo(() => {
+        const q = normalizar(busqueda);
+        if (!q) return [];
+
+        // Filtramos por texto y año (reutilizamos lógica)
+        const filtrados = envios.filter((envio) => {
+            const coincideAnio = anioActivo === 'todos' || envio.anio === anioActivo;
+            if (!coincideAnio) return false;
+
+            return (
+                normalizar(envio.distrito).includes(q) ||
+                normalizar(envio.provincia).includes(q) ||
+                normalizar(envio.departamento).includes(q)
+            );
+        });
+
+        // Agrupamos por combinación única departamento|provincia|distrito
+        const unicos = new Map();
+        filtrados.forEach((envio) => {
+            const key = `${envio.departamento}|${envio.provincia}|${envio.distrito}`;
+            if (!unicos.has(key)) {
+                unicos.set(key, envio); // guardamos el primero que aparezca
+            }
+        });
+
+        return Array.from(unicos.values());
+    }, [envios, busqueda, anioActivo]);
+
+    // ---- Cerrar dropdown al hacer clic fuera ----
+    useEffect(() => {
+        const onDocClick = (e) => {
+            if (searchRef.current && !searchRef.current.contains(e.target)) {
+                setMostrarResultados(false);
+            }
+        };
+        document.addEventListener('mousedown', onDocClick);
+        return () => document.removeEventListener('mousedown', onDocClick);
+    }, []);
+
     const abrirModal = (envio) => {
         if (!envio.media?.length) return;
         setEnvioActivo(envio);
         setIndiceMedia(0);
         setModalAbierto(true);
+        setMostrarResultados(false);
         document.body.style.overflow = 'hidden';
     };
 
@@ -91,7 +168,76 @@ function EnviosAProvincia() {
                 <title>Envíos a provincia | Kamas</title>
             </Helmet>
 
-            <main>
+            <main className='d-flex-column gap-20'>
+                <div className='block-container'>
+                    <section className='block-content'>
+                        <div className='d-flex-center-between env-prov-search-bar-container'>
+                            <div className='env-prov-search-bar' ref={searchRef}>
+                                <input
+                                    type='text'
+                                    placeholder='Buscar por distrito, provincia o departamento'
+                                    value={busqueda}
+                                    onChange={(e) => {
+                                        setBusqueda(e.target.value);
+                                        setMostrarResultados(true);
+                                    }}
+                                    onFocus={() => setMostrarResultados(true)}
+                                />
+
+                                <button
+                                    type='button'
+                                    className='button-link button-link-2'
+                                    onClick={() => setMostrarResultados(true)}
+                                >
+                                    <span className="material-symbols-outlined">search</span>
+                                </button>
+
+                                {/* Resultados del dropdown (AGRUPADOS) */}
+                                {mostrarResultados && busqueda.trim() !== '' && (
+                                    <ul className='env-prov-search-bar-results'>
+                                        {resultadosDropdown.length === 0 && (
+                                            <li className='d-flex-column'>
+                                                <p className='text italic'>
+                                                    No se encontraron resultados
+                                                </p>
+                                            </li>
+                                        )}
+
+                                        {resultadosDropdown.slice(0, 10).map((envio, idx) => (
+                                            <li
+                                                key={`${envio.departamento}-${envio.provincia}-${envio.distrito}-${idx}`}
+                                                className='d-flex-column cursor-pointer'
+                                                onClick={() => abrirModal(envio)}
+                                                role='button'
+                                                tabIndex={0}
+                                                onKeyDown={(e) =>
+                                                    e.key === 'Enter' && abrirModal(envio)
+                                                }
+                                            >
+                                                <p className='text font-bold'>{envio.distrito}</p>
+                                                <div className='d-flex-center-left gap-5'>
+                                                    <p className='text italic'>{envio.departamento},</p>
+                                                    <p className='text italic'>{envio.provincia}</p>
+                                                </div>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                )}
+                            </div>
+
+                            <ul className='env-prov-filters margin-left'>
+                                {['todos', '2024', '2025', '2026'].map((anio) => (
+                                    <li key={anio}>
+                                        <button type='button' className={`env-prov-filter-button env-prov-filter-button-1 ${ anioActivo === anio ? 'active' : '' }`} onClick={() => setAnioActivo(anio)} >
+                                            <p className='env-prov-filter-button-text'>{anio === 'todos' ? 'Todos' : anio}</p>
+                                        </button>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
                 <div className="block-container">
                     <section className="block-content">
                         {loading && <p className="text">Cargando envíos...</p>}
@@ -100,15 +246,16 @@ function EnviosAProvincia() {
                             <p className="text color-color-2">No se pudieron cargar los envíos: {error}</p>
                         )}
 
-                        {!loading && !error && envios.length === 0 && (
+                        {!loading && !error && enviosFiltrados.length === 0 && (
                             <p className="text">No hay envíos disponibles.</p>
                         )}
 
                         <div className="envios-items">
-                            {envios.map((envio, idx) => ( <div key={envio.id || `${envio.distrito}-${idx}`} className={`envios-item envios-item-${idx + 1}`} onClick={() => abrirModal(envio)} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && abrirModal(envio) }>
+                            {enviosFiltrados.map((envio, idx) => (
+                                <div key={envio.id || `${envio.distrito}-${envio.anio}-${idx}`} className={`envios-item envios-item-${idx + 1}`} onClick={() => abrirModal(envio)} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && abrirModal(envio) } >
                                     {envio.portada ? (
                                         envio.portadaTipo === 'video' ? (
-                                            <video src={envio.portada} muted playsInline className="envios-item-portada"/>
+                                            <video src={envio.portada} muted playsInline className="envios-item-portada" />
                                         ) : (
                                             <img src={envio.portada} alt={`Envío a ${envio.distrito}`} />
                                         )
@@ -117,8 +264,8 @@ function EnviosAProvincia() {
                                     )}
 
                                     <div className="d-flex-column d-flex-center-center">
-                                        <p className="title-outfit">{envio.distrito}</p>
                                         <p className="text">{envio.departamento} - {envio.provincia}</p>
+                                        <p className="title-outfit">{envio.distrito}</p>
                                     </div>
                                 </div>
                             ))}
@@ -127,14 +274,11 @@ function EnviosAProvincia() {
                 </div>
             </main>
 
-            <div className={`envios-tag-layer ${modalAbierto && envioActivo ? 'active' : ''}`} onClick={() => modalAbierto && cerrarModal()}></div>
+            <div className={`envios-tag-layer ${ modalAbierto && envioActivo ? 'active' : '' }`} onClick={() => modalAbierto && cerrarModal()} ></div>
 
             {modalAbierto && envioActivo && (
-                <div
-                    className="envios-tag-modal-container"
-                    onClick={cerrarModal}
-                >
-                    <div className="envios-tag-modal-inner d-flex-column gap-10" onClick={(e) => e.stopPropagation()}>
+                <div className="envios-tag-modal-container" onClick={cerrarModal}>
+                    <div className="envios-tag-modal-inner d-flex-column gap-10" onClick={(e) => e.stopPropagation()} >
                         <div className="d-flex-center-between">
                             <div className="d-flex-center-left gap-10">
                                 <span className="material-symbols-outlined color-color-1">location_on</span>
@@ -148,55 +292,39 @@ function EnviosAProvincia() {
                                 </div>
                             </div>
 
-                            <span className="material-symbols-outlined color-color-2 cursor-pointer" onClick={cerrarModal} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && cerrarModal()}>close</span>
+                            <span className="material-symbols-outlined color-color-2 cursor-pointer"
+                                onClick={cerrarModal}
+                                role="button"
+                                tabIndex={0}
+                                onKeyDown={(e) => e.key === 'Enter' && cerrarModal()}
+                            >close</span>
                         </div>
 
                         <div className="envios-tag-banner-container">
                             {envioActivo.media[indiceMedia].tipo === 'video' ? (
-                                <video
-                                    src={envioActivo.media[indiceMedia].src}
-                                    className="envios-tag-modal-banner"
-                                    controls
-                                    autoPlay
-                                    playsInline
-                                />
+                                <video src={envioActivo.media[indiceMedia].src} className="envios-tag-modal-banner" controls autoPlay playsInline />
                             ) : (
-                                <img
-                                    src={envioActivo.media[indiceMedia].src}
-                                    className="envios-tag-modal-banner"
-                                    alt={`${envioActivo.distrito} - ${indiceMedia + 1}`}
-                                />
+                                <img src={envioActivo.media[indiceMedia].src} className="envios-tag-modal-banner" alt={`${envioActivo.distrito} - ${indiceMedia + 1}`} />
                             )}
 
                             {envioActivo.media.length > 1 && (
                                 <>
-                                    <span
-                                        className="material-symbols-outlined envios-tag-modal-button envios-tag-modal-button-1"
+                                    <span className="material-symbols-outlined envios-tag-modal-button envios-tag-modal-button-1"
                                         onClick={anterior}
                                         role="button"
                                         tabIndex={0}
-                                        onKeyDown={(e) =>
-                                            e.key === 'Enter' && anterior()
-                                        }
-                                    >
-                                        chevron_left
-                                    </span>
-                                    <span
-                                        className="material-symbols-outlined envios-tag-modal-button envios-tag-modal-button-2"
+                                        onKeyDown={(e) => e.key === 'Enter' && anterior()}
+                                    >chevron_left</span>
+                                    <span className="material-symbols-outlined envios-tag-modal-button envios-tag-modal-button-2"
                                         onClick={siguiente}
                                         role="button"
                                         tabIndex={0}
-                                        onKeyDown={(e) =>
-                                            e.key === 'Enter' && siguiente()
-                                        }
-                                    >
-                                        chevron_right
-                                    </span>
+                                        onKeyDown={(e) => e.key === 'Enter' && siguiente()}
+                                    >chevron_right</span>
                                 </>
                             )}
                         </div>
 
-                        {/* Miniaturas (imágenes y video) */}
                         <div className="envios-tag-modal-list">
                             {envioActivo.media.map((m, i) => (
                                 <div
@@ -205,16 +333,12 @@ function EnviosAProvincia() {
                                     onClick={() => setIndiceMedia(i)}
                                     role="button"
                                     tabIndex={0}
-                                    onKeyDown={(e) =>
-                                        e.key === 'Enter' && setIndiceMedia(i)
-                                    }
+                                    onKeyDown={(e) => e.key === 'Enter' && setIndiceMedia(i)}
                                 >
                                     {m.tipo === 'video' ? (
                                         <div className="envios-thumb-video">
                                             <video src={m.src} muted playsInline />
-                                            <span className="material-symbols-outlined envios-thumb-play">
-                                                play_circle
-                                            </span>
+                                            <span className="material-symbols-outlined envios-thumb-play">play_circle</span>
                                         </div>
                                     ) : (
                                         <img src={m.src} alt={`Miniatura ${i + 1}`} />
