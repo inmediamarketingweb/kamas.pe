@@ -197,7 +197,7 @@
                     "departamento": "Moquegua",
                     "provincia": "Ilo",
                     "distrito": "Ilo",
-                    "agencia": "Jatsa cargo",
+                    "agencia": "Jacsa cargo",
                     "fotos":[
                         "/assets/imagenes/paginas/envios/provincia/2025/abril/17/1.jpg",
                         "/assets/imagenes/paginas/envios/provincia/2025/abril/17/2.jpg"
@@ -370,7 +370,7 @@
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2025/diciembre/1/video/1.mp4"
                 },
                 {
-                    "departamento": "Huanuco",
+                    "departamento": "Huánuco",
                     "provincia": "2 de mayo",
                     "distrito": "La Unión",
                     "agencia": "Armonía Express Cargo",
@@ -1613,6 +1613,1891 @@
                         "/assets/imagenes/paginas/envios/provincia/2025/octubre/18/2.jpg"
                     ],
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2025/octubre/18/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Chincha",
+                    "distrito": "Chincha alta",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Carrasos",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "Tambogrande",
+                    "agencia": "Cavassa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "Tambogrande",
+                    "agencia": "Cavassa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Padre abad",
+                    "distrito": "Padre abad",
+                    "agencia": "Chocano cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "La Convención",
+                    "distrito": "Pichari",
+                    "agencia": "Transportes Lucerito Vraem",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/8/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "San Martín",
+                    "distrito": "Tarapoto",
+                    "agencia": "Turismo Huamanga",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "La Convención",
+                    "distrito": "Santa Ana",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Satipo",
+                    "distrito": "Satipo",
+                    "agencia": "Multiservicios Perené",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Carrasos",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Villa Rica",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Camaná",
+                    "distrito": "La Planchada",
+                    "agencia": "Comite 4",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Paita",
+                    "distrito": "Paita",
+                    "agencia": "Cavassa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/15/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/15/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/15/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/17/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/17/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/17/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Gilgal Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/18/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/18/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/18/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Gilgal Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/19/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2025/septiembre/19/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2025/septiembre/19/video/1.mp4"
+                }
+            ]
+        },
+        {
+            "2026":[
+                {
+                    "departamento": "San Martín",
+                    "provincia": "Rioja",
+                    "distrito": "Nueva Cajamarca",
+                    "agencia": "Transportes Huamanga",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Alto amazonas",
+                    "distrito": "Yurimaguas",
+                    "agencia": "Transportes DS Oriente Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Celendín",
+                    "distrito": "Celendín",
+                    "agencia": "Transportes Catrina Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Ancash",
+                    "provincia": "Casma",
+                    "distrito": "Casma",
+                    "agencia": "Transportes e inversiones Corcino",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Hualgayoc",
+                    "distrito": "Bambamarca",
+                    "agencia": "Turismo Dias",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Jaén",
+                    "distrito": "Jaén",
+                    "agencia": "Expresso Grael",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Caylloma",
+                    "distrito": "El Pedregal",
+                    "agencia": "Comite 4",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Tacna",
+                    "provincia": "Tacna",
+                    "distrito": "Tacna",
+                    "agencia": "Expresso Grael",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Callería",
+                    "agencia": "Transportes Rios Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Callería",
+                    "agencia": "Transportes Transmotar",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Transamazonica",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/abril/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/abril/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Grupo Alcimar",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/agosto/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/agosto/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/agosto/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Huancayo",
+                    "distrito": "Huancayo",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Transamazonica",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Tumbes",
+                    "provincia": "Zarumilla",
+                    "distrito": "Aguas verdes",
+                    "agencia": "Transportes Corones Tumbes",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Pisco",
+                    "distrito": "Pisco",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "Chucuito",
+                    "distrito": "Desagüadero",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "Piura",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Arequipa",
+                    "distrito": "Cerro Colorado",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/12/video/1.mp4"
+                }, 
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Camaná",
+                    "distrito": "Camaná",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/15/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/15/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/15/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Huaraz",
+                    "distrito": "Huaraz",
+                    "agencia": "Corporación Vectocilla Perú",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/16/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/16/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/16/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Nazca",
+                    "distrito": "Nazca",
+                    "agencia": "Transportes Estela del Sur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/17/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/17/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/17/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "San Martín",
+                    "distrito": "Tarapoto",
+                    "agencia": "Grupo Alcimar",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/18/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/18/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/18/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Canchis",
+                    "distrito": "Sicuani",
+                    "agencia": "Chankas cargueros",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/19/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/19/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/19/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/20/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/20/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/20/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/21/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/21/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/21/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/22/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/22/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/22/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Huancayo",
+                    "distrito": "Huancayo",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/23/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/23/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/23/video/1.mp4"
+                },
+                {
+                    "departamento": "Tumbes",
+                    "provincia": "Tumbes",
+                    "distrito": "Tumbes",
+                    "agencia": "Emtrafesa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/24/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/enero/24/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/enero/24/video/1.mp4"
+                },
+                {
+                    "departamento": "Huancavelica",
+                    "provincia": "Acobamba",
+                    "distrito": "Acobamba",
+                    "agencia": "Espinoza",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Pisco",
+                    "distrito": "Pisco",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Leoncio Prado",
+                    "distrito": "Tingo María",
+                    "agencia": "Carhuamayo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Talara",
+                    "distrito": "Pariñas",
+                    "agencia": "Transportes Lamas",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Satipo",
+                    "distrito": "Pangoa",
+                    "agencia": "Expreso Lobato",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Ciudad Constitución",
+                    "agencia": "Expreso Lobato",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Chincha",
+                    "distrito": "Chincha alta",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Huánuco",
+                    "distrito": "Huánuco",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Mauri Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Espinar",
+                    "distrito": "Espinar",
+                    "agencia": "Expreso Alfredito",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/febrero/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/febrero/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Las Piedras",
+                    "agencia": "Transportes Jara",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Arequipa",
+                    "distrito": "Arequipa",
+                    "agencia": "Quechua Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Amazonas",
+                    "provincia": "Chachapoyas",
+                    "distrito": "Chachapoyas",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Ayacucho",
+                    "provincia": "Huanta",
+                    "distrito": "Huanta",
+                    "agencia": "Espinoza",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Pasco",
+                    "distrito": "Cerro de pasco",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Pasco",
+                    "distrito": "Chaupimarca",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/6/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Trujillo",
+                    "distrito": "Trujillo",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "La Convención",
+                    "distrito": "Pichari",
+                    "agencia": "Transportes Lucerito Vraem",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "La Convención",
+                    "distrito": "Kimbiri",
+                    "agencia": "Quisnavar SAC",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Victoria del Oriente",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Chincha alta",
+                    "distrito": "Chincha",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Huaraz",
+                    "distrito": "Huaraz",
+                    "agencia": "Transportes Julio César",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "Puno",
+                    "distrito": "Puno",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Lima",
+                    "provincia": "Barranca",
+                    "distrito": "Barranca",
+                    "agencia": "Expresso Señor de Luren",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/julio/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/julio/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Lima",
+                    "provincia": "Cañete",
+                    "distrito": "Nuevo Imperial",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Chumbivilcas",
+                    "distrito": "Llusco",
+                    "agencia": "Quechua Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Huaraz",
+                    "distrito": "Huaraz",
+                    "agencia": "Transportes Julio César",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/3/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Trujillo",
+                    "distrito": "Trujillo",
+                    "agencia": "Tunesa Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/4/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Sánchez Carrión",
+                    "distrito": "Huamachuco",
+                    "agencia": "Tunesa Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/5/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Virú",
+                    "distrito": "Chao",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Celendín",
+                    "distrito": "Celendín",
+                    "agencia": "Unión Logistic",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Huancayo",
+                    "distrito": "Huancayo",
+                    "agencia": "Transportes José Angel",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Abancay",
+                    "distrito": "Abancay",
+                    "agencia": "Transportes Guizado",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/junio/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/junio/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Huánuco",
+                    "distrito": "Huánuco",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Huascar Cargo Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Victoria del Oriente",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Ayacucho",
+                    "provincia": "Huamanga",
+                    "distrito": "Ayacucho",
+                    "agencia": "Espinoza",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Transamazonica",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Camaná",
+                    "distrito": "Camaná",
+                    "agencia": "Comite 4",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Leoncio Prado",
+                    "distrito": "Tingo María",
+                    "agencia": "Carguamayo Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/8/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Sánchez Carrión",
+                    "distrito": "Huamachuco",
+                    "agencia": "Tunesa Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajabamba",
+                    "distrito": "Cajabamba",
+                    "agencia": "Tunesa Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Padre abad",
+                    "distrito": "Neshuya",
+                    "agencia": "Transportes Jara",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Oxapampa",
+                    "distrito": "Oxapampa",
+                    "agencia": "Transportes Panduro",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Huánuco",
+                    "distrito": "Huánuco",
+                    "agencia": "Corporación Vectocilla Perú",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "Piura",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Huancayo",
+                    "distrito": "Huancayo",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/15/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/15/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/15/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "Rioja",
+                    "distrito": "Nueva Cajamarca",
+                    "agencia": "Expreso Turismo Huamanga",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/16/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/16/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/16/video/1.mp4"
+                },
+                {
+                    "departamento": "Lima",
+                    "provincia": "Huaura",
+                    "distrito": "Huacho",
+                    "agencia": "Transportes Huracán",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/17/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/17/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/17/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "San Martín",
+                    "distrito": "Tarapoto",
+                    "agencia": "Victoria del Oriente",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/18/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/marzo/18/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/marzo/18/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Abancay",
+                    "distrito": "Abancay",
+                    "agencia": "Transportes Guizado",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Leoncio Prado",
+                    "distrito": "Tingo María",
+                    "agencia": "Carguamayo Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "Piura",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Amazonas",
+                    "provincia": "Utcubamba",
+                    "distrito": "Bagua grande",
+                    "agencia": "Divino Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Andahuaylas",
+                    "distrito": "Andahuaylas",
+                    "agencia": "Transportes Guizado",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Abancay",
+                    "distrito": "Abancay",
+                    "agencia": "Transportes Guizado",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Mazuko",
+                    "agencia": "Expresso Grael",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Huaraz",
+                    "distrito": "Huaraz",
+                    "agencia": "Transportes Julio César",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/9/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Sánchez Carrión",
+                    "distrito": "Huamachuco",
+                    "agencia": "Treco World Logistic",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Grupo Tacca Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/11/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Sánchez Carrión",
+                    "distrito": "Huamachuco",
+                    "agencia": "Transportes José Angel",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/mayo/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/mayo/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Transportes Jara",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Pasco",
+                    "provincia": "Cerro de pasco",
+                    "distrito": "Cerro de pasco",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Mazuko",
+                    "agencia": "Expresso Grael",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Cusco",
+                    "distrito": "Huancaro",
+                    "agencia": "Chankas cargueros",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Satipo",
+                    "distrito": "Pangoa",
+                    "agencia": "Paolo Diego",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Cusco",
+                    "distrito": "Cusco",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Tacna",
+                    "provincia": "Tacna",
+                    "distrito": "Tacna",
+                    "agencia": "Todo Cargo EIRL",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "La Convención",
+                    "distrito": "Santa Ana",
+                    "agencia": "Transportes Transquilla",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Transamazonica",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Leoncio Prado",
+                    "distrito": "Rupa Rupa",
+                    "agencia": "Cajitas Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Huancayo",
+                    "distrito": "Huancayo",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Islay",
+                    "distrito": "Punta de Bombon",
+                    "agencia": "Flores Hermanos",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Cotabambas",
+                    "distrito": "Challhuahuacho",
+                    "agencia": "Quechua Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Tumbes",
+                    "provincia": "Tumbes",
+                    "distrito": "Tumbes",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Ica",
+                    "distrito": "Ica",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/15/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/15/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/15/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "Lampa",
+                    "distrito": "Pucará",
+                    "agencia": "Emtrafesa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/16/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/16/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/16/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Camaná",
+                    "distrito": "Camaná",
+                    "agencia": "Comite 4",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/17/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/17/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/17/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Expreso Nororiente Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/18/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/18/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/18/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/19/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/19/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/19/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Caylloma",
+                    "distrito": "Majes",
+                    "agencia": "Transportes Transmotar",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/20/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/20/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/20/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Chota",
+                    "distrito": "Chota",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/21/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/21/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/21/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Ica",
+                    "distrito": "Ica",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/22/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/22/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/22/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Pucallpa",
+                    "agencia": "Grupo Alcimar",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/23/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/23/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/23/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Cusco",
+                    "distrito": "Huancaro",
+                    "agencia": "Chankas cargueros",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/24/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/24/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/24/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/25/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/25/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/25/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Andahuaylas",
+                    "distrito": "Andahuaylas",
+                    "agencia": "Transportes Guizado",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "Tambogrande",
+                    "agencia": "Cavassa",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Transportes Jara",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/7/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Sánchez Carrión",
+                    "distrito": "Huamachuco",
+                    "agencia": "Tunesa Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Satipo",
+                    "distrito": "Satipo",
+                    "agencia": "Multiservicios Perené",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Cotabambas",
+                    "distrito": "Challhuahuacho",
+                    "agencia": "Quechua Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/11/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "San Martín",
+                    "distrito": "Bellavista",
+                    "agencia": "Turismo Universo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Ica",
+                    "distrito": "Ica",
+                    "agencia": "Transportes Gil",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/13/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/13/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/13/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Arequipa",
+                    "distrito": "Arequipa",
+                    "agencia": "Quechua Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/14/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/14/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/14/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Transportes Los Reyes",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/15/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/15/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/15/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Palpa",
+                    "distrito": "Palpa",
+                    "agencia": "Corporación Tours Virgen de Chapi",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/16/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/16/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/16/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "La Pampa",
+                    "agencia": "Jacsa cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/17/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/17/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/17/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Otuzco",
+                    "distrito": "Otuzco",
+                    "agencia": "Andino Perú",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/18/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/octubre/18/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/octubre/18/video/1.mp4"
+                },
+                {
+                    "departamento": "Amazonas",
+                    "provincia": "Chachapoyas",
+                    "distrito": "Chachapoyas",
+                    "agencia": "Transportes Grupo Horna",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Expreso Nororiente Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Apurímac",
+                    "provincia": "Abancay",
+                    "distrito": "Abancay",
+                    "agencia": "Transportes Guizado",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Transportes Jara",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Junín",
+                    "provincia": "Jauja",
+                    "distrito": "San Lorenzo",
+                    "agencia": "Cermel Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Huánuco",
+                    "provincia": "Huánuco",
+                    "distrito": "Huánuco",
+                    "agencia": "Rimac Nacional",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/6/video/1.mp4"
+                },
+                {
+                    "departamento": "San Martín",
+                    "provincia": "San Martín",
+                    "distrito": "Tarapoto",
+                    "agencia": "Victoria del Oriente",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Ucayali",
+                    "provincia": "Coronel Portillo",
+                    "distrito": "Callería",
+                    "agencia": "Pucallpa Express Oriente",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Carhuaz",
+                    "distrito": "Carhuaz",
+                    "agencia": "Transportes Julio César",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Cajamarca",
+                    "provincia": "Cajamarca",
+                    "distrito": "Cajamarca",
+                    "agencia": "Hermanos Marín",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Loreto",
+                    "provincia": "Maynas",
+                    "distrito": "Iquitos",
+                    "agencia": "Expreso Nororiente Cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/11/video/1.mp4"
+                },
+                {
+                    "departamento": "Arequipa",
+                    "provincia": "Caylloma",
+                    "distrito": "El Pedregal",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/12/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/setiembre/12/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/12/video/1.mp4"
                 }
             ]
         }
