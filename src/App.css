@@ -109,10 +109,9 @@ body{
     transition: var(--t-200ms-linear);
 }
 
-body::-webkit-scrollbar{
+/* body::-webkit-scrollbar{
     display: none;
-    transition: all 200ms linear;
-}
+} */
 
 body::selection{
     background: var(--color-1);
