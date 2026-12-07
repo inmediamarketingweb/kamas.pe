@@ -1,14 +1,30 @@
 {
     "provincia":[
         {
-            "2024":[
+            "2026":[
                 {
-                    "distrito": "Santo Tomas",
-                    "fotos":[
-                        "/assets/imagenes/paginas/envios/provincia/2024/1/1.jpg",
-                        "/assets/imagenes/paginas/envios/provincia/2024/1/2.jpg"
-                    ],
-                    "ruta": "/assets/imagenes/paginas/envios/provincia/2024/1/video/1.mp4"
+                    "distrito": "San Juan de Lurigancho",
+                    "ruta": "/assets/imagenes/paginas/envios/lima/2026/1/1.mp4"
+                },
+                {
+                    "distrito": "Chósica",
+                    "ruta": "/assets/imagenes/paginas/envios/lima/2026/2/1.mp4"
+                },
+                {
+                    "distrito": "Santa Anita",
+                    "ruta": "/assets/imagenes/paginas/envios/lima/2026/3/1.mp4"
+                },
+                {
+                    "distrito": "Ate",
+                    "ruta": "/assets/imagenes/paginas/envios/lima/2026/4/1.mp4"
+                },
+                {
+                    "distrito": "Independencia",
+                    "ruta": "/assets/imagenes/paginas/envios/lima/2026/5/1.mp4"
+                },
+                {
+                    "distrito": "Comas",
+                    "ruta": "/assets/imagenes/paginas/envios/lima/2026/6/1.mp4"
                 }
             ]
         }
