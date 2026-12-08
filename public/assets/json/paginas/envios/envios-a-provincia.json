@@ -3181,6 +3181,50 @@
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/25/video/1.mp4"
                 },
                 {
+                    "departamento": "Piura",
+                    "provincia": "Piura",
+                    "distrito": "Piura",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/26/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/26/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/26/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/27/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/27/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/27/video/1.mp4"
+                },
+                {
+                    "departamento": "La Libertad",
+                    "provincia": "Sánchez Carrión",
+                    "distrito": "Huamachuco",
+                    "agencia": "Tunesa Express",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/28/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/28/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/28/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Cañete",
+                    "distrito": "Imperial",
+                    "agencia": "Transportes Moron",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/29/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/noviembre/29/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/noviembre/29/video/1.mp4"
+                },
+                {
                     "departamento": "Apurímac",
                     "provincia": "Andahuaylas",
                     "distrito": "Andahuaylas",
@@ -3498,6 +3542,127 @@
                         "/assets/imagenes/paginas/envios/provincia/2026/setiembre/12/2.jpg"
                     ],
                     "ruta": "/assets/imagenes/paginas/envios/provincia/2026/setiembre/12/video/1.mp4"
+                },
+                {
+                    "departamento": "Madre de Dios",
+                    "provincia": "Tambopata",
+                    "distrito": "Tambopata",
+                    "agencia": "Jara cargo",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/1/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/1/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/1/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Lambayeque",
+                    "distrito": "Olmos",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/2/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/2/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/2/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/3/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/3/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/3/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Cusco",
+                    "distrito": "Huancaro",
+                    "agencia": "Chankas cargueros",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/4/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/4/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/4/video/1.mp4"
+                },
+                {
+                    "departamento": "Ica",
+                    "provincia": "Nasca",
+                    "distrito": "Marcona",
+                    "agencia": "Corporación Tours Virgen de Chapi",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/5/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/5/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/5/video/1.mp4"
+                },
+                {
+                    "departamento": "Cusco",
+                    "provincia": "Cusco",
+                    "distrito": "Huancaro",
+                    "agencia": "Chankas cargueros",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/6/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/6/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/6/video/1.mp4"
+                },
+                {
+                    "departamento": "Amazonas",
+                    "provincia": "Chachapoyas",
+                    "distrito": "Chachapoyas",
+                    "agencia": "Marvisur",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/7/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/7/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/7/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "San Román",
+                    "distrito": "Juliaca",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/8/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/8/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/8/video/1.mp4"
+                },
+                {
+                    "departamento": "Puno",
+                    "provincia": "Chucuito",
+                    "distrito": "Desagüadero",
+                    "agencia": "Expresso El Altiplano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/9/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/9/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/9/video/1.mp4"
+                },
+                {
+                    "departamento": "Áncash",
+                    "provincia": "Huaraz",
+                    "distrito": "Huaraz",
+                    "agencia": "Transportes Julio César",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/10/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/10/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/10/video/1.mp4"
+                },
+                {
+                    "departamento": "Lambayeque",
+                    "provincia": "Chiclayo",
+                    "distrito": "Chiclayo",
+                    "agencia": "Cargo Express Americano",
+                    "fotos":[
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/11/1.jpg",
+                        "/assets/imagenes/paginas/envios/provincia/2026/diciembre/11/2.jpg"
+                    ],
+                    "ruta": "/assets/imagenes/paginas/envios/provincia/2026/diciembre/11/video/1.mp4"
                 }
             ]
         }
