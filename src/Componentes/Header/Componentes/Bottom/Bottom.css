@@ -33,13 +33,17 @@
     text-decoration: underline;
 }
 
-@media screen and (max-width: 800px){
+@media (min-width: 601px) and (max-width: 1000px){
     .header-bottom > p:nth-child(1){
-        display: none;
+        display: none !important;
     }
 
     .header-bottom > p:nth-child(2){
         display: unset;
+    }
+
+    .header-bottom > ul{
+        width: 100%;
     }
 }
 

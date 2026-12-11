@@ -13,7 +13,7 @@ function Top(){
                         <p>|</p>
                     </li>
                     <li className='d-flex-center-center gap-5'>
-                        <p className='header-atention'>Atención al cliente</p>
+                        <p className='header-atention header-atention-t'>Atención al cliente</p>
 
                         <ul className='d-flex-center-left gap-5'>
                             <li>
