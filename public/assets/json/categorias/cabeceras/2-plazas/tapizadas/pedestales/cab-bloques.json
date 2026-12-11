@@ -108,9 +108,9 @@
             "ruta": "/productos/cabeceras/2-plazas/pedestales/26/",
             "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 2 - NEGRO",
             "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/sin-brazos/otros-modelos/1/",
-            "precioRegular": 619,
-            "precioNormal": 649,
-            "precioVenta": 509,
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
             "stock": 9,
             "sku": "K52250N10",
             "tipo-de-envio": "Envío preferente",
@@ -133,9 +133,9 @@
             "ruta": "/productos/cabeceras/2-plazas/pedestales/27/",
             "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 2 - AZUL NOCHE",
             "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/sin-brazos/otros-modelos/2/",
-            "precioRegular": 619,
-            "precioNormal": 649,
-            "precioVenta": 509,
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
             "stock": 9,
             "sku": "K52250N11",
             "tipo-de-envio": "Envío preferente",
@@ -158,9 +158,9 @@
             "ruta": "/productos/cabeceras/2-plazas/pedestales/28/",
             "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 2 - PLOMO PLATA",
             "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/sin-brazos/otros-modelos/3/",
-            "precioRegular": 619,
-            "precioNormal": 649,
-            "precioVenta": 509,
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
             "stock": 9,
             "sku": "K52250N12",
             "tipo-de-envio": "Envío preferente",
@@ -183,9 +183,9 @@
             "ruta": "/productos/cabeceras/2-plazas/pedestales/29/",
             "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 2 - NEGRO",
             "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/sin-brazos/otros-modelos/4/",
-            "precioRegular": 619,
-            "precioNormal": 649,
-            "precioVenta": 509,
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
             "stock": 9,
             "sku": "K52250N13",
             "tipo-de-envio": "Envío preferente",
@@ -208,9 +208,9 @@
             "ruta": "/productos/cabeceras/2-plazas/pedestales/30/",
             "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 2 - GRIS PLATA",
             "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/sin-brazos/otros-modelos/5/",
-            "precioRegular": 619,
-            "precioNormal": 649,
-            "precioVenta": 509,
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
             "stock": 9,
             "sku": "K52250N14",
             "tipo-de-envio": "Envío preferente",
@@ -233,9 +233,9 @@
             "ruta": "/productos/cabeceras/2-plazas/pedestales/31/",
             "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 2 - CHOCOLATE",
             "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/sin-brazos/otros-modelos/6/",
-            "precioRegular": 619,
-            "precioNormal": 649,
-            "precioVenta": 509,
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
             "stock": 9,
             "sku": "K52250N15",
             "tipo-de-envio": "Envío preferente",
@@ -258,9 +258,9 @@
             "ruta": "/productos/cabeceras/2-plazas/pedestales/33/",
             "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 2 - AZUL",
             "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/sin-brazos/otros-modelos/8/",
-            "precioRegular": 619,
-            "precioNormal": 649,
-            "precioVenta": 509,
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
             "stock": 9,
             "sku": "K52250N17",
             "tipo-de-envio": "Envío preferente",
@@ -271,6 +271,292 @@
                     "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL STAR - JADE CLARO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/1/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N18",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLOQUES - TABACO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/2/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N19",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLOQUES - TEJIDO TABACO NEW",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/3/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N20",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLOQUES - NEGRO CON DORADO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/4/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N21",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLOQUES - CENIZO CON PLATA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/5/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N22",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLOQUES - HUESO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/6/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N23",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL KERO - PLATA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/7/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N24",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLOQUES - VINO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/8/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N25",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLQOUES - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/9/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N26",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL EGYPT 3 - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/10/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N27",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "2 plazas",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL BLOQUES - CENIZO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/11/",
+            "precioRegular": 999,
+            "precioNormal": 719,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52250N28",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Brazos rectos",
                     "modelo-de-cabecera": "Otros modelos"
                 }
             ]

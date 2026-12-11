@@ -5,15 +5,15 @@ function Top(){
         <div className='header-top-container'>
             <section className='header-top d-flex-center-between'>
                 <ul className='header-top-left d-flex-center-left gap-10'>
-                    <li>
+                    <li className='header-atention'>
                         <p>Atención de lunes a sábados de 08:00 am a 08:00 pm</p>
                         <p>Atención de L-V de 08:00 am a 08:00 pm</p>
                     </li>
-                    <li>
+                    <li className='header-atention'>
                         <p>|</p>
                     </li>
                     <li className='d-flex-center-center gap-5'>
-                        <p>Atención al cliente</p>
+                        <p className='header-atention'>Atención al cliente</p>
 
                         <ul className='d-flex-center-left gap-5'>
                             <li>
@@ -24,10 +24,10 @@ function Top(){
                             </li>
                         </ul>
                     </li>
-                    <li>
+                    <li className='header-atention'>
                         <p>|</p>
                     </li>
-                    <li>
+                    <li className='header-atention'>
                         <a href='https://wa.link/abc0r5' target='_blank' rel="noopener noreferrer" title="WhatsApp | Kamas" className='d-flex-center-center gap-5'>
                             <img src="https://kamas.pe/assets/imagenes/iconos/whatsapp-gris.svg" alt="WhatsApp | Kamas" />
                             <h2>WhatsApp</h2>

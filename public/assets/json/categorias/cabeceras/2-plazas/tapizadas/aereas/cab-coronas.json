@@ -1,0 +1,30 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS AÉREA ABANICO - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/coronas/3/",
+            "precioRegular": 1249,
+            "precioNormal": 949,
+            "precioVenta": 799,
+            "stock": 9,
+            "sku": "K52241NXA10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas",
+                    "diseño-de-cabecera": "coronas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        }
+    ]
+}

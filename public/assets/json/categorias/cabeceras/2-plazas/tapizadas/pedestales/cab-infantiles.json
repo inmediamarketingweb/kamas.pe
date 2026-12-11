@@ -1,0 +1,758 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL NIÑA - FUCSIA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/1/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL RATONCITA - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/2/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX11",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL NIÑA RIZITOS - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/3/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX12",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL NIÑA PELOTA - CELESTE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/4/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX13",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL PERRITO BOMBERO - ROJO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/5/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX14",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL SUPER HEROE - AZUL",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/6/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX15",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL CARRITO - ROJO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/7/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX16",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL UNICORNIO - PALO ROSA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/8/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX17",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL NIÑO HEROE - ROJO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/9/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX18",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL OSITO - ROSADO + LILA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/10/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX19",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL NUBE RISUEÑA - ROSADO + LILA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/11/",
+            "precioRegular": 879,
+            "precioNormal": 639,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXX20",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL PRINCESA - PALO ROSA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/12/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX21",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL UNICORNIO - PALO ROSA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/13/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX22",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL UNICORNIO - FUCSIA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/14/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX23",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL MOÑO FLOR - ROSADO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/15/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX24",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL UNICORNIO CORONA - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/16/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX25",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 17,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL MOÑO CORONA - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/17/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX26",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 18,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL GATITO - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/18/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX27",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 19,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL MARIPOSA - PALO ROSA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/19/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX28",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 20,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL CON PATAS CONEJITO - IVORY",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/20/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX29",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 21,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL MARIPOSA - VINO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/21/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX30",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 22,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL CORONA MARIPOSA - TABACO + VINO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/22/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX31",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 23,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL OSITO - TONOS CELESTES",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/23/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX32",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 24,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL FLOR - LILA + ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/24/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX33",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 25,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL LITLE DINO - VERDE JADE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/25/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX34",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 26,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL COHETE - TONOS AZULES",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/26/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX35",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 27,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL ELEFANTITO - GRIS",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/27/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX36",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 28,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL CASTILLO - ROSADO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/28/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX37",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 29,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA 2 PLAZAS PEDESTAL CATITA - FUCSIA",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/infantiles/29/",
+            "precioRegular": 979,
+            "precioNormal": 739,
+            "precioVenta": 699,
+            "stock": 9,
+            "sku": "K52241NXX38",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        }
+    ]
+}
