@@ -73,27 +73,32 @@
     text-decoration: underline;
 }
 
-@media (min-width: 601px) and (max-width: 1000px){
+@media screen and (max-width: 800px){
     .profiles{
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media screen and (max-width: 600px){
+    .profiles{
+        grid-template-columns: 1fr;
+    }
+
     .profile{
         overflow: hidden;
     }
 
     .profile-card-banner{
         width: auto !important;
-        height: 80px;
+        height: 140px;
     }
 
     .profile-card-logo{
         position: absolute;
-        top: 60px;
         left: 20px;
-        width: 50px;
+        top: unset;
+        bottom: 60px;
+        width: 60px;
         border: 3px solid var(--component);
     }
 
@@ -102,6 +107,8 @@
     }
 
     .profile-card-stars{
+        width: 100%;
+        /* justify-content: space-between; */
         flex-direction: row-reverse !important;
     }
 }

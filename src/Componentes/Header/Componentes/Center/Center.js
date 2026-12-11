@@ -170,16 +170,18 @@ function Center(){
                                         <div className={`submenu-container submenu-container-${index + 1} ${activeCategory === categoria.id ? 'active' : ''}`}>
                                             <nav className='submenu'>
                                                 <div className='submenu-lista-group submenu-lista-group-1'>
-                                                    <p className='block-title text-left color-color-1'>{categoria.categoría}</p>
+                                                    <div className='d-flex-column gap-10'>
+                                                        <p className='block-title text-left color-color-1'>{categoria.categoría}</p>
 
-                                                    {toArray(categoria.textos).map((txt) => (
-                                                        <p key={uuidv4()} className='text first-uppercase'>{txt}</p>
-                                                    ))}
+                                                        {toArray(categoria.textos).map((txt) => (
+                                                            <p key={uuidv4()} className='text first-uppercase'>{txt}</p>
+                                                        ))}
 
-                                                    <a className='margin-left button-link button-link-2' href={categoria.link}>
-                                                        <p className='button-link-text'>Ver todo</p>
-                                                        <span className="material-symbols-outlined">arrow_right_alt</span>
-                                                    </a>
+                                                        <a className='margin-left button-link button-link-2' href={categoria.link}>
+                                                            <p className='button-link-text'>Ver todo</p>
+                                                            <span className="material-symbols-outlined">arrow_right_alt</span>
+                                                        </a>
+                                                    </div>
 
                                                     {image1?.src && (
                                                         <img src={image1.src} alt={image1.alt || categoria.categoría}/>

@@ -57,7 +57,7 @@
     background: var(--white);
 }
 
-@media screen and (max-width: 800px){
+@media (min-width: 601px) and (max-width: 1000px){
     .header-top-container{
         padding: 0 10px;
     }
@@ -68,6 +68,14 @@
 
     .header-top-left > li:nth-child(1) p:nth-child(2){
         display: unset;
+    }
+
+    .header-atention p{
+        font-size: 12px !important;
+    }
+
+    .header-atention-t{
+        display: none;
     }
 }
 
