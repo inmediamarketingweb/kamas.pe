@@ -69,19 +69,10 @@
     .header-top-left > li:nth-child(1) p:nth-child(2){
         display: unset;
     }
-
-    .header-top-left > li:nth-child(3) > ul > li a h2{
-        display: none !important;
-    }
-
-    .header-top-left > li:nth-child(5) > a > h2,
-    .header-top-left > li:nth-child(6) > a > h2{
-        display: none !important;
-    }
 }
 
 @media screen and (max-width: 600px){
-    .header-top > ul{
+    .header-atention{
         display: none;
     }
 

@@ -1,0 +1,329 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS - AZUL NOCHE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/1/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - TEJIDO VERDE JADE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/2/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC11",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS CORONA NUBE - BEIGE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/3/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC12",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - VINO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/4/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC13",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - VINO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/5/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC14",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - BEIGE + VINO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/6/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC15",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS CORONA NUBE - BEIGE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/7/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC16",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - ROSADO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/8/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC17",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS CORONA PRINCESA - AZUL NOCHE TONO OSCURO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/9/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC18",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS BLOQUES LINEAL 4 - ROSA + IVORY",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/10/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC19",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - CHAMPAGNE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/11/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC20",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - CHAMPAGNE",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/12/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC21",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "categoría": "cabeceras",
+            "tamaño": "2 plazas",
+            "tipo-de-cabecera": "pedestales",
+            "nombre": "CABECERA PEDESTAL 2 PLAZAS SÚPER - BEIGE CLARO",
+            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/corporativas/13/",
+            "precioRegular": 829,
+            "precioNormal": 649,
+            "precioVenta": 599,
+            "stock": 9,
+            "sku": "K52241NXC21",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "cabeceras",
+                    "tamaño": "2 plazas",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "tapizadas",
+                    "diseño-de-cabecera": "corporativas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        }
+    ]
+}

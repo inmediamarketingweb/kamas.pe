@@ -946,34 +946,6 @@
             "categoría": "camas",
             "tamaño": "2 plazas",
             "línea": "infantiles",
-            "nombre": "CAMA 2 PLAZAS INFANTIL + CABECERA PEDESTAL MARIPOSA - VINO",
-            "fotos": "/assets/imagenes/productos/camas-box-tarimas/2-plazas/infantiles/32/",
-            "precioRegular": 2099,
-            "precioNormal": 1399,
-            "precioVenta": 1199,
-            "stock": 12,
-            "sku": "K221NCIP35",
-            "tipo-de-envio": "Gratis",
-            "descripcion":[
-                {
-                    "categoría": "camas",
-                    "tamaño": "2 plazas",
-                    "línea": "infantiles",
-                    "cajones": "No",
-                    "base-encajonada": "si",
-                    "piecera": "no",
-                    "tipo-de-cabecera": "pedestales",
-                    "línea-de-cabecera": "infantiles",
-                    "diseño-de-cabecera": "Infantiles",
-                    "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "otros modelos"
-                }
-            ]
-        },
-        {
-            "categoría": "camas",
-            "tamaño": "2 plazas",
-            "línea": "infantiles",
             "nombre": "CAMA 2 PLAZAS INFANTIL + CABECERA PEDESTAL DINO - VERDE JADE",
             "fotos": "/assets/imagenes/productos/camas-box-tarimas/2-plazas/infantiles/33/",
             "precioRegular": 2099,
@@ -1037,6 +1009,34 @@
             "precioVenta": 1199,
             "stock": 12,
             "sku": "K221NCIP37",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "camas",
+                    "tamaño": "2 plazas",
+                    "línea": "infantiles",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "piecera": "no",
+                    "tipo-de-cabecera": "pedestales",
+                    "línea-de-cabecera": "infantiles",
+                    "diseño-de-cabecera": "Infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        }
+        {
+            "categoría": "camas",
+            "tamaño": "2 plazas",
+            "línea": "infantiles",
+            "nombre": "CAMA 2 PLAZAS INFANTIL + CABECERA PEDESTAL MARIPOSA - VINO",
+            "fotos": "/assets/imagenes/productos/camas-box-tarimas/2-plazas/infantiles/32/",
+            "precioRegular": 2099,
+            "precioNormal": 1399,
+            "precioVenta": 1199,
+            "stock": 12,
+            "sku": "K221NCIP38",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
