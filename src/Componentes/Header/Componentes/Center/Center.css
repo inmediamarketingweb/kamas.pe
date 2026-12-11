@@ -870,6 +870,27 @@
     .search-bar-suelta{
         display: none;
     }
+
+    .menu-li-ofert .menu-li-div{
+        padding: 0 !important;
+        height: auto !important;
+    }
+
+    .menu-li-ofert .menu-li-div .menu-link-ofert{
+        width: 100%;
+        height: 48px;
+        padding: 0 20px !important;
+
+        align-items: center;
+        justify-content: left;
+
+        border-radius: 0 !important;
+        gap: 10px !important;
+    }
+
+    .menu-li-ofert .menu-li-div .menu-link-ofert span{
+        font-size: 22px !important;
+    }
 }
 
 @media screen and (max-width: 600px){
