@@ -172,7 +172,6 @@
             "categoría": "camas",
             "tamaño": "1 plaza y media",
             "línea": "infantiles",
-            "ruta": "/productos/camas/1-plaza-y-media/infantiles/15/",
             "nombre": "CAMA 1 PLAZA Y MEDIA + CABECERA PEDESTAL CORAZÓN - ROSADO BEBÉ",
             "fotos": "/assets/imagenes/productos/camas-box-tarimas/1-plaza-y-media/infantiles/31/",
             "precioRegular": 1329,
@@ -188,7 +187,7 @@
                     "línea": "infantiles",
                     "cajones": "No",
                     "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestal",
+                    "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "Otras formas",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Corazón"
@@ -215,7 +214,7 @@
                     "línea": "infantiles",
                     "cajones": "No",
                     "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestal",
+                    "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "Otras formas",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Abanico"

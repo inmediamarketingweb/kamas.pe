@@ -9,7 +9,7 @@ function Complementos(){
                     <p className='text'>Dale tu estilo con textiles, accesorios y muebles que aportan comodidad, orden y personalidad.</p>
                 </div>
 
-                <ul className='pg-index-list-prds'>
+                <ul className='pg-index-list-prds complementos'>
                     <li>
                         <a href='/productos/complementos/?línea=cojines' title='Cojines | Kamas'>
                             <img src='/assets/imagenes/pag-principal/complementos/cojines.png' alt='Cojines' />

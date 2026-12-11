@@ -219,7 +219,9 @@ function Center(){
                     </ul>
                 </nav>
 
-                <SearchBar/>
+                <div className='search-bar-suelta'>
+                    <SearchBar/>
+                </div>
             </section>
         </div>
     )

@@ -3,17 +3,17 @@ import { Helmet } from 'react-helmet';
 
 import Categorias from './Componentes/Categorias/Categorias';
 import Colchones from './Componentes/Categorias/Colchones/Colchones';
-import Dormitorios from './Componentes/Categorias/Dormitorios/Dormitorios';
+// import Dormitorios from './Componentes/Categorias/Dormitorios/Dormitorios';
 import Complementos from './Componentes/Categorias/Complementos/Complementos';
 
 import './PaginaPrincipal.css';
 
 const Slider = lazy(() => import('./Componentes/Slider/Slider'));
 // const Banners = lazy(() => import('./Componentes/Banners/Banners'));
-const Ofertas = lazy(() => import('./Componentes/Ofertas/Ofertas'));
-const UltimasNovedades = lazy(() => import('./Componentes/UltimasNovedades/UltimasNovedades'));
+// const Ofertas = lazy(() => import('./Componentes/Ofertas/Ofertas'));
+// const UltimasNovedades = lazy(() => import('./Componentes/UltimasNovedades/UltimasNovedades'));
 const SobreNosotros = lazy(() => import('./Componentes/SobreNosotros/SobreNosotros'));
-const Promocion = lazy(() => import('./Componentes/Promocion/Promocion'));
+// const Promocion = lazy(() => import('./Componentes/Promocion/Promocion'));
 const Perfiles = lazy(() => import('./Componentes/Perfiles/Perfiles'));
 const ModalDatos = lazy(() => import('./Componentes/ModalDatos/ModalDatos'));
 
