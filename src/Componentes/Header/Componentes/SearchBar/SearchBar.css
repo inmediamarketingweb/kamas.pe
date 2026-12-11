@@ -123,7 +123,7 @@
     user-select: unset;
 }
 
-@media screen and (max-width: 800px){
+@media (min-width: 601px) and (max-width: 1000px){
     .search-bar input{
         height: 40px;
     }
@@ -132,13 +132,17 @@
         top: 102px;
         height: calc(100vh - 102px);
     }
-}
 
-@media screen and (max-width: 600px){
-    .search-bar-container{
+    .search-bar-tablet{
         width: 100%;
     }
 
+    .search-bar-container{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px){
     .search-bar-items-container{
         width: calc(100% + 40px);
         left: -20px;

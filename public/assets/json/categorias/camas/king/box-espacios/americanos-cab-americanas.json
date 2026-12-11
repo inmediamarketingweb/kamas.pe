@@ -5,7 +5,6 @@
             "categoría": "camas",
             "tamaño": "king",
             "línea": "box espacios",
-            "ruta": "/productos/camas-funcionales/box-espacios/king/americana/1/",
             "nombre": "BOX ESPACIO AMERICANO KING + CABECERA AÉREA LINEAL 1 - CUERO IVORY",
             "fotos": "/assets/imagenes/productos/camas-funcionales/box-espacios/king/1/",
             "precioRegular": 2999,
@@ -21,10 +20,10 @@
                     "línea": "box espacios",
                     "cajones": "No",
                     "base-encajonada": "No",
-                    "tipo-de-cabecera": "Aérea con patas",
-                    "diseño-de-cabecera": "Americana",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Americanas",
                     "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Princesa"
+                    "modelo-de-cabecera": "lineal 1"
                 }
             ]
         }

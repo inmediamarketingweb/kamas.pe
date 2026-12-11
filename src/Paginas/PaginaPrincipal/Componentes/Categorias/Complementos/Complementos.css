@@ -38,11 +38,13 @@
     color: var(--color-1);
 }
 
-@media screen and (max-width: 600px){
-    .pg-index-list-prds{
-        grid-template-columns: repeat(2, 1fr);
+@media (min-width: 601px) and (max-width: 1000px){
+    .pg-index-list-prds.complementos{
+        grid-template-columns: repeat(3, 1fr);
     }
+}
 
+@media screen and (max-width: 600px){
     .pg-index-list-prds li a img{
         height: 80px;
     }

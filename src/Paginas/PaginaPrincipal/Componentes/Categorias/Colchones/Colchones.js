@@ -1,3 +1,5 @@
+import '../Categorias.css';
+
 function Colchones(){
     return(
         <div className="block-container">
@@ -7,7 +9,7 @@ function Colchones(){
                     <p className="text">Encuentra tu colchón ideal en diferentes niveles de firmeza, tecnología pocket y diseños en la medida y forma que necesitas.</p>
                 </div>
 
-                <ul className="pg-index-cat-prds">
+                <ul className="pg-index-cat-prds colchones">
                     <li>
                         <a href="/productos/colchones/?línea-de-colchón=semi-ortopédicos" title="Colchones semiortopédicos | Kamas">
                             <img src="/assets/imagenes/pag-principal/colchones/semi-ortopedicos.jpg" alt="colchones semiortopédicos kamas"/>
@@ -36,6 +38,12 @@ function Colchones(){
                         <a href="/productos/colchones/medida-personalizada/" title="Colchones medida personalizada | Kamas">
                             <img src="/assets/imagenes/pag-principal/colchones/a-medida-2.png" alt="colchones a medida kamas"/>
                             <p className="text">Medida personalizada</p>
+                        </a>
+                    </li>
+                    <li className="see-all-mobile">
+                        <a href="/productos/colchones/" title="Colchones | Kamas">
+                            <img src="/assets/imagenes/pag-principal/colchones/a-medida-2.png" alt="colchones a medida kamas"/>
+                            <p className="text">Ver todos</p>
                         </a>
                     </li>
                 </ul>

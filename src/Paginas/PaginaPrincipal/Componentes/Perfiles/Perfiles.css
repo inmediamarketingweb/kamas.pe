@@ -73,13 +73,9 @@
     text-decoration: underline;
 }
 
-@media screen and (max-width: 800px){
+@media (min-width: 601px) and (max-width: 1000px){
     .profiles{
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .profile-card-content > p{
-        width: 100%;
     }
 }
 

@@ -1,5 +1,5 @@
 .slider-general-container{
-    margin-top: -20px;
+    /* margin-top: -20px; */
     display: flex;
     width: 100%;
     /* padding: 0 20px; */
@@ -7,12 +7,13 @@
     /* margin: 0 auto; */
     /* height: 340px; */
     overflow: hidden;
+    height: 450px;
 }
 
 .hero-container{
     /* margin: auto; */
     width: 100%;
-    /* height: 100%; */
+    height: 100%;
     position: relative;
     overflow: hidden;
 }
@@ -21,12 +22,12 @@
     /* margin: auto; */
     display: flex;
     width: 100%;
-    /* height: 100%; */
+    height: 100%;
 }
 
 .slider-container{
     width: 100%;
-    /* height: 100%; */
+    height: 100%;
     overflow: hidden;
     position: relative;
 }
@@ -37,12 +38,12 @@
 
 .slider{
     display: flex;
-    /* height: 100%; */
+    height: 100%;
     will-change: transform;
 }
 
 .slider li{
-    /* height: 100%; */
+    height: 100%;
     display: flex;
     position: relative;
     flex-shrink: 0;
@@ -60,9 +61,10 @@
 .slider li img{
     /* margin: auto; */
     width: 100%;
+    height: 100%;
     display: flex;
     /* max-width: var(--container-mx-width); */
-    height: 450px;
+    /* height: 450px; */
     object-fit: cover;
 }
 
@@ -100,22 +102,32 @@
     right: 20px;
 }
 
-@media screen and (max-width: 600px){
+@media (min-width: 601px) and (max-width: 1000px){
     .slider-general-container{
-        margin-top: -10px;
+        height: 320px;
+    }
+}
+
+@media screen and (max-width: 600px){
+    .hero-slider-button-1{
+        left: 10px;
+    }
+
+    .hero-slider-button-2{
+        right: 10px;
     }
 
     .hero-slider-button{
-        width: 32px;
+        width: 48px;
     }
 
     .hero-slider-button span{
-        font-size: 24px !important;
+        font-size: 28px !important;
     }
 
     .slider li img{
         width: 100%;
         display: flex;
-        height: 100px;
+        height: 200px;
     }
 }
