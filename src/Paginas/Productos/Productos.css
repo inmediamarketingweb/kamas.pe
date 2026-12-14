@@ -130,6 +130,16 @@
     color: var(--text);
 }
 
+@media (min-width: 601px) and (max-width: 1000px){
+    .pagina-productos-content{
+        grid-template-columns: 240px 1fr;
+    }
+
+    .products-list{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media screen and (max-width: 600px){
     .pg-prd-banner-gallery{
         height: 120px;

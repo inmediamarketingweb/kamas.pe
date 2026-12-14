@@ -446,7 +446,7 @@ function Productos({
                             <Filtros categoriaForzada={categoriaForzada || slugCategoria} productos={productos} abierto={filtrosAbiertos} onCerrar={cerrarFiltros} />
 
                             <div className="d-flex-column gap-20-to-10">
-                                <div className="prd-order">
+                                <div className="prd-order gap-10">
                                     <div className="d-flex-column gap-10">
                                         <div className="d-flex gap-5">
                                             <p className="font-bold text">{productosOrdenados.length}{" "}productos</p>
