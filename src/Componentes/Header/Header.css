@@ -6,3 +6,9 @@ header{
     background: var(--header);
     z-index: 100;
 }
+
+@media screen and (max-width: 600px){
+    header{
+        box-shadow: 0 0 10px rgba(0 0 0 / 0.5);
+    }
+}

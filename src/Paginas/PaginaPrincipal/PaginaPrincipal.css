@@ -103,7 +103,8 @@
 
 @media screen and (max-width: 600px){
     .main-pagina-principal{
-        margin-top: 180px !important;
+        margin-top: 188px !important;
+        gap: 60px;
     }
 
     .main-hero-content{

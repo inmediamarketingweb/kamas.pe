@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Helmet } from "react-helmet";
 import { useLocation } from "react-router-dom";
+import useScrollDirection from '../../hooks/useScrollDirection';
 
 import "./PaginaProducto.css";
 
@@ -15,9 +16,10 @@ import Descripcion from "./Componentes/Descripcion/Descripcion";
 import MasProductos from "./Componentes/MasProductos/MasProductos";
 import Precios from "./Componentes/Precios/Precios";
 import Complementarios from "./Componentes/Complementarios/Complementarios";
+import Puntuacion from "./Componentes/Puntuacion/Puntuacion";
 // import EntregaYDespacho from "./Componentes/EntregaYDespacho/EntregaYDespacho";
 
-function PaginaProducto() {
+function PaginaProducto(){
     const [shippingInfo, setShippingInfo] = useState(null);
     const [selectedShipping, setSelectedShipping] = useState({ tipo: null, precio: null });
     const location = useLocation();
@@ -30,6 +32,9 @@ function PaginaProducto() {
     const [esMobile, setEsMobile] = useState(
         typeof window !== "undefined" ? window.innerWidth < 600 : false
     );
+
+    const { scrollY } = useScrollDirection();
+    const ocultarPrecioRegular = scrollY > 0;
 
     const normalizePath = (path = "") => path.replace(/\/$/, "").toLowerCase();
 
@@ -452,14 +457,9 @@ function PaginaProducto() {
                         <div className="product-page-container">
                             <div className="product-page-target product-page-target-1">
                                 <div className="d-flex-column gap-10">
-                                    <Imagenes
-                                        imagenes={imagenes}
-                                        producto={producto}
-                                        onSelectColor={setSelectedColor}
-                                        selectedShipping={selectedShipping}
-                                        shippingInfo={shippingInfo}
-                                        quantity={quantity}
-                                        precioFinal={precioFinal}
+                                    <Imagenes imagenes={imagenes} producto={producto}
+                                        onSelectColor={setSelectedColor} selectedShipping={selectedShipping}
+                                        shippingInfo={shippingInfo} quantity={quantity} precioFinal={precioFinal}
                                     />
                                     <Descripcion producto={producto} />
                                 </div>
@@ -467,95 +467,69 @@ function PaginaProducto() {
 
                             <div className="product-page-target product-page-target-2">
                                 <div className="product-page-sub-target product-page-sub-target-1 d-flex-column gap-10">
-                                    <div className="d-flex-column gap-20 border-1-component padding-20 border-r-4">
-                                        <div className="product-page-top-info">
-                                            <p className="product-page-category color-color-1">
-                                                {producto.categoría}
-                                            </p>
-                                            <h1 className="product-page-name">{producto.nombre}</h1>
+                                    <div className="visible-on-desktop-no-mobile">
+                                        <div className="d-flex-column gap-20 border-1-component padding-20 border-r-4">
+                                                <div className="d-flex-column gap-20">
+                                                    <div className="product-page-top-info">
+                                                        <p className="product-page-category color-color-1">{producto.categoría}</p>
+                                                        <h1 className="product-page-name">{producto.nombre}</h1>
+                                                    </div>
 
-                                            <div className="stars">
-                                                <div className="d-flex-center-center">
-                                                    <span className="material-symbols-outlined">star</span>
-                                                    <span className="material-symbols-outlined">star</span>
-                                                    <span className="material-symbols-outlined">star</span>
-                                                    <span className="material-symbols-outlined">star</span>
-                                                    <span className="material-symbols-outlined">star_half</span>
+                                                    <Precios producto={producto} precioFinal={precioFinal} porcentajeDescuento={porcentajeDescuento} ahorro={ahorro} />
+                                                    <Regalos producto={producto} />
+                                                    <Video producto={producto} />
                                                 </div>
-                                                4.5 (3)
-                                            </div>
                                         </div>
-
-                                        <Precios
-                                            producto={producto}
-                                            precioFinal={precioFinal}
-                                            porcentajeDescuento={porcentajeDescuento}
-                                            ahorro={ahorro}
-                                        />
-                                        <Regalos producto={producto} />
-                                        <Video producto={producto} />
                                     </div>
 
                                     <Medidas producto={producto} />
                                     <Sellers producto={producto} />
-                                    {/* <EntregaYDespacho /> */}
                                 </div>
 
                                 <div className="product-page-sub-target product-page-sub-target-2 d-flex-column gap-10">
                                     {esMobile && (
-                                        <button
-                                            type="button"
-                                            className={`prd-pg-tg-2-visible ${
-                                                mostrarComplementarios ? "active" : ""
-                                            }`}
-                                            onClick={() =>
-                                                setMostrarComplementarios((prev) => !prev)
-                                            }
-                                            aria-expanded={mostrarComplementarios}
-                                            aria-controls="complementarios-panel"
-                                        >
-                                            <span className="material-symbols-outlined">
-                                                keyboard_arrow_up
-                                            </span>
+                                        <button type="button" className={`prd-pg-tg-2-visible ${ mostrarComplementarios ? "active" : "" }`} onClick={() => setMostrarComplementarios((prev) => !prev) } aria-expanded={mostrarComplementarios} aria-controls="complementarios-panel" >
+                                            <span className="material-symbols-outlined">keyboard_arrow_up</span>
                                         </button>
                                     )}
+
+                                    <div className="prd-pg-buy border-1-component border-r-4 d-flex-column gap-10 padding-20">
+                                        <div className="visible-on-mobile-no-desktop">
+                                            <div className="d-flex-column gap-10">
+                                                <div className="product-page-top-info">
+                                                    <h1 className="product-page-name">{producto.nombre}</h1>
+
+                                                    <div className={`dasd ${ ocultarPrecioRegular ? "scroll-oculta" : "" }`}>
+                                                        <Puntuacion/>
+                                                    </div>
+                                                </div>
+
+                                                <Precios producto={producto} precioFinal={precioFinal} porcentajeDescuento={porcentajeDescuento} ahorro={ahorro} />
+                                            </div>
+                                        </div>
+                                        
+                                        <div className={`cell-buy ${ ocultarPrecioRegular ? "scroll-oculta" : "" }`} >
+                                            <p className="text font-bold font-13 uppercase visible-on-desktop-no-mobile">Cantidad</p>
+
+                                            <div className="quantity bg-white">
+                                                <button type="button" onClick={handleRemove} disabled={quantity <= 1}>
+                                                    <span className="material-symbols-outlined">remove</span>
+                                                </button>
+                                                <div className="quantity-input">{quantity}</div>
+                                                <button type="button" onClick={handleAdd} disabled={quantity >= 10}>
+                                                    <span className="material-symbols-outlined">add</span>
+                                                </button>
+                                            </div>
+
+                                            <WhatsApp producto={producto} selectedShipping={selectedShipping} shippingInfo={shippingInfo} selectedColor={selectedColor} quantity={quantity} precioFinal={precioFinal} />
+                                        </div>
+                                    </div>
 
                                     {(!esMobile || mostrarComplementarios) && (
                                         <div id="complementarios-panel">
                                             <Complementarios producto={producto} />
                                         </div>
                                     )}
-
-                                    <div className="prd-pg-buy border-1-component border-r-4 d-flex-column gap-10 padding-20">
-                                        <p className="text font-bold font-13 uppercase">Cantidad</p>
-
-                                        <div className="quantity bg-white">
-                                            <button
-                                                type="button"
-                                                onClick={handleRemove}
-                                                disabled={quantity <= 1}
-                                            >
-                                                <span className="material-symbols-outlined">remove</span>
-                                            </button>
-                                            <div className="quantity-input">{quantity}</div>
-                                            <button
-                                                type="button"
-                                                onClick={handleAdd}
-                                                disabled={quantity >= 10}
-                                            >
-                                                <span className="material-symbols-outlined">add</span>
-                                            </button>
-                                        </div>
-
-                                        <WhatsApp
-                                            producto={producto}
-                                            selectedShipping={selectedShipping}
-                                            shippingInfo={shippingInfo}
-                                            selectedColor={selectedColor}
-                                            quantity={quantity}
-                                            precioFinal={precioFinal}
-                                        />
-                                    </div>
                                 </div>
                             </div>
                         </div>
