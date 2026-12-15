@@ -1,0 +1,527 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "nombre": "CABECERA KING AÉREA EGYPT - NEGRO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/egypt/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ10",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Egypt"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "nombre": "CABECERA KING AÉREA - CUERO NEGRO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/escalera/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ11",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "coronas",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "otros modelos"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/3/",
+            "nombre": "CABECERA KING AÉREA EXPLORER - VINO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/explorer/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ12",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "explorer"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/4/",
+            "nombre": "CABECERA KING AÉREA GAVIOTA 2 - NEGRO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/gaviota-2/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ13",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "gaviota 2"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/5/",
+            "nombre": "CABECERA KING AÉREA GAVIOTA 2 - TEJIDO AZUL",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/gaviota-2/2/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ14",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "gaviota 2"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/6/",
+            "nombre": "CABECERA KING AÉREA MOSTER - TEJIDO CELESTE",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/moster/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ15",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "moster"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/7/",
+            "nombre": "CABECERA KING AÉREA PANAL 2 - NEGRO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/panal-2/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ16",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "panal 2"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/8/",
+            "nombre": "CABECERA KING AÉREA PRIME - HUESO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/prime/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ17",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "con marco",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "prime"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/9/",
+            "nombre": "CABECERA KING AÉREA REPTILIAN - ANTIFLUIDO IVORY",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/reptilian/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ19",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "reptilian"
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/10/",
+            "nombre": "CABECERA KING AÉREA SPIDER - ANTIFLUIDO PLATA",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/spider/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ20",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "reptilian"
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/11/",
+            "nombre": "CABECERA KING AÉREA SPIDER - ANTIFLUIDO PLATA",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/spider/2/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ21",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "reptilian"
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/12/",
+            "nombre": "CABECERA KING AÉREA SIDNEY - PLATA",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/sydnei/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ22",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "sidney"
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/13/",
+            "nombre": "CABECERA KING AÉREA SIDNEY - ARENA",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/sydnei/2/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ23",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "sidney"
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/14/",
+            "nombre": "CABECERA KING AÉREA SIDNEY - NEGRO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/sydnei/3/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ24",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "sidney"
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/15/",
+            "nombre": "CABECERA KING AÉREA TORTUN - TEJIDO MARFIL",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/tortun/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ25",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "tortun"
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/16/",
+            "nombre": "CABECERA KING AÉREA TORTUN - IKER VERDE",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/tortun/2/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ26",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "tortun"
+                }
+            ]
+        },
+        {
+            "id": 17,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/17/",
+            "nombre": "CABECERA KING AÉREA TURMALINA 3 - IVORY",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/turmalina-3/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ27",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "turmalina"
+                }
+            ]
+        },
+        {
+            "id": 18,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/18/",
+            "nombre": "CABECERA KING AÉREA VIENA - CUERO CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/viena/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ28",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "viena"
+                }
+            ]
+        },
+        {
+            "id": 19,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/19/",
+            "nombre": "CABECERA KING AÉREA VIENA - CUERO NEGRO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/viena/2/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ29",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "viena"
+                }
+            ]
+        },
+        {
+            "id": 20,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/20/",
+            "nombre": "CABECERA KING AÉREA VITORIA - NEGRO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/vitoria/1/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ30",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "vitoria"
+                }
+            ]
+        },
+        {
+            "id": 21,
+            "categoría": "cabeceras",
+            "tipo-de-cabera": "aéreas",
+            "tamaño": "king",
+            "ruta": "/productos/cabeceras/king/aereas/21/",
+            "nombre": "CABECERA KING AÉREA VITORIA - PLATA",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/vitoria/2/",
+            "precioRegular": 799,
+            "precioNormal": 649,
+            "precioVenta": 499,
+            "stock": 9,
+            "sku": "K54050NQ31",
+            "tipo-de-envio": "Envío aplicado",
+            "descripcion":[
+                {
+                    "tamaño": "King",
+                    "tipo-de-cabecera": "aéreas",
+                    "línea": "americana",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "vitoria"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "cabeceras",
+            "tipo-de-cabecera": "pedestales",
+            "tamaño": "queen",
+            "nombre": "CABECERA QUEEN PEDESTAL CON MARCO + 2 VELADORES - HUESO",
+            "fotos": "/assets/imagenes/productos/cabeceras/king/pedestales/con-marco/sin-brazos/capitoneado/1/",
+            "precioRegular": 2119,
+            "precioNormal": 1899,
+            "precioVenta": 1628,
+            "stock": 9,
+            "sku": "K54230N10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "línea": "Americana",
+                    "tamaño": "queen",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Con marco",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+}
