@@ -1,5 +1,7 @@
 .pg-colors-header{
     background: #F9F9F9 !important;
+
+    z-index: 999;
 }
 
 .colors-page{
@@ -12,19 +14,19 @@
     gap: 10px;
 }
 
-.colors-telas > div > ul{
+.telas-list{
     display: flex;
     flex-direction: column;
     width: 100%;
     gap: 5px;
 }
 
-.colors-telas > div > ul > li{
+.telas-list li{
     display: flex;
     width: 100%;
 }
 
-.colors-telas > div > ul > li button{
+.telas-list li button{
     display: flex;
     align-items: center;
     justify-content: left;
@@ -36,12 +38,12 @@
     position: relative;
 }
 
-.colors-telas > div > ul > li button.active,
-.colors-telas > div > ul > li button:hover{
+.telas-list li button.active,
+.telas-list li button:hover{
     padding: 0 9px;
 }
 
-.colors-telas > div > ul > li button::before{
+.telas-list button::before{
     content: '';
     position: absolute;
     left: 0;
@@ -54,21 +56,21 @@
     opacity: 0;
 }
 
-.colors-telas > div > ul > li button.active::before{
+.telas-list button.active::before{
     opacity: 1;
 }
 
-.colors-telas > div > ul > li button span{
+.telas-list button span{
     font-size: 20px;
     color: var(--color-1);
 }
 
-.colors-telas > div > ul > li button p{
+.telas-list button p{
     color: var(--text);
     display: inline-block;
 }
 
-.colors-telas > div > ul > li button p::first-letter{
+.telas-list button p::first-letter{
     text-transform: uppercase;
 }
 
@@ -150,4 +152,114 @@
 
 .colors-colors ul li p::first-letter{
     text-transform: uppercase;
+}
+
+.telas-mobile-button{
+    display: none;
+}
+
+@media screen and (max-width: 600px){
+    /* .colors-telas{
+        grid-template-columns: 1fr;
+    }
+
+    .telas-list-container{
+        width: 100%;
+        display: flex;
+        position: relative;
+    }
+
+    .telas-mobile-button{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        width: 100%;
+        height: 48px;
+        background: var(--component);
+        border-radius: 4px;
+        padding: 0 10px;
+    }
+
+    .telas-mobile-button p{
+        color: var(--text);
+    }
+
+    .telas-list{
+        position: absolute;
+        left: 0;
+        top: calc(100% + 10px);
+        width: 100%;
+        box-shadow: 0 0 10px rgba(0 0 0 / 0.15);
+        height: auto;
+        background: var(--body);
+        padding: 10px;
+
+        z-index: 100;
+    }
+
+    .colors-colors ul{
+        grid-template-columns: repeat(3, 1fr);
+    } */
+
+.colors-telas{
+        grid-template-columns: 1fr;
+    }
+
+    .telas-list-container{
+        width: 100%;
+        display: flex;
+        position: relative;
+    }
+
+    .telas-mobile-button{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        height: 48px;
+        background: var(--component);
+        border-radius: 4px;
+        padding: 0 12px;
+        cursor: pointer;
+    }
+
+    .telas-mobile-button p{
+        color: var(--text);
+        font-weight: 500;
+    }
+
+    .telas-mobile-button p::first-letter{
+        text-transform: uppercase;
+    }
+
+    .telas-mobile-button span{
+        transition: transform 0.2s ease;
+    }
+
+    .telas-mobile-button.open span{
+        transform: rotate(180deg);
+    }
+
+    .telas-list{
+        display: none;
+        position: absolute;
+        left: 0;
+        top: calc(100% + 6px);
+        width: 100%;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        height: auto;
+        background: var(--body);
+        border-radius: 4px;
+        padding: 8px;
+        z-index: 100;
+    }
+
+    .telas-list.open{
+        display: flex;
+    }
+
+    .colors-colors ul{
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
