@@ -1,35 +1,6 @@
 {
     "productos":[
         {
-            "categoría": "dormitorios",
-            "tamaño": "2 plazas",
-            "modelo-de-colchón": "sarki",
-            "línea": "americanos",
-            "ruta": "/productos/dormitorios/2-plazas/americanos-con-cajones/sarki/12/",
-            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 2 - VINO",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/2-plazas/sarki/aereas-con-patas/con-marco/sin-brazos/cuadros-2/3/",
-            "precioRegular": 1909,
-            "precioNormal": 1549,
-            "precioVenta": 1099,
-            "stock": 9,
-            "sku": "K322134N12",
-            "tipo-de-envio": "Gratis",
-            "descripcion":[
-                {
-                    "categoría": "dormitorios",
-                    "tamaño": "2 plazas",
-                    "modelo-de-colchón": "Sarki",
-                    "línea": "americanos",
-                    "cajones": "Si",
-                    "base-encajonada": "No",
-                    "tipo-de-cabecera": "Aérea con patas",
-                    "diseño-de-cabecera": "Con marco",
-                    "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Cuadros 2"
-                }
-            ]
-        },
-        {
             "id": 68,
             "categoría": "dormitorios",
             "tamaño": "2 plazas",
