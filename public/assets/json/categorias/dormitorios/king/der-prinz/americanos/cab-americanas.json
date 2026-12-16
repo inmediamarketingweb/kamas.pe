@@ -88,35 +88,6 @@
             ]
         },
         {
-            "categoría": "dormitorios",
-            "tamaño": "king",
-            "modelo-de-colchón": "der prinz",
-            "línea": "americanos",
-            "ruta": "/productos/dormitorios/king/americanos/der-prinz/5/",
-            "nombre": "DORMITORIO AMERICANO KING + COLCHÓN KAMAS DER PRINZ + CABECERA AÉREA CAPITONEADA - PLOMO RATA",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/der-prinz/aereas-con-patas/americanas/sin-brazos/capitoneado/5/",
-            "precioRegular": 3399,
-            "precioNormal": 2749,
-            "precioVenta": 1899,
-            "stock": 9,
-            "sku": "K324253N13",
-            "tipo-de-envio": "Gratis",
-            "descripcion":[
-                {
-                    "categoría": "dormitorios",
-                    "tamaño": "king",
-                    "modelo-de-colchón": "der prinz",
-                    "línea": "americanos",
-                    "cajones": "No",
-                    "base-encajonada": "No",
-                    "tipo-de-cabecera": "Aérea con patas",
-                    "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Capitoneada"
-                }
-            ]
-        },
-        {
             "id": 353,
             "categoría": "dormitorios",
             "tamaño": "king",

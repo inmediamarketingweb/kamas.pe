@@ -34,35 +34,6 @@
             "linea": "americanos",
             "tamaño": "king",
             "modelo": "konig",
-            "ruta": "/productos/dormitorios/king/americanos/konig/2/",
-            "nombre": "DORMITORIO AMERICANO KING + COLCHÓN KAMAS KONIG + CABECERA AÉREA CAPITONEADA - CHOCOLATE",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/konig/aereas-con-patas/americanas/sin-brazos/capitoneado/2/",
-            "precioRegular": 4199,
-            "precioNormal": 3399,
-            "precioVenta": 2499,
-            "stock": 13,
-            "sku": "K3242113N11",
-            "tipo-de-envio": "Gratis",
-            "descripcion":[
-                {
-                    "tamaño": "king",
-                    "modelo": "sarki",
-                    "línea": "americanos",
-                    "cajones": "No",
-                    "base-encajonada": "No",
-                    "modelo-de-colchón": "Konig",
-                    "tipo-de-cabecera": "Aérea con patas",
-                    "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Capitoneada"
-                }
-            ]
-        },
-        {
-            "categoria": "dormitorios",
-            "linea": "americanos",
-            "tamaño": "king",
-            "modelo": "konig",
             "ruta": "/productos/dormitorios/king/americanos/konig/3/",
             "nombre": "DORMITORIO AMERICANO KING + COLCHÓN KAMAS KONIG + CABECERA AÉREA CAPITONEADA - AZUL NOCHE",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/konig/aereas-con-patas/americanas/sin-brazos/capitoneado/3/",
