@@ -1,0 +1,118 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo": "sarki",
+            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL CLÁSICA 1 - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/pedestales/clasica/brazos-rectos/clasica-1/2/",
+            "precioRegular": 1899,
+            "precioNormal": 1449,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32132NX12",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "modelo-de-colchón": "Sarki",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Clasica 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo": "sarki",
+            "ruta": "/productos/dormitorios/1-plaza-y-media/americanos/sarki/9/",
+            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL CLÁSICA 1 - PALO ROSA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/pedestales/clasica/brazos-rectos/clasica-1/4/",
+            "precioRegular": 1899,
+            "precioNormal": 1449,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32132NX14",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "modelo-de-colchón": "Sarki",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Clasica 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo": "sarki",
+            "ruta": "/productos/dormitorios/1-plaza-y-media/americanos/sarki/11/",
+            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL CLÁSICA 1 - VINO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/pedestales/clasica/brazos-rectos/clasica-1/6/",
+            "precioRegular": 1899,
+            "precioNormal": 1449,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32132NX16",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "modelo-de-colchón": "Sarki",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Clasica 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo": "sarki",
+            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL CLÁSICA 1 - PLOMO RATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/pedestales/clasica/brazos-rectos/clasica-1/8/",
+            "precioRegular": 1899,
+            "precioNormal": 1449,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32132NX18",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "modelo-de-colchón": "Sarki",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Clasica 1"
+                }
+            ]
+        }
+    ]
+}

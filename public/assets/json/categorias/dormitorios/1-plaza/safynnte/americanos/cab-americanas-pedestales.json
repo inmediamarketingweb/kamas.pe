@@ -1,0 +1,32 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo": "safynnte",
+            "nombre": "DORMITORIO 1 PLAZA DORMITORIO + COLCHÓN KAMAS SAFYNNTE + CABECERA PEDESTAL EMPERATRIZ - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/safynnte/pedestales/americanas/brazos-rectos/emperatriz/1/",
+            "precioRegular": 1819,
+            "precioNormal": 1449,
+            "precioVenta": 1059,
+            "stock": 13,
+            "sku": "K32153NX10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "modelo-de-colchón": "Safynnte",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS ADEL + CABECERA AÉREA CAPITONEADA - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/adel/aereas-con-patas/lineales/sin-brazos/otros-modelos/1/",
+            "precioRegular": 1409,
+            "precioNormal": 1009,
+            "precioVenta": 779,
+            "stock": 13,
+            "sku": "K321131XN10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+}
