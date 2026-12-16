@@ -100,56 +100,6 @@
             ]
         },
         {
-            "id": 16,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/5/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS CAPITONEADO - PLOMO RATA",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/americanas/brazos-rectos/capitoneado/5/",
-            "precioRegular": 619,
-            "precioNormal": 519,
-            "precioVenta": 399,
-            "stock": 9,
-            "sku": "K52221N14",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "Americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Capitoneada"
-                }
-            ]
-        },
-        {
-            "id": 17,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/6/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS CAPITONEADO - CUERO VIOLETA",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/americanas/brazos-rectos/capitoneado/6/",
-            "precioRegular": 619,
-            "precioNormal": 519,
-            "precioVenta": 399,
-            "stock": 9,
-            "sku": "K52221N15",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "Americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Capitoneada"
-                }
-            ]
-        },
-        {
             "id": 18,
             "categoría": "cabeceras",
             "tamaño": "2 plazas",
@@ -325,56 +275,6 @@
             ]
         },
         {
-            "id": 25,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/15/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS CAPITONEADO - PLOMO OSCURO",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/americanas/brazos-rectos/capitoneado/11/",
-            "precioRegular": 619,
-            "precioNormal": 519,
-            "precioVenta": 399,
-            "stock": 9,
-            "sku": "K52221N20",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "Americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Capitoneada"
-                }
-            ]
-        },
-        {
-            "id": 26,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/16/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS CAPITONEADO - NEGRO",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/americanas/brazos-rectos/capitoneado/12/",
-            "precioRegular": 619,
-            "precioNormal": 519,
-            "precioVenta": 399,
-            "stock": 9,
-            "sku": "K52221N21",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "Americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Capitoneada"
-                }
-            ]
-        },
-        {
             "id": 27,
             "categoría": "cabeceras",
             "tamaño": "2 plazas",
@@ -387,31 +287,6 @@
             "precioVenta": 559,
             "stock": 9,
             "sku": "K52251N13",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "Bloques",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Lineal 1"
-                }
-            ]
-        },
-        {
-            "id": 28,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/18/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS LINEAL 1 - CHOCOLATE",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/bloques/brazos-rectos/lineal-1/2/",
-            "precioRegular": 619,
-            "precioNormal": 719,
-            "precioVenta": 559,
-            "stock": 9,
-            "sku": "K52251N14",
             "tipo-de-envio": "Envío preferente",
             "descripcion":[
                 {

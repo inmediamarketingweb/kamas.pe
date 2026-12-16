@@ -3,7 +3,7 @@
         {
             "id": 1,
             "categoría": "cabeceras",
-            "línea": "tapizadas",
+            "línea-de-cabecera": "tapizadas",
             "tamaño": "queen",
             "tipo-de-cabecera": "pedestales",
             "nombre": "CABECERA QUEEN PEDESTAL TURRONIX CON MARCO - IVORY",
@@ -12,12 +12,12 @@
             "precioNormal": 999,
             "precioVenta": 799,
             "stock": 9,
-            "sku": "K54221NX45",
+            "sku": "K54221NXQ45",
             "tipo-de-envio": "Envío preferente",
             "descripcion":[
                 {
                     "categoría": "cabeceras",
-                    "línea": "tapizadas",
+                    "línea-de-cabecera": "tapizadas",
                     "tamaño": "queen",
                     "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "con marco",

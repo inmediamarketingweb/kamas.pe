@@ -201,106 +201,6 @@
             ]
         },
         {
-            "id": 67,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/57/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS PALACIO DE REY - CAMELL",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/coronas/brazos-curvos/palacio-de-rey/5/",
-            "precioRegular": 619,
-            "precioNormal": 789,
-            "precioVenta": 619,
-            "stock": 9,
-            "sku": "K52242N20",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "pedestales",
-                    "diseño-de-cabecera": "coronas",
-                    "brazos-de-cabecera": "Brazos curvos",
-                    "modelo-de-cabecera": "Palacio de rey"
-                }
-            ]
-        },
-        {
-            "id": 68,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/58/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS PALACIO DE REY - VERDE LORO",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/coronas/brazos-curvos/palacio-de-rey/6/",
-            "precioRegular": 619,
-            "precioNormal": 789,
-            "precioVenta": 619,
-            "stock": 9,
-            "sku": "K52242N21",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "pedestales",
-                    "diseño-de-cabecera": "coronas",
-                    "brazos-de-cabecera": "Brazos curvos",
-                    "modelo-de-cabecera": "Palacio de rey"
-                }
-            ]
-        },
-        {
-            "id": 69,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/59/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS PALACIO DE REY - ROJO",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/coronas/brazos-curvos/palacio-de-rey/7/",
-            "precioRegular": 619,
-            "precioNormal": 789,
-            "precioVenta": 619,
-            "stock": 9,
-            "sku": "K52242N22",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "pedestales",
-                    "diseño-de-cabecera": "coronas",
-                    "brazos-de-cabecera": "Brazos curvos",
-                    "modelo-de-cabecera": "Palacio de rey"
-                }
-            ]
-        },
-        {
-            "id": 77,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/67/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS PRINCESA - NEGRO",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/coronas/brazos-rectos/princesa/1/",
-            "precioRegular": 619,
-            "precioNormal": 789,
-            "precioVenta": 619,
-            "stock": 9,
-            "sku": "K52241N15",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "pedestales",
-                    "diseño-de-cabecera": "coronas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "princesa"
-                }
-            ]
-        },
-        {
             "id": 78,
             "categoría": "cabeceras",
             "tamaño": "2 plazas",
@@ -313,31 +213,6 @@
             "precioVenta": 619,
             "stock": 9,
             "sku": "K52241N16",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "cabeceras",
-                    "tamaño": "2 plazas",
-                    "tipo-de-cabecera": "pedestales",
-                    "diseño-de-cabecera": "coronas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "princesa"
-                }
-            ]
-        },
-        {
-            "id": 79,
-            "categoría": "cabeceras",
-            "tamaño": "2 plazas",
-            "tipo-de-cabecera": "pedestales",
-            "ruta": "/productos/cabeceras/2-plazas/pedestales/69/",
-            "nombre": "CABECERA PEDESTAL 2 PLAZAS PRINCESA - CHOCOLATE",
-            "fotos": "/assets/imagenes/productos/cabeceras/2-plazas/pedestales/coronas/brazos-rectos/princesa/3/",
-            "precioRegular": 619,
-            "precioNormal": 789,
-            "precioVenta": 619,
-            "stock": 9,
-            "sku": "K52241N17",
             "tipo-de-envio": "Envío preferente",
             "descripcion":[
                 {
