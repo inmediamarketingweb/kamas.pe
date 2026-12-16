@@ -1,0 +1,32 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo": "sarki",
+            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/aereas-con-patas/coronas/sin-brazos/capitoneado/1/",
+            "precioRegular": 1799,
+            "precioNormal": 1349,
+            "precioVenta": 949,
+            "stock": 13,
+            "sku": "K32154NX10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "modelo-de-colchón": "Sarki",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+}

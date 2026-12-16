@@ -1,0 +1,32 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza",
+            "línea": "americanos",
+            "modelo": "sarki",
+            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO + 1 VELADOR SHELTER - ARENA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/aereas-con-patas/americanas/sin-brazos/capitoneado/1/",
+            "precioRegular": 2009,
+            "precioNormal": 1649,
+            "precioVenta": 1199,
+            "stock": 13,
+            "sku": "K32153NX10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "modelo-de-colchón": "Sarki",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+}
