@@ -32,39 +32,6 @@
                     "modelo-de-cabecera": "Cuadros 2"
                 }
             ]
-        },
-        {
-            "categoría": "dormitorios",
-            "tamaño": "king",
-            "modelo-de-colchón": "sarki",
-            "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 2 + VELADOR SHELTER - BEIGE CLARO",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/aereas-con-patas/bloques/sin-brazos/cuadros-2/18/",
-            "precioRegular": 3599,
-            "precioNormal": 2899,
-            "precioVenta": 1999,
-            "stock": 9,
-            "sku": "K324236N23",
-            "tipo-de-envio": "Gratis",
-            "descripcion":[
-                {
-                    "categorías": "dormitorios",
-                    "tamaño": "king",
-                    "modelo-de-colchón": "sarki",
-                    "línea": "americanos",
-                    "cajones": "si",
-                    "base-encajonada": "No",
-                    "piecera": "no",
-                    "veladores": "no",
-                    "baúl": "no",
-                    "madera": "pino",
-                    "tipo-de-cabecera": "Aéreas con patas",
-                    "línea-de-cabecera": "tapizadas",
-                    "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Cuadros 2"
-                }
-            ]
         }
     ]
 }

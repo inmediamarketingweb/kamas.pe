@@ -92,35 +92,6 @@
             "tamaño": "2 plazas",
             "modelo-de-colchón": "adel",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/2-plazas/clasicos/adel/4/",
-            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL CLASICA - VERDE LORO",
-            "fotos": "/assets/imagenes/productos/dormitorios/clasicos/2-plazas/adel/pedestales/brazos-rectos/clasica-1/4/",
-            "precioRegular": 1399,
-            "precioNormal": 1099,
-            "precioVenta": 799,
-            "stock": 13,
-            "sku": "K312212N13",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "dormitorios",
-                    "tamaño": "2 plazas",
-                    "modelo-de-colchón": "Adel",
-                    "línea": "americanos",
-                    "cajones": "No",
-                    "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Clásica 1"
-                }
-            ]
-        },
-        {
-            "categoría": "dormitorios",
-            "tamaño": "2 plazas",
-            "modelo-de-colchón": "adel",
-            "línea": "americanos",
             "ruta": "/productos/dormitorios/2-plazas/clasicos/adel/5/",
             "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL CLASICA - ROJO",
             "fotos": "/assets/imagenes/productos/dormitorios/clasicos/2-plazas/adel/pedestales/brazos-rectos/clasica-1/5/",
@@ -200,35 +171,6 @@
                     "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Brazos rectos",
                     "modelo-de-cabecera": "Clásica 1"
-                }
-            ]
-        },
-        {
-            "categoría": "dormitorios",
-            "tamaño": "2 plazas",
-            "modelo-de-colchón": "adel",
-            "línea": "americanos",
-            "ruta": "/productos/dormitorios/2-plazas/clasicos/adel/9/",
-            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA AÉREA CLÁSICA 1 - CHOCOLATE",
-            "fotos": "/assets/imagenes/productos/dormitorios/clasicos/2-plazas/adel/pedestales/brazos-rectos/clasica-2/1/",
-            "precioRegular": 1299,
-            "precioNormal": 999,
-            "precioVenta": 699,
-            "stock": 13,
-            "sku": "K312212N18",
-            "tipo-de-envio": "Envío preferente",
-            "descripcion":[
-                {
-                    "categoría": "dormitorios",
-                    "tamaño": "2 plazas",
-                    "modelo-de-colchón": "Adel",
-                    "línea": "americanos",
-                    "cajones": "No",
-                    "base-encajonada": "No",
-                    "tipo-de-cabecera": "Aérea con patas",
-                    "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Clásica 2"
                 }
             ]
         }
