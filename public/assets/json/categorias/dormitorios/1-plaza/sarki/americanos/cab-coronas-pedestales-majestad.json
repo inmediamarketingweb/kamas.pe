@@ -113,35 +113,6 @@
                     "modelo-de-cabecera": "Majestad"
                 }
             ]
-        },
-        {
-            "categoría": "dormitorios",
-            "tamaño": "1 plaza",
-            "línea": "americanos",
-            "modelo": "sarki",
-            "ruta": "/productos/dormitorios/1-plaza-y-media/americanos/sarki/19/",
-            "nombre": "DORMITORIO 1 PLAZA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL MAJESTAD - AZUL NOCHE",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/pedestales/coronas/brazos-curvos/majestad/6/",
-            "precioRegular": 1999,
-            "precioNormal": 1459,
-            "precioVenta": 1099,
-            "stock": 13,
-            "sku": "K321135NX15",
-            "tipo-de-envio": "Gratis",
-            "descripcion":[
-                {
-                    "categoría": "dormitorios",
-                    "tamaño": "1 plaza",
-                    "línea": "americanos",
-                    "cajones": "No",
-                    "base-encajonada": "No",
-                    "modelo-de-colchón": "Sarki",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "coronas",
-                    "brazos-de-cabecera": "Brazos curvos",
-                    "modelo-de-cabecera": "Majestad"
-                }
-            ]
         }
     ]
 }

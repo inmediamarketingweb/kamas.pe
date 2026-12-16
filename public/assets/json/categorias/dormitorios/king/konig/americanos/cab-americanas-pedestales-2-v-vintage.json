@@ -22,36 +22,7 @@
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestal",
-                    "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Capitoneada"
-                }
-            ]
-        },
-        {
-            "categoría": "dormitorios",
-            "tamaño": "king",
-            "modelo-de-colchón": "konig",
-            "línea": "americanos",
-            "ruta": "/productos/dormitorios/king/americanos/konig/11/",
-            "nombre": "DORMITORIO AMERICANO KING + COLCHÓN KAMAS KONIG + CABECERA PEDESTAL EMPERATRIZ + 2 VELADORES VINTAGE - CHOCOLATE",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/konig/pedestales/americanas/brazos-rectos/emperatriz/2/",
-            "precioRegular": 4999,
-            "precioNormal": 4149,
-            "precioVenta": 3049,
-            "stock": 13,
-            "sku": "K3242113N20",
-            "tipo-de-envio": "Gratis",
-            "descripcion":[
-                {
-                    "categoría": "dormitorios",
-                    "tamaño": "king",
-                    "modelo-de-colchón": "konig",
-                    "línea": "americanos",
-                    "cajones": "No",
-                    "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestal",
+                    "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Brazos rectos",
                     "modelo-de-cabecera": "Capitoneada"
@@ -80,7 +51,7 @@
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestal",
+                    "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Brazos rectos",
                     "modelo-de-cabecera": "Capitoneada"
