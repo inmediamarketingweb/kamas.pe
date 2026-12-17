@@ -18,26 +18,16 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
-    background: var(--color-1);
-    color: var(--white);
-    padding: 2px 5px;
-    border-radius: 3px;
-    font-weight: bold;
-    z-index: 1;
-
-    display: none !important;
-}
-
-.product-page-images-global .product-page-discount{
     position: absolute;
-    left: 110px;
+    left: 118px;
     top: 10px;
 
-    padding: 3px 8px;
-    font-size: 16px;
-
-    display: none !important;
+    background: crimson;
+    color: var(--white);
+    padding: 6px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+    z-index: 10;
 }
 
 .product-page-brand{

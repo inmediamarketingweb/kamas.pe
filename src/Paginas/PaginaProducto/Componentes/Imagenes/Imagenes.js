@@ -254,8 +254,8 @@ function Imagenes({
 
     // ===== Descuento =====
     const descuento = Math.round(
-        ((producto.precioNormal - producto.precioVenta) * 100) /
-            producto.precioNormal
+        ((producto.precioRegular - producto.precioVenta) * 100) /
+            producto.precioRegular
     );
 
     // ===== Mostrar colores =====
@@ -318,16 +318,15 @@ function Imagenes({
         return true;
     };
 
-    const mostrarColores = debeMostrarColores(producto);
+    // const mostrarColores = debeMostrarColores(producto);
 
     if (imagenesResueltas.length === 0) {
         return (
             <div className="product-page-images-global">
-                <span className="product-page-discount">-{descuento}%</span>
+                {/* <span className="product-page-discount">Descuento del -{descuento}%</span> */}
                 <div className="product-page-images-container">
                     <div className="product-page-images-content">
-                        <div
-                            style={{
+                        <div style={{
                                 width: '100%',
                                 aspectRatio: '1 / 1',
                                 background: '#f5f5f5',
@@ -336,9 +335,7 @@ function Imagenes({
                                 justifyContent: 'center',
                                 color: '#888',
                             }}
-                        >
-                            Sin imágenes
-                        </div>
+                        >Sin imágenes</div>
                     </div>
                 </div>
             </div>
@@ -346,75 +343,29 @@ function Imagenes({
     }
 
     return (
-        <div
-            className={`product-page-images-global ${
-                producto.stock === 0 ? 'sin-stock' : ''
-            }`}
-        >
-            <span className="product-page-discount">-{descuento}%</span>
+        <div className={`product-page-images-global ${ producto.stock === 0 ? 'sin-stock' : '' }`}>
+                <span className="product-page-discount">Descuento -{descuento}%</span>
 
             <div className="product-page-images-miniatures-container">
                 <ul className="product-page-images-miniatures">
                     {imagenesResueltas.map((imgData, i) => (
-                        <li
-                            key={i}
-                            className={i === currentIndex ? 'active' : ''}
-                            onClick={() => navigateTo(i)}
-                        >
-                            <LazyImage
-                                width={isSmallScreen ? 54 : 80}
-                                height={isSmallScreen ? 54 : 80}
-                                src={imgData.mainSrc}
-                                srcs={imgData.fallbackSrcs}
-                                alt={producto.nombre}
-                                onLoad={(urlCargada) =>
-                                    setUrlsCargadas((prev) => ({
-                                        ...prev,
-                                        [i]: urlCargada,
-                                    }))
-                                }
-                            />
+                        <li key={i} className={i === currentIndex ? 'active' : ''} onClick={() => navigateTo(i)} >
+                            <LazyImage width={isSmallScreen ? 54 : 80} height={isSmallScreen ? 54 : 80} src={imgData.mainSrc} srcs={imgData.fallbackSrcs} alt={producto.nombre} onLoad={(urlCargada) => setUrlsCargadas((prev) => ({ ...prev, [i]: urlCargada, })) }/>
                         </li>
                     ))}
                 </ul>
             </div>
 
             <div className="product-page-images-container">
-                <div
-                    className="product-page-images-content"
-                    onMouseDown={handleMouseDown}
-                    onMouseUp={handleMouseUp}
-                    onMouseLeave={(e) => {
-                        handleMouseUp(e);
-                    }}
-                >
-                    <ul
-                        className="product-page-images"
-                        style={{
-                            transform: `translateX(-${currentIndex * 100}%)`,
-                        }}
-                    >
+                <div className="product-page-images-content" onMouseDown={handleMouseDown} onMouseUp={handleMouseUp} onMouseLeave={(e) => { handleMouseUp(e); }} >
+                    <ul className="product-page-images" style={{ transform: `translateX(-${currentIndex * 100}%)`, }}>
                         {imagenesResueltas.map((imgData, i) => {
                             const isActive = i === currentIndex;
-                            const candidatas = urlsCargadas[i]
-                                ? [
-                                      urlsCargadas[i],
-                                      imgData.mainSrc,
-                                      ...imgData.fallbackSrcs,
-                                  ].filter(Boolean)
-                                : [
-                                      imgData.mainSrc,
-                                      ...imgData.fallbackSrcs,
-                                  ].filter(Boolean);
+                            const candidatas = urlsCargadas[i] ? [ urlsCargadas[i], imgData.mainSrc, ...imgData.fallbackSrcs, ].filter(Boolean) : [ imgData.mainSrc, ...imgData.fallbackSrcs, ].filter(Boolean);
 
                             return (
                                 <li key={i}>
-                                    <div
-                                        ref={
-                                            isActive
-                                                ? zoomWrapperRef
-                                                : null
-                                        }
+                                    <div ref={ isActive ? zoomWrapperRef : null }
                                         className="zoom-wrapper-host"
                                         style={{
                                             position: 'relative',
@@ -422,10 +373,8 @@ function Imagenes({
                                             height: '100%',
                                         }}
                                     >
-                                        <ImagenConFallback
-                                            candidates={candidatas}
-                                            alt={producto.nombre}
-                                            width={
+                                        <ImagenConFallback candidates={candidatas}
+                                            alt={producto.nombre} width={
                                                 isSmallScreen ? 280 : 540
                                             }
                                             height={

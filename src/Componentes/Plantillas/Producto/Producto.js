@@ -59,25 +59,16 @@
 // //     }
 
 // //     if (categoriaSlug.includes("cabecera")) {
-// //         const desc0 = Array.isArray(producto.descripcion) ? producto.descripcion[0] : null;
+// //         // Solo se lee del producto raíz, con la clave exacta "línea-de-cabecera"
 // //         const tamaño =
 // //             producto["tamaño"] ||
 // //             producto["tamano"] ||
-// //             producto.tamaño ||
-// //             desc0?.["tamaño"] ||
-// //             desc0?.["tamano"] ||
 // //             "";
 // //         const linea =
-// //             producto["línea"] ||
-// //             producto["linea"] ||
-// //             producto.linea ||
-// //             desc0?.["línea"] ||
-// //             desc0?.["linea"] ||
+// //             producto["línea-de-cabecera"] ||
 // //             "";
 // //         const tipoCabecera =
 // //             producto["tipo-de-cabecera"] ||
-// //             producto.tipoDeCabecera ||
-// //             desc0?.["tipo-de-cabecera"] ||
 // //             "";
 
 // //         const partes = [
@@ -129,16 +120,6 @@
 // //     return "/" + partes.join("/") + "/";
 // // }
 
-// // function esAntesDeLas11() {
-// //     const ahora = new Date();
-// //     const hora = ahora.getHours();
-// //     return hora < 11;
-// // }
-
-// // function normalizarSku(sku) {
-// //     return String(sku || "").trim().toUpperCase();
-// // }
-
 // // const EXTENSIONES_IMAGEN = ["webp", "jpg", "png", "jfif"];
 
 // // export function Producto({
@@ -146,25 +127,10 @@
 // //     truncate,
 // //     onToggleFavorite,
 // //     isFavorite,
-// //     skusOfertas = [],
-// //     isOfferActive = true,
-// //     skusParaHoy = [],
 // // }) {
-// //     useEffect(() => {
-// //         if (
-// //             process.env.NODE_ENV === "development" &&
-// //             isOfferActive === undefined
-// //         ) {
-// //             console.warn(
-// //                 "Producto: isOfferActive fue undefined, usando valor por defecto true"
-// //             );
-// //         }
-// //     }, [isOfferActive]);
-
 // //     const [secondImageError, setSecondImageError] = useState(false);
-// //     const [esAntes11, setEsAntes11] = useState(() => esAntesDeLas11());
 
-// //     // 🔽 NUEVO: controla cuándo la imagen real terminó de cargar
+// //     // 🔽 controla cuándo la imagen real terminó de cargar
 // //     const [imageLoaded, setImageLoaded] = useState(false);
 
 // //     const handleImageLoaded = useCallback(() => {
@@ -172,72 +138,31 @@
 // //     }, []);
 
 // //     const handleImageError = useCallback(() => {
-// //         // Si TODAS las fuentes fallan, mantenemos el skeleton visible
-// //         // (o podrías setear un flag "imageError" para mostrar placeholder fijo)
 // //         setImageLoaded(false);
 // //     }, []);
 
-// //     useEffect(() => {
-// //         const intervalId = setInterval(() => {
-// //             setEsAntes11(esAntesDeLas11());
-// //         }, 60 * 1000);
+// //     const { precioFinal, descuentoTotal, tipoEnvioClase } = useMemo(() => {
+// //         const finalPrice = producto.precioVenta;
 
-// //         const handleVisibility = () => {
-// //             if (!document.hidden) setEsAntes11(esAntesDeLas11());
+// //         const descuento = Math.round(
+// //             ((producto.precioRegular - finalPrice) * 100) / producto.precioRegular
+// //         );
+
+// //         const envioClase =
+// //             producto["tipo-de-envio"] === "Gratis"
+// //                 ? "envio-gratis"
+// //                 : producto["tipo-de-envio"] === "Envío preferente"
+// //                 ? "envio-preferente"
+// //                 : producto["tipo-de-envio"] === "Envío aplicado"
+// //                 ? "envio-aplicado"
+// //                 : "";
+
+// //         return {
+// //             precioFinal: finalPrice,
+// //             descuentoTotal: descuento,
+// //             tipoEnvioClase: envioClase,
 // //         };
-// //         document.addEventListener("visibilitychange", handleVisibility);
-
-// //         return () => {
-// //             clearInterval(intervalId);
-// //             document.removeEventListener("visibilitychange", handleVisibility);
-// //         };
-// //     }, []);
-
-// //     const { estaEnOfertas, precioFinal, descuentoTotal, tipoEnvioClase } =
-// //         useMemo(() => {
-// //             const skuNorm = normalizarSku(producto.sku);
-
-// //             const enOfertas =
-// //                 isOfferActive &&
-// //                 skusOfertas.some((s) => normalizarSku(s) === skuNorm);
-
-// //             const finalPrice = enOfertas
-// //                 ? Math.round(producto.precioVenta * 0.95)
-// //                 : producto.precioVenta;
-
-// //             const descuentoOrig = Math.round(
-// //                 ((producto.precioRegular - producto.precioVenta) * 100) /
-// //                     producto.precioRegular
-// //             );
-
-// //             const totalDiscount = enOfertas
-// //                 ? Math.round(
-// //                       ((producto.precioRegular - finalPrice) * 100) /
-// //                           producto.precioRegular
-// //                   )
-// //                 : descuentoOrig;
-
-// //             const envioClase =
-// //                 producto["tipo-de-envio"] === "Gratis"
-// //                     ? "envio-gratis"
-// //                     : producto["tipo-de-envio"] === "Envío preferente"
-// //                     ? "envio-preferente"
-// //                     : producto["tipo-de-envio"] === "Envío aplicado"
-// //                     ? "envio-aplicado"
-// //                     : "";
-
-// //             return {
-// //                 estaEnOfertas: enOfertas,
-// //                 precioFinal: finalPrice,
-// //                 descuentoTotal: totalDiscount,
-// //                 tipoEnvioClase: envioClase,
-// //             };
-// //         }, [producto, isOfferActive, skusOfertas]);
-
-// //     const esParaHoy = useMemo(() => {
-// //         const skuNorm = normalizarSku(producto.sku);
-// //         return skusParaHoy.some((s) => normalizarSku(s) === skuNorm);
-// //     }, [producto.sku, skusParaHoy]);
+// //     }, [producto]);
 
 // //     const [imageSize, setImageSize] = useState(200);
 
@@ -304,7 +229,6 @@
 // //                         </span>
 // //                     )}
 
-// //                     {/* 🔽 SKELETON de la imagen: solo mientras no cargó */}
 // //                     {!imageLoaded && (
 // //                         <div
 // //                             className="product-skeleton product-skeleton-image"
@@ -346,23 +270,6 @@
 // //                             favorite
 // //                         </span>
 // //                     </button>
-
-// //                     {isOfferActive && estaEnOfertas && (
-// //                         <div className="prd-card-offert">
-// //                             <div className="product-card-ofert">
-// //                                 <span>Oferta ⏰</span>
-// //                             </div>
-
-// //                             <div className="product-card-separar">
-// //                                 <span className="material-symbols-outlined">
-// //                                     sell
-// //                                 </span>
-// //                                 <p>
-// //                                     Separa con <b>S/100</b>
-// //                                 </p>
-// //                             </div>
-// //                         </div>
-// //                     )}
 // //                 </div>
 
 // //                 <a
@@ -379,7 +286,6 @@
 // //                     <div className="d-flex-column">
 // //                         <span className="product-card-brand">KAMAS</span>
 
-// //                         {/* 🔽 Estrellas + nombre: skeleton o contenido real */}
 // //                         {!imageLoaded ? (
 // //                             <div
 // //                                 className="d-flex-column product-skeleton-stack"
@@ -423,7 +329,6 @@
 // //                         )}
 // //                     </div>
 
-// //                     {/* 🔽 Precios: skeleton o contenido real */}
 // //                     {!imageLoaded ? (
 // //                         <div
 // //                             className="product-skeleton-row"
@@ -447,25 +352,13 @@
 // //                             </div>
 
 // //                             <div className="d-flex-column">
-// //                                 {isOfferActive && estaEnOfertas ? (
-// //                                     <div className="d-flex-column">
-// //                                         <span className="product-card-sale-price product-card-sale-price-offer">
-// //                                             S/.{producto.precioVenta}
-// //                                         </span>
-// //                                         <span className="product-card-sale-price-final">
-// //                                             S/.{precioFinal}
-// //                                         </span>
-// //                                     </div>
-// //                                 ) : (
-// //                                     <span className="product-card-sale-price">
-// //                                         S/.{precioFinal}
-// //                                     </span>
-// //                                 )}
+// //                                 <span className="product-card-sale-price">
+// //                                     S/.{precioFinal}
+// //                                 </span>
 // //                             </div>
 // //                         </div>
 // //                     )}
 
-// //                     {/* 🔽 Badges de envío: skeleton o contenido real */}
 // //                     {!imageLoaded ? (
 // //                         <div
 // //                             className="product-skeleton-row product-skeleton-row-left"
@@ -476,25 +369,6 @@
 // //                         </div>
 // //                     ) : (
 // //                         <div className="w-100 d-flex-center-left gap-5">
-// //                             {esParaHoy && (
-// //                                 <div className="delivery-today-tomorrow">
-// //                                     <span className="material-symbols-outlined">
-// //                                         schedule
-// //                                     </span>
-// //                                     <p className="text">
-// //                                         {esAntes11
-// //                                             ? "Recíbelo hoy"
-// //                                             : "Entrega mañana"}
-// //                                     </p>
-
-// //                                     <div className="dtt-message">
-// //                                         {esAntes11
-// //                                             ? "Confirma tu pedido antes de las 11:00 am y recibelo hoy mismo"
-// //                                             : "Confirma tu pedido hoy y recíbelo mañana mismo"}
-// //                                     </div>
-// //                                 </div>
-// //                             )}
-
 // //                             <div
 // //                                 className={`product-card-tipo-de-envio ${tipoEnvioClase}`}
 // //                             >
@@ -531,6 +405,7 @@
 // //         medida: PropTypes.string,
 // //         línea: PropTypes.string,
 // //         linea: PropTypes.string,
+// //         "línea-de-cabecera": PropTypes.string,
 // //         formato: PropTypes.string,
 // //         material: PropTypes.string,
 // //         "modelo-de-colchón": PropTypes.string,
@@ -539,16 +414,10 @@
 // //         "tipo-de-cabecera": PropTypes.string,
 // //         tipoDeCabecera: PropTypes.string,
 // //         "tipo-de-envio": PropTypes.string,
-// //         novedades: PropTypes.string,
-// //         oferta: PropTypes.string,
-// //         "solo-por-horas": PropTypes.string,
 // //     }).isRequired,
 // //     truncate: PropTypes.func.isRequired,
 // //     onToggleFavorite: PropTypes.func.isRequired,
 // //     isFavorite: PropTypes.bool.isRequired,
-// //     skusOfertas: PropTypes.arrayOf(PropTypes.string),
-// //     isOfferActive: PropTypes.bool,
-// //     skusParaHoy: PropTypes.arrayOf(PropTypes.string),
 // // };
 
 // import PropTypes from "prop-types";
@@ -612,25 +481,16 @@
 //     }
 
 //     if (categoriaSlug.includes("cabecera")) {
-//         const desc0 = Array.isArray(producto.descripcion) ? producto.descripcion[0] : null;
+//         // Solo se lee del producto raíz, con la clave exacta "línea-de-cabecera"
 //         const tamaño =
 //             producto["tamaño"] ||
 //             producto["tamano"] ||
-//             producto.tamaño ||
-//             desc0?.["tamaño"] ||
-//             desc0?.["tamano"] ||
 //             "";
 //         const linea =
-//             producto["línea"] ||
-//             producto["linea"] ||
-//             producto.linea ||
-//             desc0?.["línea"] ||
-//             desc0?.["linea"] ||
+//             producto["línea-de-cabecera"] ||
 //             "";
 //         const tipoCabecera =
 //             producto["tipo-de-cabecera"] ||
-//             producto.tipoDeCabecera ||
-//             desc0?.["tipo-de-cabecera"] ||
 //             "";
 
 //         const partes = [
@@ -661,6 +521,19 @@
 //             "productos",
 //             categoriaSlug,
 //             subcategoria ? slugify(subcategoria) : "",
+//             linea ? slugify(linea) : "",
+//             sku ? String(sku).trim() : "",
+//         ].filter(Boolean);
+
+//         return "/" + partes.join("/") + "/";
+//     }
+
+//     // ✅ NUEVO: categoría pet → /productos/pet/:linea/:sku/
+//     if (categoriaSlug === "pet") {
+//         const linea = producto["línea"] || producto.linea || "";
+//         const partes = [
+//             "productos",
+//             categoriaSlug,
 //             linea ? slugify(linea) : "",
 //             sku ? String(sku).trim() : "",
 //         ].filter(Boolean);
@@ -967,6 +840,7 @@
 //         medida: PropTypes.string,
 //         línea: PropTypes.string,
 //         linea: PropTypes.string,
+//         "línea-de-cabecera": PropTypes.string,
 //         formato: PropTypes.string,
 //         material: PropTypes.string,
 //         "modelo-de-colchón": PropTypes.string,
@@ -1006,6 +880,7 @@ export function construirRutaProducto(producto) {
     const categoriaSlug = slugify(categoriaOriginal);
     const sku = producto.sku || "";
 
+    // ===== COLCHONES =====
     if (categoriaSlug.includes("colchon")) {
         if (producto.ruta && typeof producto.ruta === "string") {
             return producto.ruta;
@@ -1025,6 +900,7 @@ export function construirRutaProducto(producto) {
         return "/" + partes.join("/") + "/";
     }
 
+    // ===== DORMITORIOS =====
     if (categoriaSlug.includes("dormitorio")) {
         const tamaño = producto.tamaño || producto["tamaño"] || producto.medida || "";
         const modelo = producto["modelo-de-colchón"] || producto["modelo-de-colchon"] || producto.modelo || "";
@@ -1041,18 +917,11 @@ export function construirRutaProducto(producto) {
         return "/" + partes.join("/") + "/";
     }
 
+    // ===== CABECERAS =====
     if (categoriaSlug.includes("cabecera")) {
-        // Solo se lee del producto raíz, con la clave exacta "línea-de-cabecera"
-        const tamaño =
-            producto["tamaño"] ||
-            producto["tamano"] ||
-            "";
-        const linea =
-            producto["línea-de-cabecera"] ||
-            "";
-        const tipoCabecera =
-            producto["tipo-de-cabecera"] ||
-            "";
+        const tamaño = producto["tamaño"] || producto["tamano"] || "";
+        const linea = producto["línea-de-cabecera"] || "";
+        const tipoCabecera = producto["tipo-de-cabecera"] || "";
 
         const partes = [
             "productos",
@@ -1066,6 +935,7 @@ export function construirRutaProducto(producto) {
         return "/" + partes.join("/") + "/";
     }
 
+    // ===== COMPLEMENTOS =====
     if (categoriaSlug.includes("complemento")) {
         const subcategoria =
             producto.subcategoría ||
@@ -1089,6 +959,21 @@ export function construirRutaProducto(producto) {
         return "/" + partes.join("/") + "/";
     }
 
+    // ===== PET =====
+    if (categoriaSlug === "pet") {
+        const linea = producto["línea"] || producto.linea || "";
+        const partes = [
+            "productos",
+            categoriaSlug,
+            linea ? slugify(linea) : "",
+            sku ? String(sku).trim() : "",
+        ].filter(Boolean);
+
+        return "/" + partes.join("/") + "/";
+    }
+
+    // ===== CAMAS / SOFAS / GENÉRICO =====
+    // /productos/:categoria/:tamano/:linea/:sku/
     const tamaño = producto.tamaño || producto["tamaño"] || producto.medida || "";
     const linea = producto["línea"] || producto.linea || producto.formato || "";
 
@@ -1112,8 +997,6 @@ export function Producto({
     isFavorite,
 }) {
     const [secondImageError, setSecondImageError] = useState(false);
-
-    // 🔽 controla cuándo la imagen real terminó de cargar
     const [imageLoaded, setImageLoaded] = useState(false);
 
     const handleImageLoaded = useCallback(() => {
