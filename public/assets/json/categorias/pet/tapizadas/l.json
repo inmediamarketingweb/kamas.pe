@@ -2,7 +2,7 @@
     "productos":[
         {
             "categoría": "pet",
-            "subcategoría": "camas tapizadas",
+            "línea": "camas tapizadas",
             "tamaño": "l",
             "nombre": "CAMA PET TAPIZADA ENCAJONADA + CABECERA PEDESTAL CAPITONEADA - PLOMO",
             "fotos": "/assets/imagenes/productos/pet/tapizadas/2/",
@@ -15,7 +15,7 @@
             "descripcion":[
                 {
                     "categoría": "pet",
-                    "subcategoría": "camas tapizadas",
+                    "línea": "camas tapizadas",
                     "tamaño": "l",
                     "cajones": "No",
                     "base-encajonada": "Si"
@@ -24,7 +24,7 @@
         },
         {
             "categoría": "pet",
-            "subcategoría": "camas tapizadas",
+            "línea": "camas tapizadas",
             "tamaño": "l",
             "nombre": "CAMA PET TAPIZADA ENCAJONADA + CABECERA PEDESTAL CAPITONEADA - IKER PALO ROSA",
             "fotos": "/assets/imagenes/productos/pet/tapizadas/3/",
@@ -37,7 +37,7 @@
             "descripcion":[
                 {
                     "categoría": "pet",
-                    "subcategoría": "camas tapizadas",
+                    "línea": "camas tapizadas",
                     "tamaño": "l",
                     "cajones": "No",
                     "base-encajonada": "Si"
@@ -46,7 +46,7 @@
         },
         {
             "categoría": "pet",
-            "subcategoría": "camas tapizadas",
+            "línea": "camas tapizadas",
             "tamaño": "l",
             "nombre": "CAMA PET TAPIZADA ENCAJONADA + CABECERA PEDESTAL CAPITONEADA - MORO",
             "fotos": "/assets/imagenes/productos/pet/tapizadas/4/",
@@ -59,7 +59,7 @@
             "descripcion":[
                 {
                     "categoría": "pet",
-                    "subcategoría": "camas tapizadas",
+                    "línea": "camas tapizadas",
                     "tamaño": "l",
                     "cajones": "No",
                     "base-encajonada": "Si"
@@ -68,7 +68,7 @@
         },
         {
             "categoría": "pet",
-            "subcategoría": "camas tapizadas",
+            "línea": "camas tapizadas",
             "tamaño": "l",
             "nombre": "CAMA PET TAPIZADA ENCAJONADA + CABECERA PEDESTAL CAPITONEADA - AZUL NOCHE",
             "fotos": "/assets/imagenes/productos/pet/tapizadas/5/",
@@ -81,7 +81,7 @@
             "descripcion":[
                 {
                     "categoría": "pet",
-                    "subcategoría": "camas tapizadas",
+                    "línea": "camas tapizadas",
                     "tamaño": "l",
                     "cajones": "No",
                     "base-encajonada": "Si"
