@@ -1,8 +1,4 @@
-import React from "react";
 import { Helmet } from "react-helmet";
-
-import Header from '../../../../Componentes/Header/Header';
-import Footer from '../../../../Componentes/Footer/Footer';
 
 function RecomendacionesCabeceras(){
     return(
@@ -11,8 +7,6 @@ function RecomendacionesCabeceras(){
                 <title>Recomendaciones de uso - Cabeceras | Kamas</title>
             </Helmet>
 
-            <Header/>
-
             <main>
                 <div className='block-container'>
                     <section className='block-content d-flex-center-center'>
@@ -20,8 +14,6 @@ function RecomendacionesCabeceras(){
                     </section>
                 </div>
             </main>
-
-            <Footer/>
         </>
     )
 }
