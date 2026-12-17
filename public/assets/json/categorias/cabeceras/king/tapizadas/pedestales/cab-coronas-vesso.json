@@ -2,10 +2,10 @@
     "productos":[
         {
             "id": 102,
-            "categoria": "cabeceras",
-            "subcategoria": "pedestales",
             "tamaño": "king",
-            "ruta": "/productos/cabeceras/king/pedestales/22/",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "pedestales",
             "nombre": "CABECERA PEDESTAL KING VESSO - AZUL ELECTRICO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/pedestales/coronas/brazos-curvos/vesso/2/",
             "precioRegular": 1619,
@@ -14,12 +14,14 @@
             "stock": 9,
             "sku": "K54242N16",
             "tipo-de-envio": "Envío preferente",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
-                    "línea": "Americana",
+                    "marca": "kamas",
                     "tamaño": "King",
-                    "tipo-de-cabecera": "Pedestal",
-                    "diseño-de-cabecera": "Corona",
+                    "línea-de-cabecera": "tapizadas",
+                    "madera": "pino",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Coronas",
                     "brazos-de-cabecera": "Brazos curvos",
                     "modelo-de-cabecera": "Vesso"
                 }
@@ -27,9 +29,10 @@
         },
         {
             "id": 103,
-            "categoria": "cabeceras",
-            "subcategoria": "pedestales",
             "tamaño": "king",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "pedestales",
             "ruta": "/productos/cabeceras/king/pedestales/23/",
             "nombre": "CABECERA PEDESTAL KING VESSO - ROJO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/pedestales/coronas/brazos-curvos/vesso/3/",
@@ -39,12 +42,14 @@
             "stock": 9,
             "sku": "K54242N17",
             "tipo-de-envio": "Envío preferente",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
-                    "línea": "Americana",
+                    "marca": "kamas",
                     "tamaño": "King",
-                    "tipo-de-cabecera": "Pedestal",
-                    "diseño-de-cabecera": "Corona",
+                    "línea-de-cabecera": "tapizadas",
+                    "madera": "pino",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Coronas",
                     "brazos-de-cabecera": "Brazos curvos",
                     "modelo-de-cabecera": "Vesso"
                 }
@@ -52,9 +57,10 @@
         },
         {
             "id": 105,
-            "categoria": "cabeceras",
-            "subcategoria": "pedestales",
             "tamaño": "king",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "pedestales",
             "ruta": "/productos/cabeceras/king/pedestales/25/",
             "nombre": "CABECERA PEDESTAL KING VESSO - LILA",
             "fotos": "/assets/imagenes/productos/cabeceras/king/pedestales/coronas/brazos-curvos/vesso/5/",
@@ -64,12 +70,14 @@
             "stock": 9,
             "sku": "K54242N19",
             "tipo-de-envio": "Envío preferente",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
-                    "línea": "Americana",
+                    "marca": "kamas",
                     "tamaño": "King",
-                    "tipo-de-cabecera": "Pedestal",
-                    "diseño-de-cabecera": "Corona",
+                    "línea-de-cabecera": "tapizadas",
+                    "madera": "pino",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Coronas",
                     "brazos-de-cabecera": "Brazos curvos",
                     "modelo-de-cabecera": "Vesso"
                 }

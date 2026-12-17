@@ -18,23 +18,45 @@
         "/assets/json/categorias/cabeceras/2-plazas/tapizadas/pedestales/cab-corporativas.json",
         "/assets/json/categorias/cabeceras/2-plazas/tapizadas/pedestales/cab-infantiles.json",
 
-        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-americanas.json",
-        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-bloques.json",
-        "/assets/json/categorias/cabeceras/queen/de-madera/aereas-con-patas/madera-cedro.json",
-        "/assets/json/categorias/cabeceras/queen/de-madera/aereas-con-patas/madera-tornillo.json",
-
         "/assets/json/categorias/cabeceras/queen/con-led/aereas-con-patas/madera-cedro.json",
 
         "/assets/json/categorias/cabeceras/queen/con-veladores-integrados/aereas-con-patas/madera-tornillo.json",
 
+        "/assets/json/categorias/cabeceras/queen/de-madera/aereas-con-patas/madera-cedro.json",
+        "/assets/json/categorias/cabeceras/queen/de-madera/aereas-con-patas/madera-tornillo.json",
 
-        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-americanas.json",
-        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-bloques.json",
-        "/assets/json/categorias/cabeceras/king/de-madera/aereas-con-patas/madera-cedro.json",
-        "/assets/json/categorias/cabeceras/king/de-madera/aereas-con-patas/madera-tornillo.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/aereas/cab-bloques.json",
+
+        "/assets/json/categorias/cabeceras/queen/tapizadas/aereas-con-patas/cab-americanas.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/aereas-con-patas/cab-bloques.json",
+
+        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-americanas.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-bloques.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-con-marco-2-veladores-madera.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-con-marco.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-coronas-majestad.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-coronas-princesa.json",
+        "/assets/json/categorias/cabeceras/queen/tapizadas/pedestales/cab-coronas-vesso.json",
+
 
         "/assets/json/categorias/cabeceras/king/con-led/aereas-con-patas/madera-cedro.json",
 
-        "/assets/json/categorias/cabeceras/king/con-veladores-integrados/aereas-con-patas/madera-tornillo.json"
+        "/assets/json/categorias/cabeceras/king/con-veladores-integrados/aereas-con-patas/madera-tornillo.json",
+
+        "/assets/json/categorias/cabeceras/king/de-madera/aereas-con-patas/madera-cedro.json",
+        "/assets/json/categorias/cabeceras/king/de-madera/aereas-con-patas/madera-tornillo.json",
+
+        "/assets/json/categorias/cabeceras/king/tapizadas/aereas/cab-bloques.json",
+
+        "/assets/json/categorias/cabeceras/king/tapizadas/aereas-con-patas/cab-americanas.json",
+        "/assets/json/categorias/cabeceras/king/tapizadas/aereas-con-patas/cab-bloques.json",
+
+        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-americanas.json",
+        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-bloques.json",
+        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-con-marco-2-veladores-madera.json",
+        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-con-marco.json",
+        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-coronas-majestad.json",
+        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-coronas-princesa.json",
+        "/assets/json/categorias/cabeceras/king/tapizadas/pedestales/cab-coronas-vesso.json"
     ]
 }
