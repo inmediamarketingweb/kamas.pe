@@ -6,6 +6,7 @@
 
 // import { Producto } from '../../Componentes/Plantillas/Producto/Producto';
 // import { cargarTodosLosProductos } from '../../utils/loadProductos';
+// import Paginacion from '../Productos/Componentes/Paginacion/Paginacion';
 
 // function PaginaBusqueda() {
 //     const [productos, setProductos] = useState([]);
@@ -13,7 +14,8 @@
 //     const [currentPage, setCurrentPage] = useState(1);
 //     const [loading, setLoading] = useState(true);
 //     const [error, setError] = useState(null);
-//     const itemsPerPage = 50;
+//     const itemsPerPage = 20;
+
 //     const location = useLocation();
 //     const queryParams = new URLSearchParams(location.search);
 //     const query = queryParams.get('query') || '';
@@ -21,6 +23,7 @@
 //     const normalizeStr = (str = '') =>
 //         String(str).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
+//     // Carga de productos (usa caché compartida con SearchBar)
 //     useEffect(() => {
 //         let cancelado = false;
 
@@ -61,6 +64,7 @@
 //             return;
 //         }
 
+//         console.log(`🔍 Buscando: "${query}" en ${productos.length} productos`);
 //         const tokens = normalizeStr(query).split(' ').filter(Boolean);
 
 //         const filtered = productos.filter((producto) => {
@@ -88,26 +92,16 @@
 //     const totalItems = filteredProductos.length;
 //     const totalPages = Math.ceil(totalItems / itemsPerPage);
 
-//     const getVisiblePages = () => {
-//         if (totalPages <= 5) {
-//             return Array.from({ length: totalPages }, (_, i) => i + 1);
-//         }
-//         if (currentPage <= 3) {
-//             return [1, 2, 3, 4, '...', totalPages];
-//         }
-//         if (currentPage >= totalPages - 2) {
-//             return [1, '...', totalPages - 3, totalPages - 2, totalPages - 1, totalPages];
-//         }
-//         return [1, '...', currentPage - 1, currentPage, currentPage + 1, '...', totalPages];
-//     };
-
-//     const handlePageChange = (newPage) => {
-//         setCurrentPage(Math.max(1, Math.min(totalPages, newPage)));
-//     };
-
 //     const startIndex = (currentPage - 1) * itemsPerPage;
 //     const endIndex = startIndex + itemsPerPage;
 //     const currentProducts = filteredProductos.slice(startIndex, endIndex);
+
+//     // Al cambiar de página, subir al top de la sección de resultados
+//     const handlePageChange = (newPage) => {
+//         if (newPage < 1 || newPage > totalPages) return;
+//         setCurrentPage(newPage);
+//         window.scrollTo({ top: 0, behavior: 'smooth' });
+//     };
 
 //     const truncate = (str, maxLength) => {
 //         return str.length <= maxLength ? str : str.slice(0, maxLength) + '...';
@@ -140,15 +134,18 @@
 //             <main>
 //                 <div className="block-container">
 //                     <section className="block-content">
-//                         <div className="block-title-container d-flex-column-left gap-10">
-//                             <p className="block-title text-left">
-//                                 {query ? `Resultados para: ${query}` : 'Buscar productos'}
-//                             </p>
-//                             {!loading && !error && filteredProductos.length > 0 && (
-//                                 <p className="title text-left">
-//                                     {totalItems} productos encontrados
-//                                 </p>
-//                             )}
+//                         <div className="w-100 d-flex-column gap-10">
+//                             <p className="text font-bold">{query ? `Resultados para: ${query}` : 'Buscar productos'}</p>
+
+//                             <div className='w-100 d-flex-center-between gap-20'>
+//                                 {!loading && !error && filteredProductos.length > 0 && (
+//                                     <p className="text margin-right">{totalItems} productos encontrados</p>
+//                                 )}
+
+//                                 <div className='d-flex margin-left'>
+//                                     <Paginacion paginaActual={currentPage} totalPaginas={totalPages} onChange={handlePageChange} />
+//                                 </div>
+//                             </div>
 //                         </div>
 
 //                         <div className="search-products-content gap-10">
@@ -179,49 +176,7 @@
 //                                         ))}
 //                                     </ul>
 
-//                                     {totalPages > 1 && (
-//                                         <div className="pagination-controls d-grid-column-2-3">
-//                                             <button
-//                                                 className="pagination-arrow"
-//                                                 onClick={() => handlePageChange(currentPage - 1)}
-//                                                 disabled={currentPage === 1}
-//                                             >
-//                                                 <span className="material-symbols-outlined">
-//                                                     chevron_left
-//                                                 </span>
-//                                             </button>
-
-//                                             <div className="d-flex-center-center gap-5">
-//                                                 {getVisiblePages().map((page, index) =>
-//                                                     typeof page === 'number' ? (
-//                                                         <button
-//                                                             key={index}
-//                                                             className={`pagination-page ${
-//                                                                 currentPage === page ? 'active' : ''
-//                                                             }`}
-//                                                             onClick={() => handlePageChange(page)}
-//                                                         >
-//                                                             {page}
-//                                                         </button>
-//                                                     ) : (
-//                                                         <span key={index} className="pagination-ellipsis">
-//                                                             ...
-//                                                         </span>
-//                                                     )
-//                                                 )}
-//                                             </div>
-
-//                                             <button
-//                                                 className="pagination-arrow"
-//                                                 onClick={() => handlePageChange(currentPage + 1)}
-//                                                 disabled={currentPage === totalPages}
-//                                             >
-//                                                 <span className="material-symbols-outlined">
-//                                                     chevron_right
-//                                                 </span>
-//                                             </button>
-//                                         </div>
-//                                     )}
+//                                     <Paginacion paginaActual={currentPage} totalPaginas={totalPages} onChange={handlePageChange} />
 //                                 </div>
 //                             ) : (
 //                                 <div style={{ textAlign: 'center', padding: '40px' }}>
@@ -247,7 +202,7 @@
 
 // export default PaginaBusqueda;
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import Helmet from 'react-helmet';
 
@@ -255,22 +210,19 @@ import './Busqueda.css';
 
 import { Producto } from '../../Componentes/Plantillas/Producto/Producto';
 import { cargarTodosLosProductos } from '../../utils/loadProductos';
+import { buscarProductos } from '../../utils/buscarProductos';
 import Paginacion from '../Productos/Componentes/Paginacion/Paginacion';
 
 function PaginaBusqueda() {
     const [productos, setProductos] = useState([]);
-    const [filteredProductos, setFilteredProductos] = useState([]);
     const [currentPage, setCurrentPage] = useState(1);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
-    const itemsPerPage = 20;
+    const itemsPerPage = 60;
 
     const location = useLocation();
     const queryParams = new URLSearchParams(location.search);
     const query = queryParams.get('query') || '';
-
-    const normalizeStr = (str = '') =>
-        String(str).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
     // Carga de productos (usa caché compartida con SearchBar)
     useEffect(() => {
@@ -284,7 +236,6 @@ function PaginaBusqueda() {
                 const todos = await cargarTodosLosProductos();
 
                 if (!cancelado) {
-                    console.log(`📦 PáginaBusqueda: ${todos.length} productos disponibles`);
                     setProductos(todos);
                     setLoading(false);
                 }
@@ -305,36 +256,14 @@ function PaginaBusqueda() {
         };
     }, []);
 
-    // Filtrado
+    // Filtrado: misma lógica que el SearchBar (solo nombre y SKU)
+    const filteredProductos = useMemo(
+        () => buscarProductos(productos, query),
+        [productos, query]
+    );
+
+    // Volver a la página 1 cuando cambia la búsqueda
     useEffect(() => {
-        if (!query.trim()) {
-            setFilteredProductos([]);
-            setCurrentPage(1);
-            return;
-        }
-
-        console.log(`🔍 Buscando: "${query}" en ${productos.length} productos`);
-        const tokens = normalizeStr(query).split(' ').filter(Boolean);
-
-        const filtered = productos.filter((producto) => {
-            const normalizedNombre = normalizeStr(String(producto.nombre ?? ''));
-            const normalizedSKU = normalizeStr(String(producto.sku ?? ''));
-            const normalizedCategoria = normalizeStr(String(producto.categoria ?? ''));
-            const normalizedSubCategoria = normalizeStr(
-                String(producto.subcategoria ?? producto.subCategoria ?? '')
-            );
-
-            return tokens.every(
-                (token) =>
-                    normalizedNombre.includes(token) ||
-                    normalizedSKU.includes(token) ||
-                    normalizedCategoria.includes(token) ||
-                    normalizedSubCategoria.includes(token)
-            );
-        });
-
-        console.log(`✅ Resultados encontrados: ${filtered.length}`);
-        setFilteredProductos(filtered);
         setCurrentPage(1);
     }, [query, productos]);
 
@@ -345,7 +274,6 @@ function PaginaBusqueda() {
     const endIndex = startIndex + itemsPerPage;
     const currentProducts = filteredProductos.slice(startIndex, endIndex);
 
-    // Al cambiar de página, subir al top de la sección de resultados
     const handlePageChange = (newPage) => {
         if (newPage < 1 || newPage > totalPages) return;
         setCurrentPage(newPage);
@@ -384,15 +312,23 @@ function PaginaBusqueda() {
                 <div className="block-container">
                     <section className="block-content">
                         <div className="w-100 d-flex-column gap-10">
-                            <p className="text font-bold">{query ? `Resultados para: ${query}` : 'Buscar productos'}</p>
+                            <p className="text font-bold">
+                                {query ? `Resultados para: ${query}` : 'Buscar productos'}
+                            </p>
 
-                            <div className='w-100 d-flex-center-between gap-20'>
+                            <div className="w-100 d-flex-center-between gap-20">
                                 {!loading && !error && filteredProductos.length > 0 && (
-                                    <p className="text margin-right">{totalItems} productos encontrados</p>
+                                    <p className="text margin-right">
+                                        {totalItems} productos encontrados
+                                    </p>
                                 )}
 
-                                <div className='d-flex margin-left'>
-                                    <Paginacion paginaActual={currentPage} totalPaginas={totalPages} onChange={handlePageChange} />
+                                <div className="d-flex margin-left">
+                                    <Paginacion
+                                        paginaActual={currentPage}
+                                        totalPaginas={totalPages}
+                                        onChange={handlePageChange}
+                                    />
                                 </div>
                             </div>
                         </div>
@@ -412,9 +348,9 @@ function PaginaBusqueda() {
                             ) : filteredProductos.length > 0 ? (
                                 <div className="d-flex-column gap-10">
                                     <ul className="search-products d-grid-5-3-2fr">
-                                        {currentProducts.map((producto) => (
+                                        {currentProducts.map((producto, index) => (
                                             <Producto
-                                                key={producto.sku}
+                                                key={`${producto.sku}-${startIndex + index}`}
                                                 producto={producto}
                                                 truncate={truncate}
                                                 onToggleFavorite={handleToggleFavorite}
@@ -425,7 +361,11 @@ function PaginaBusqueda() {
                                         ))}
                                     </ul>
 
-                                    <Paginacion paginaActual={currentPage} totalPaginas={totalPages} onChange={handlePageChange} />
+                                    <Paginacion
+                                        paginaActual={currentPage}
+                                        totalPaginas={totalPages}
+                                        onChange={handlePageChange}
+                                    />
                                 </div>
                             ) : (
                                 <div style={{ textAlign: 'center', padding: '40px' }}>
