@@ -5,9 +5,8 @@
             "tamaño": "2 plazas",
             "modelo-de-colchón": "adel",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/2-plazas/americanos/adel/1/",
-            "nombre": "DORMITORIO AMERICANO 2 PLAZAS + COLCHÓN KAMAS ADEL + CABECERA AÉREA CAPITONEADA - NEGRO",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/adel/aereas-con-patas/lineales/sin-brazos/otros-modelos/1/",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA AÉREA LINEAL - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/4/",
             "precioRegular": 1999,
             "precioNormal": 1499,
             "precioVenta": 849,
@@ -22,10 +21,11 @@
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
+                    "Línea-de-cabecera": "Tapizadas",
                     "tipo-de-cabecera": "Aéreas con patas",
                     "diseño-de-cabecera": "Americanas",
                     "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Capitoneada"
+                    "modelo-de-cabecera": "Lineal"
                 }
             ]
         },
@@ -34,9 +34,8 @@
             "tamaño": "2 plazas",
             "modelo-de-colchón": "adel",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/2-plazas/clasicos/adel/9/",
             "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA AÉREA CLÁSICA 1 - CHOCOLATE",
-            "fotos": "/assets/imagenes/productos/dormitorios/clasicos/2-plazas/adel/pedestales/brazos-rectos/clasica-2/1/",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/3/",
             "precioRegular": 1299,
             "precioNormal": 999,
             "precioVenta": 699,
@@ -51,6 +50,7 @@
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
+                    "línea de cabecera": "Tapizadas",
                     "tipo-de-cabecera": "Aéreas con patas",
                     "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Brazos rectos",

@@ -1,0 +1,68 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - PLOMO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/1/",
+            "precioRegular": 1399,
+            "precioNormal": 1099,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K32113ANX10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/2/",
+            "precioRegular": 1399,
+            "precioNormal": 1099,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K32113ANX11",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        }
+    ]
+}
