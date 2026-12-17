@@ -988,7 +988,7 @@ export function construirRutaProducto(producto) {
     return "/" + partes.join("/") + "/";
 }
 
-const EXTENSIONES_IMAGEN = ["webp", "jpg", "png", "jfif"];
+export const EXTENSIONES_IMAGEN = ["webp", "jpg", "png", "jfif", "jpeg"];
 
 export function Producto({
     producto,
