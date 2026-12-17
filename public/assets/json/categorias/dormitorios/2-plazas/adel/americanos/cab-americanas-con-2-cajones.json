@@ -115,6 +115,35 @@
                     "modelo-de-cabecera": "Capitoneada"
                 }
             ]
+        },
+ {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo": "adel",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA AÉREA CLÁSICA 2 + 2 CAJONES AL PIE - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos-con-cajones/1/",
+            "precioRegular": 1999,
+            "precioNormal": 1699,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K322113N17",
+            "tipo-de-envio": "Gratis",
+           "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Adel",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
         }
     ]
 }
