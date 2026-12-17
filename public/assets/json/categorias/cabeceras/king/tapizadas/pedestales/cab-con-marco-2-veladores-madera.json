@@ -1,12 +1,11 @@
 {
     "productos":[
         {
-            "id": 95,
+            "id": 915,
             "categoria": "cabeceras",
-            "subcategoria": "pedestales",
+            "tipo-de-cabecera": "pedestales",
             "tamaño": "king",
-            "ruta": "/productos/cabeceras/king/pedestales/15/",
-            "nombre": "CABECERA PEDESTAL KING CON MARCO + 2 VELADORES - HUESO",
+            "nombre": "CABECERA KING PEDESTAL CON MARCO + 2 VELADORES - HUESO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/pedestales/con-marco/sin-brazos/capitoneado/1/",
             "precioRegular": 2119,
             "precioNormal": 1899,
@@ -14,11 +13,14 @@
             "stock": 9,
             "sku": "K54230N10",
             "tipo-de-envio": "Envío preferente",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
-                    "línea": "Americana",
+                    "marca": "kamas",
+                    "categoría": "cabeceras",
                     "tamaño": "King",
-                    "tipo-de-cabecera": "Pedestal",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
                     "diseño-de-cabecera": "Con marco",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Capitoneada"

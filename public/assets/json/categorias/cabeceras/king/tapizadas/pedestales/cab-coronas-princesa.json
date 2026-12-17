@@ -2,11 +2,12 @@
     "productos":[
         {
             "id": 107,
-            "categoria": "cabeceras",
-            "subcategoria": "pedestales",
+            "categoría": "cabeceras",
             "tamaño": "king",
+            "lína-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "pedestales",
             "ruta": "/productos/cabeceras/king/pedestales/27/",
-            "nombre": "CABECERA PEDESTAL KING PRINCESA - NEGRO",
+            "nombre": "CABECERA KING PEDESTAL PRINCESA - NEGRO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/pedestales/coronas/brazos-rectos/princesa/1/",
             "precioRegular": 619,
             "precioNormal": 1019,
@@ -14,12 +15,14 @@
             "stock": 9,
             "sku": "K54241NX10",
             "tipo-de-envio": "Envío preferente",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
-                    "línea": "Americana",
+                    "marca": "kamas",
                     "tamaño": "King",
-                    "tipo-de-cabecera": "Pedestal",
-                    "diseño-de-cabecera": "Corona",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Coronas",
                     "brazos-de-cabecera": "brazos rectos",
                     "modelo-de-cabecera": "Princesa"
                 }
@@ -27,24 +30,27 @@
         },
         {
             "id": 108,
-            "categoria": "cabeceras",
-            "subcategoria": "pedestales",
+            "categoría": "cabeceras",
             "tamaño": "king",
+            "lína-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "pedestales",
             "ruta": "/productos/cabeceras/king/pedestales/27/",
-            "nombre": "CABECERA PEDESTAL KING PRINCESA - NEGRO",
+            "nombre": "CABECERA KING PEDESTAL PRINCESA - NEGRO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/pedestales/coronas/brazos-rectos/princesa/1/",
             "precioRegular": 619,
             "precioNormal": 1019,
             "precioVenta": 789,
             "stock": 9,
-            "sku": "K54241N10",
+            "sku": "K54241NXK10",
             "tipo-de-envio": "Envío preferente",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
-                    "línea": "Americana",
+                    "marca": "kamas",
                     "tamaño": "King",
-                    "tipo-de-cabecera": "Pedestal",
-                    "diseño-de-cabecera": "Corona",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Coronas",
                     "brazos-de-cabecera": "brazos rectos",
                     "modelo-de-cabecera": "Princesa"
                 }

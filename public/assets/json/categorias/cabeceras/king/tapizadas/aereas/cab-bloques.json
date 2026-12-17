@@ -2,10 +2,10 @@
     "productos":[
         {
             "id": 1,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
-            "ruta": "/productos/cabeceras/king/aereas/1/",
             "nombre": "CABECERA AEREA KING EGYPT - NEGRO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/egypt/1/",
             "precioRegular": 699,
@@ -14,11 +14,13 @@
             "stock": 9,
             "sku": "K54050N10",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Egypt"
@@ -27,10 +29,10 @@
         },
         {
             "id": 2,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
-            "ruta": "/productos/cabeceras/king/aereas/2/",
             "nombre": "CABECERA AEREA KING - CUERO NEGRO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/escalera/1/",
             "precioRegular": 699,
@@ -39,11 +41,13 @@
             "stock": 9,
             "sku": "K54050N11",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
+                    "categoría": "cabeceras",
                     "tamaño": "King",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "coronas",
                     "brazos-de-cabecera": "sin brazos",
                     "modelo-de-cabecera": "otros modelos"
@@ -52,8 +56,9 @@
         },
         {
             "id": 3,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/3/",
             "nombre": "CABECERA AEREA KING EXPLORER - VINO",
@@ -64,11 +69,13 @@
             "stock": 9,
             "sku": "K54050N12",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "explorer"
@@ -77,8 +84,9 @@
         },
         {
             "id": 4,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/4/",
             "nombre": "CABECERA AEREA KING GAVIOTA 2 - NEGRO",
@@ -89,11 +97,13 @@
             "stock": 9,
             "sku": "K54050N13",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "gaviota 2"
@@ -102,8 +112,9 @@
         },
         {
             "id": 5,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/5/",
             "nombre": "CABECERA AEREA KING GAVIOTA 2 - TEJIDO AZUL",
@@ -114,11 +125,13 @@
             "stock": 9,
             "sku": "K54050N14",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "gaviota 2"
@@ -127,8 +140,9 @@
         },
         {
             "id": 6,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/6/",
             "nombre": "CABECERA AEREA KING MOSTER - TEJIDO CELESTE",
@@ -139,11 +153,13 @@
             "stock": 9,
             "sku": "K54050N15",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "moster"
@@ -152,8 +168,9 @@
         },
         {
             "id": 7,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/7/",
             "nombre": "CABECERA AEREA KING PANAL 2 - NEGRO",
@@ -164,11 +181,13 @@
             "stock": 9,
             "sku": "K54050N16",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "panal 2"
@@ -177,8 +196,9 @@
         },
         {
             "id": 8,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/8/",
             "nombre": "CABECERA AEREA KING PRIME - HUESO",
@@ -189,11 +209,13 @@
             "stock": 9,
             "sku": "K54050N17",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "con marco",
                     "brazos-de-cabecera": "sin brazos",
                     "modelo-de-cabecera": "prime"
@@ -202,8 +224,9 @@
         },
         {
             "id": 9,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/9/",
             "nombre": "CABECERA AEREA KING REPTILIAN - ANTIFLUIDO IVORY",
@@ -214,11 +237,13 @@
             "stock": 9,
             "sku": "K54050N19",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "reptilian"
@@ -227,8 +252,9 @@
         },
         {
             "id": 10,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/10/",
             "nombre": "CABECERA AEREA KING SPIDER - ANTIFLUIDO PLATA",
@@ -239,11 +265,13 @@
             "stock": 9,
             "sku": "K54050N20",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "reptilian"
@@ -252,8 +280,9 @@
         },
         {
             "id": 11,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/11/",
             "nombre": "CABECERA AEREA KING SPIDER - ANTIFLUIDO PLATA",
@@ -264,11 +293,13 @@
             "stock": 9,
             "sku": "K54050N21",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "reptilian"
@@ -277,8 +308,9 @@
         },
         {
             "id": 12,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/12/",
             "nombre": "CABECERA AEREA KING SIDNEY - PLATA",
@@ -289,11 +321,13 @@
             "stock": 9,
             "sku": "K54050N22",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "sidney"
@@ -302,8 +336,9 @@
         },
         {
             "id": 13,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/13/",
             "nombre": "CABECERA AEREA KING SIDNEY - ARENA",
@@ -314,11 +349,13 @@
             "stock": 9,
             "sku": "K54050N23",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "sidney"
@@ -327,8 +364,9 @@
         },
         {
             "id": 14,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/14/",
             "nombre": "CABECERA AEREA KING SIDNEY - NEGRO",
@@ -339,11 +377,13 @@
             "stock": 9,
             "sku": "K54050N24",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "sidney"
@@ -352,8 +392,9 @@
         },
         {
             "id": 15,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/15/",
             "nombre": "CABECERA AEREA KING TORTUN - TEJIDO MARFIL",
@@ -364,11 +405,13 @@
             "stock": 9,
             "sku": "K54050N25",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "tortun"
@@ -377,8 +420,9 @@
         },
         {
             "id": 16,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/16/",
             "nombre": "CABECERA AEREA KING TORTUN - IKER VERDE",
@@ -389,11 +433,13 @@
             "stock": 9,
             "sku": "K54050N26",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "tortun"
@@ -402,8 +448,9 @@
         },
         {
             "id": 17,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/17/",
             "nombre": "CABECERA AEREA KING TURMALINA 3 - IVORY",
@@ -414,11 +461,13 @@
             "stock": 9,
             "sku": "K54050N27",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "turmalina"
@@ -427,8 +476,9 @@
         },
         {
             "id": 18,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/18/",
             "nombre": "CABECERA AEREA KING VIENA - CUERO CHOCOLATE",
@@ -439,11 +489,13 @@
             "stock": 9,
             "sku": "K54050N28",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "viena"
@@ -452,8 +504,9 @@
         },
         {
             "id": 19,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/19/",
             "nombre": "CABECERA AEREA KING VIENA - CUERO NEGRO",
@@ -464,11 +517,13 @@
             "stock": 9,
             "sku": "K54050N29",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "viena"
@@ -477,10 +532,10 @@
         },
         {
             "id": 20,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
-            "ruta": "/productos/cabeceras/king/aereas/20/",
             "nombre": "CABECERA AEREA KING VITORIA - NEGRO",
             "fotos": "/assets/imagenes/productos/cabeceras/king/aereas/bloques/vitoria/1/",
             "precioRegular": 699,
@@ -489,11 +544,13 @@
             "stock": 9,
             "sku": "K54050N30",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "vitoria"
@@ -502,8 +559,9 @@
         },
         {
             "id": 21,
-            "categoria": "cabeceras",
-            "subcategoria": "aereas",
+            "categoría": "cabeceras",
+            "línea-de-cabecera": "tapizadas",
+            "tipo-de-cabecera": "aéreas",
             "tamaño": "king",
             "ruta": "/productos/cabeceras/king/aereas/21/",
             "nombre": "CABECERA AEREA KING VITORIA - PLATA",
@@ -514,11 +572,13 @@
             "stock": 9,
             "sku": "K54050N31",
             "tipo-de-envio": "Envío aplicado",
-            "detalles-del-producto":[
+            "descripcion":[
                 {
+                    "marca": "kamas",
                     "tamaño": "King",
+                    "madera": "pino",
                     "tipo-de-cabecera": "aéreas",
-                    "línea": "americana",
+                    "línea-de-cabecera": "tapizadas",
                     "diseño-de-cabecera": "Bloques",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "vitoria"

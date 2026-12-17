@@ -5,8 +5,7 @@
             "categoría": "camas",
             "tamaño": "queen",
             "línea": "bases y tarimas",
-            "ruta": "/productos/complementos/base-sola/7/",
-            "nombre": "BASE SOLA AMERICANA QUEEN + 3 CAJONES LATERALES - ARENA",
+            "nombre": "BASE QUEEN AMERICANA CON 3 CAJONES - CHOCOLATE",
             "fotos": "/assets/imagenes/productos/complementos/bases/americanas-con-cajones/queen/2/",
             "precioRegular": 1199,
             "precioNormal": 999,
@@ -22,7 +21,9 @@
                     "línea": "bases y tarimas",
                     "madera": "pino",
                     "cajones": "Si",
-                    "base-encajonada": "No"
+                    "colchón": "no",
+                    "base-encajonada": "No",
+                    "cabecera": "no"
                 }
             ]
         }
