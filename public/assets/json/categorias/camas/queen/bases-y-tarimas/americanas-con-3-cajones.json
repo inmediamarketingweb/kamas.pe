@@ -16,9 +16,11 @@
             "tipo-de-envio": "Envío preferente",
             "descripcion":[
                 {
+                    "marca": "kamas",
                     "categoría": "camas",
                     "tamaño": "queen",
                     "línea": "bases y tarimas",
+                    "madera": "pino",
                     "cajones": "Si",
                     "base-encajonada": "No"
                 }

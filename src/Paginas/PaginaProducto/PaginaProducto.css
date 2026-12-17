@@ -210,6 +210,10 @@
         width: calc(100% - 20px);
     }
 
+    .product-page-block-content{
+        gap: 10px;
+    }
+
     .product-page-container{
         height: unset !important;
         display: flex;
