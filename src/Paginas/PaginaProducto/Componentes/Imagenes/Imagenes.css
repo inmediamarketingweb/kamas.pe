@@ -245,4 +245,9 @@
     .product-page-images > li > img{
         width: 80%;
     }
+
+    .product-page-discount{
+        left: 10px;
+        top: 10px;
+    }
 }
