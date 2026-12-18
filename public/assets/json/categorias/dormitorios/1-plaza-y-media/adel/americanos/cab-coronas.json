@@ -1,0 +1,97 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO AMERICANO 1 PLAZA Y MEDIA + COLCHÓN KAMAS ADEL + CABECERA AÉREA CORONA - BEIGE OSCURO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/7/",
+            "precioRegular": 1199,
+            "precioNormal": 1049,
+            "precioVenta": 849,
+            "stock": 13,
+            "sku": "K366213N10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "Línea-de-cabeceras": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Princesa"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO AMERICANO 1 PLAZA Y MEDIA + COLCHÓN KAMAS ADEL + CABECERA AÉREA CORONA - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/8/",
+            "precioRegular": 1199,
+            "precioNormal": 1049,
+            "precioVenta": 849,
+            "stock": 13,
+            "sku": "K366213N11",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "Línea-de-cabeceras": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Princesa"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO AMERICANO 1 PLAZA Y MEDIA + COLCHÓN KAMAS ADEL + CABECERA AÉREA CORONA - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/9/",
+            "precioRegular": 1199,
+            "precioNormal": 1049,
+            "precioVenta": 849,
+            "stock": 13,
+            "sku": "K366213N12",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "Línea-de-cabeceras": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Princesa"
+                }
+            ]
+        }
+    ]
+}

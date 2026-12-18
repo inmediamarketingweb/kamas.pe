@@ -1,0 +1,97 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL CLÁSICA - GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/1/",
+            "precioRegular": 1399,
+            "precioNormal": 1099,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K314413N10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "Clásica"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL CLÁSICA - AZUL NOCHE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/2/",
+            "precioRegular": 1399,
+            "precioNormal": 1099,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K314413N11",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "Clásica"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL CAPITONEADO -BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/americanos/6/",
+            "precioRegular": 1399,
+            "precioNormal": 1099,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K314413N12",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "europeos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL CAPITONEADO - PALO ROSA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/europeos/1/",
+            "precioRegular": 1599,
+            "precioNormal": 1299,
+            "precioVenta": 1099,
+            "stock": 13,
+            "sku": "K314413N10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "europeos",
+                    "modelo-de-colchón": "Adel",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        }
+    ]
+}
