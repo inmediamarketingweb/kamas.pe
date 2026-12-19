@@ -1,0 +1,38 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "modelo-de-colchón": "rucay",
+            "nombre": "DORMITORIO QUEEN AMERICANO CON BAÚL SOFA + COLCHÓN KAMAS RUCAY + CABECERA AÉREA lINEAL 4 - DURAZNO GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/king/rucay/americanos/35/",
+            "precioRegular": 2999,
+            "precioNormal": 2449,
+            "precioVenta": 1779,
+            "stock": 9,
+            "sku": "K324226NX10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "rucay",
+                    "línea": "americanos",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "si",
+                    "veladores": "no",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Lineal 4"
+                }
+            ]
+        }
+    ]
+}

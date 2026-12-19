@@ -1,0 +1,144 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "modelo-de-colchón": "rucay",            
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA CUADROS 2 - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/king/rucay/americanos/1/",
+            "precioRegular": 2329,
+            "precioNormal": 1889,
+            "precioVenta": 1429,
+            "stock": 9,
+            "sku": "K324223NQ10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anatómicos",
+                    "línea": "americanos",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "piecera": "no",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Lineal 3"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "modelo-de-colchón": "rucay",            
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA RECTANGULAR 2 - ANTIFLUIDO PLOMO",
+            "fotos": "/assets/imagenes/productos/dormitorios/king/rucay/americanos/2/",
+            "precioRegular": 2329,
+            "precioNormal": 1889,
+            "precioVenta": 1429,
+            "stock": 9,
+            "sku": "K324223NQ11",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anatómicos",
+                    "línea": "americanos",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "piecera": "no",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "rectangular 2"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "modelo-de-colchón": "rucay",            
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA LINEAL 4 - TEJIDO GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/king/rucay/americanos/3/",
+            "precioRegular": 2329,
+            "precioNormal": 1889,
+            "precioVenta": 1429,
+            "stock": 9,
+            "sku": "K324223NQ12",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anatómicos",
+                    "línea": "americanos",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "piecera": "no",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "lineal 4"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "modelo-de-colchón": "rucay",            
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA LINEAL 3 - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/king/rucay/americanos/4/",
+            "precioRegular": 2329,
+            "precioNormal": 1889,
+            "precioVenta": 1429,
+            "stock": 9,
+            "sku": "K324223NQ13",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anatómicos",
+                    "línea": "americanos",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "piecera": "no",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "lineal 3"
+                }
+            ]
+        }
+    ]
+}
