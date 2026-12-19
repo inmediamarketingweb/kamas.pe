@@ -3,29 +3,93 @@
         {
             "categoría": "dormitorios",
             "tamaño": "1 plaza y media",
-            "modelo": "rucay",
+            "modelo-de-colchón": "rucay",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/1-plaza-y-media/americanos/rucay/1/",
-            "nombre": "DORMITORIO AMERICANO 1 PLAZA Y MEDIA + COLCHÓN KAMAS RUCAY + CABECERA AÉREA LINEAL - NEGRO",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/rucay/aereas-con-patas/americanas/sin-brazos/lineal/1/",
-            "precioRegular": 1579,
-            "precioNormal": 1229,
-            "precioVenta": 839,
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA LINEAL - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/rucay/americanos/2/",
+            "precioRegular": 1999,
+            "precioNormal": 1499,
+            "precioVenta": 849,
             "stock": 13,
-            "sku": "K3215223N10",
-            "tipo-de-envio": "Gratis",
+            "sku": "K39553NX10",
+            "tipo-de-envio": "Envío preferente",
             "descripcion":[
                 {
                     "categoría": "dormitorios",
                     "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anátomicos",
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
-                    "modelo-de-colchón": "Rucay",
+                    "Madera": "pino",
+                    "Línea-de-cabecera": "Tapizadas",
                     "tipo-de-cabecera": "Aéreas con patas",
                     "diseño-de-cabecera": "Americanas",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Lineal"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "rucay",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA CLÁSICA 2 - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/rucay/americanos/1/",
+            "precioRegular": 1999,
+            "precioNormal": 1499,
+            "precioVenta": 849,
+            "stock": 13,
+            "sku": "K39552NX18",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anátomicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "Madera": "pino",
+                    "línea de cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Clásica 2"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "rucay",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA OLIMPIC - FUCSIA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/rucay/americanos/3/",
+            "precioRegular": 1999,
+            "precioNormal": 1499,
+            "precioVenta": 849,
+            "stock": 13,
+            "sku": "K39552NX19",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anátomicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "Madera": "pino",
+                    "línea de cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Capitoneado"
                 }
             ]
         }

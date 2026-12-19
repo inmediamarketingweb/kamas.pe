@@ -1,13 +1,13 @@
 {
     "productos":[
         {
+            "Id":"1",
             "categoría": "dormitorios",
             "tamaño": "2 plazas",
             "modelo-de-colchón": "sarki",
             "línea": "europeos",
-            "ruta": "/productos/dormitorios/2-plazas/sarki/europeos/5/",
-            "nombre": "DORMITORIO EUROPEO 2 PLAZAS + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL EMPERATRIZ - AZUL NOCHE",
-            "fotos": "/assets/imagenes/productos/dormitorios/europeos/2-plazas/sarki/pedestales/americanas/brazos-rectos/emperatriz/4/",
+            "nombre": "DORMITORIO 2 PLAZAS EUROPEO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL EMPERATRIZ - AZUL NOCHE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/europeos/4/",
             "precioRegular": 2339,
             "precioNormal": 1549,
             "precioVenta": 1199,
@@ -28,6 +28,65 @@
                     "modelo-de-cabecera": "Emperatriz"
                 }
             ]
+        },
+        {
+            "Id":"2",
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "europeos",
+            "nombre": "DORMITORIO 2 PLAZAS EUROPEO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL EMPERATRIZ - VINO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/europeos/3/",
+            "precioRegular": 2339,
+            "precioNormal": 1549,
+            "precioVenta": 1199,
+            "stock": 23,
+            "sku": "K332233N14",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "Europeos",
+                    "modelo-de-colchón": "Sarki",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        },
+        {
+            "Id":"3",
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "europeos",
+            "nombre": "DORMITORIO 2 PLAZAS EUROPEO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL EMPERATRIZ - FUCSIA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/europeos/5/",
+            "precioRegular": 2339,
+            "precioNormal": 1549,
+            "precioVenta": 1199,
+            "stock": 23,
+            "sku": "K332233N15",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "Europeos",
+                    "modelo-de-colchón": "Sarki",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
         }
+
     ]
 }
