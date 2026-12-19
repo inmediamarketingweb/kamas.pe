@@ -8,8 +8,8 @@
             "ruta": "/productos/dormitorios/1-plaza-y-media/americanos/sarki/3/",
             "nombre": "DORMITORIO AMERICANO 1 PLAZA Y MEDIA + COLCHÓN KAMAS SARKI + CABECERA AÉREA CLÁSICA 2 - MORO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/aereas-con-patas/clasicas/sin-brazos/clasica-2/1/",
-            "precioRegular": 1699,
-            "precioNormal": 1349,
+            "precioRegular": 1899,
+            "precioNormal": 1399,
             "precioVenta": 899,
             "stock": 13,
             "sku": "K3215232N10",
@@ -26,6 +26,306 @@
                     "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Clásica 2"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA LINEAL 1 - CUERO VINO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/9/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N11",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Lineal 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/2/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N12",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Cuadros 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - HUESO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/3/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N13",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Cuadros 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/4/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N14",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/5/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N15",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - BEIGE CLARO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/6/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N16",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - PLATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/7/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N17",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - CAMELL",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/8/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N18",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA LINEAL - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/10/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N19",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "LINEAL"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA OLIMPIC - FUCSIA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/11/",
+            "precioRegular": 1899,
+            "precioNormal": 1399,
+            "precioVenta": 899,
+            "stock": 13,
+            "sku": "K322235N20",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Olimpic"
                 }
             ]
         }

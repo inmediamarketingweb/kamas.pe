@@ -1,0 +1,37 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "sarki",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA EUROPEO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL CORONA - CHAMPAGNE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/europeos/7/",
+            "precioRegular": 1599,
+            "precioNormal": 1449,
+            "precioVenta": 1299,
+            "stock": 13,
+            "sku": "K37713N22",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "línea": "europeos",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón": "Ortopédicos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "Línea-de-cabeceras": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Princesa"
+                }
+            ]
+        }
+     ]
+}

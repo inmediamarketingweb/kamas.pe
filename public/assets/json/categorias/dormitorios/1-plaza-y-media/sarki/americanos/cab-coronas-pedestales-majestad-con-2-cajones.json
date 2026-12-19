@@ -1,0 +1,66 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "línea": "americanos",
+            "modelo-de-colchón": "sarki",
+            "tamaño": "1 plaza y media",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO CON  4 CAJONES + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL MAJESTAD - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/17/",
+            "precioRegular": 2029,
+            "precioNormal": 1799,
+            "precioVenta": 1299,
+            "stock": 9,
+            "sku": "K322133N34",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "Marca":"KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera": "Pino",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Brazos curvos",
+                    "modelo-de-cabecera": "Majestad"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "línea": "americanos",
+            "modelo-de-colchón": "sarki",
+            "tamaño": "1 plaza y media",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO CON 2 CAJONES + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL MAJESTAD - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/18/",
+            "precioRegular": 2029,
+            "precioNormal": 1799,
+            "precioVenta": 1299,
+            "stock": 9,
+            "sku": "K322133N35",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "Marca":"KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera": "Pino",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Brazos curvos",
+                    "modelo-de-cabecera": "Majestad"
+                }
+            ]
+        }
+    ]
+}

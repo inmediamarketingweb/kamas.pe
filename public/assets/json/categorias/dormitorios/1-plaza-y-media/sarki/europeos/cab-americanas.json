@@ -1,0 +1,36 @@
+{
+    "productos":[
+        {
+            "Id":"1",
+            "categoría": "dormitorios",
+            "tamaño": " 1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "europeos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA EUROPEO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CLÁSICA 2 - CENIZO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/europeos/1/",
+            "precioRegular": 2049,
+            "precioNormal": 1709,
+            "precioVenta": 1049,
+            "stock": 23,
+            "sku": "K332234N12",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": " 1 plaza y media",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón":"Ortopédicos",
+                    "línea": "europeos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Clásica 2"
+                }
+            ]
+        }
+    ]
+}

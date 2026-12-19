@@ -1,0 +1,32 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": " 1 plaza y media",
+            "línea": "americanos",
+            "modelo-de-colchón": "sarki",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA XTRATO + SABANERA - TEJIDO MARFIL",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/20/",
+            "precioRegular": 2299,
+            "precioNormal": 1699,
+            "precioVenta": 1149,
+            "stock": 13,
+            "sku": "K322235N60",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": " 1 plaza y media",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "sarki",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Xtrato"
+                }
+            ]
+        }
+    ]
+}

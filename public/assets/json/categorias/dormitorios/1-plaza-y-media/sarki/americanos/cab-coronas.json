@@ -5,8 +5,8 @@
             "tamaño": "1 plaza y media",
             "línea": "americanos",
             "modelo": "sarki",
-            "nombre": "DORMITORIO AMERICANO 1 PLAZA Y MEDIA + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA - NEGRO",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/aereas-con-patas/coronas/sin-brazos/capitoneado/1/",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/14/",
             "precioRegular": 1799,
             "precioNormal": 1349,
             "precioVenta": 949,
@@ -15,16 +15,50 @@
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
+                    "marca":"KAMAS",
                     "categoría": "dormitorios",
                     "tamaño": "1 plaza y media",
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
+                    "madera":"Pino",
                     "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón": "Ortopédicos",
                     "tipo-de-cabecera": "Aéreas con patas",
                     "diseño-de-cabecera": "Coronas",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/13/",
+            "precioRegular": 1749,
+            "precioNormal": 1299,
+            "precioVenta": 939,
+            "stock": 13,
+            "sku": "K3215234N11",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca":"KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "sarki",
+                    "línea-de-colchón": "Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Princesa"
                 }
             ]
         }
