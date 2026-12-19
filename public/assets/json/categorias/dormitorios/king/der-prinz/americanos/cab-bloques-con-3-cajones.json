@@ -1,12 +1,12 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
             "tamaño": "king",
             "modelo-de-colchón": "der prinz",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/king/americanos-con-cajones/der-prinz/9/",
-            "nombre": "DORMITORIO AMERICANO KING CON 3 CAJONES AL PIE + COLCHÓN KAMAS DER PRINZ + CABECERA AÉREA MOKI - TEJIDO PLOMO RATA",
+            "nombre": "DORMITORIO KING AMERICANOS CON 3 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA AÉREA MOKI - TEJIDO PLOMO RATA",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/king/der-prinz/aereas-con-patas/bloques/sin-brazos/moki/1/",
             "precioRegular": 3789,
             "precioNormal": 2919,
@@ -18,14 +18,19 @@
                 {
                     "categoría": "dormitorios",
                     "tamaño": "king",
-                    "modelo-de-colchón": "der prinz",
                     "línea": "americanos",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
                     "cajones": "Si",
                     "base-encajonada": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
                     "tipo-de-cabecera": "Aéreas con patas",
-                    "diseño-de-cabecera": "Bloques",
+                    "diseño-de-cabecera": "bloques",
                     "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Moki"
+                    "modelo-de-cabecera": "moki"
                 }
             ]
         }

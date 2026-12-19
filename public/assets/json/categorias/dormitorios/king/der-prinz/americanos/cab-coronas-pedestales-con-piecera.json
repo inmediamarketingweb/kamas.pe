@@ -5,8 +5,7 @@
             "tamaño": "king",
             "modelo-de-colchón": "der prinz",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/king/americanos/der-prinz/194/",
-            "nombre": "DORMITORIO AMERICANO KING + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL CORONA + PIECERA - CHAMPAGNE",
+            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL CORONA + PIECERA - CHAMPAGNE",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/der-prinz/pedestales/coronas/brazos-rectos/otros-modelos/1/",
             "precioRegular": 4419,
             "precioNormal": 3789,
@@ -18,14 +17,19 @@
                 {
                     "categoría": "dormitorios",
                     "tamaño": "king",
-                    "modelo-de-colchón": "der prinz",
+                    "modelo-de-colchón": "Der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestales",
-                    "diseño-de-cabecera": "Coronas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Otros modelos"
+                    "piecera": "si",
+                    "baúl": "No",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "coronas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "princesa"
                 }
             ]
         }

@@ -1,0 +1,36 @@
+{
+    "productos":[
+        {
+            "id": 19,
+            "categoría": "dormitorios",
+            "tamaño": "king",
+            "línea": "americanos",
+            "modelo-de-colchón": "rucay",
+            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA EGYPT - ANTIFLUIDO PLATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/king/rucay/americanos/23/",
+            "precioRegular": 3299,
+            "precioNormal": 2699,
+            "precioVenta": 2149,
+            "stock": 9,
+            "sku": "K324226N28",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "king",
+                    "modelo-de-colchón": "rucay",
+                    "línea": "americanos",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Egypt"
+                }
+            ]
+        }
+    ]
+}

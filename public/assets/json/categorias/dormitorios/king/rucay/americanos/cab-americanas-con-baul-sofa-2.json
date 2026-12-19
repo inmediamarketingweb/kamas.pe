@@ -1,0 +1,37 @@
+{
+    "productos":[
+        {
+            "id": 31,
+            "categoría": "dormitorios",
+            "tamaño": "king",
+            "línea": "americanos",
+            "modelo-de-colchón": "rucay",
+            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA AÉREA lINEAL 4 - DURAZNO GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/king/rucay/americanos/35/",
+              "precioRegular": 3099,
+            "precioNormal": 2899,
+            "precioVenta": 2249,
+            "stock": 9,
+            "sku": "K324226NX10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "king",
+                    "modelo-de-colchón": "rucay",
+                    "línea": "americanos",
+                    "madera": "pino",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "si",
+                    "línea-de-cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Lineal 4"
+                }
+            ]
+        }
+    ]
+}

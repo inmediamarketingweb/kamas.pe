@@ -15,18 +15,20 @@
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
+                    "marca": "kamas",
                     "categorías": "dormitorios",
                     "tamaño": "king",
                     "modelo-de-colchón": "sarki",
+                    "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",
-                    "cajones": "si",
+                    "cajones": "no",
                     "base-encajonada": "No",
                     "piecera": "no",
-                    "veladores": "no",
+                    "veladores": "si",
                     "baúl": "no",
                     "madera": "pino",
-                    "tipo-de-cabecera": "Aéreas con patas",
                     "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
                     "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Cuadros 2"
