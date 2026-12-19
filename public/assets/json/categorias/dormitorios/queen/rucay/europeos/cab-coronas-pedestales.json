@@ -1,0 +1,38 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "rucay",
+            "línea": "europeos",
+            "nombre": "DORMITORIO QUEEN EUROPEO + COLCHÓN KAMAS RUCAY + CABECERA PEDESTAL PRINCESA - ARENA OSCURO",
+            "fotos": "/assets/imagenes/productos/dormitorios/europeos/king/rucay/pedestales/coronas/brazos-rectos/princesa/1/",
+            "precioRegular": 3099,
+            "precioNormal": 2559,
+            "precioVenta": 1929,
+            "stock": 23,
+            "sku": "K334225NQ10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "rucay",
+                    "línea": "europeos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "piecera": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Corona"
+                }
+            ]
+        }
+    ]
+}
