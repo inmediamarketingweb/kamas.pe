@@ -29,7 +29,12 @@
         "/assets/json/categorias/dormitorios/1-plaza-y-media/adel/europeos/cab-americanas-pedestales.json",
         "/assets/json/categorias/dormitorios/1-plaza-y-media/adel/europeos/cab-coronas.json",
 
+        "/assets/json/categorias/dormitorios/1-plaza-y-media/rucay/americanos/cab-americanas-con-2-cajones.json",
+        "/assets/json/categorias/dormitorios/1-plaza-y-media/rucay/americanos/cab-americanas-pedestales-con-2-cajones.json",
+        "/assets/json/categorias/dormitorios/1-plaza-y-media/rucay/americanos/cab-americanas-pedestales.json",
+        "/assets/json/categorias/dormitorios/1-plaza-y-media/rucay/americanos/cab-americanas.json",
         "/assets/json/categorias/dormitorios/1-plaza-y-media/rucay/americanos/cab-coronas-pedestales-princesa.json",
+        "/assets/json/categorias/dormitorios/1-plaza-y-media/rucay/americanos/cab-coronas.json",
 
         "/assets/json/categorias/dormitorios/1-plaza-y-media/safynnte/americanos/cab-americanas-pedestales.json",
 
@@ -46,16 +51,24 @@
         "/assets/json/categorias/dormitorios/2-plazas/adel/americanos/cab-americanas-pedestales-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/adel/americanos/cab-americanas-pedestales.json",
         "/assets/json/categorias/dormitorios/2-plazas/adel/americanos/cab-americanas.json",
+        "/assets/json/categorias/dormitorios/2-plazas/adel/americanos/cab-coronas-pedestales.json",
+        "/assets/json/categorias/dormitorios/2-plazas/adel/americanos/cab-coronas.json",
+        "/assets/json/categorias/dormitorios/2-plazas/adel/americanos/cab-infantiles.json",
+        "/assets/json/categorias/dormitorios/2-plazas/adel/europeos/cab-americanas-pedestales-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/adel/europeos/cab-americanas-pedestales.json",
+        "/assets/json/categorias/dormitorios/2-plazas/adel/europeos/cab-coronas.json",
 
         "/assets/json/categorias/dormitorios/2-plazas/ramat/americanos/cab-americanas-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/ramat/americanos/cab-americanas-pedestales-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/ramat/americanos/cab-americanas-pedestales-con-4-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/ramat/americanos/cab-coronas-pedestales-majestad.json",
 
+        "/assets/json/categorias/dormitorios/2-plazas/rucay/americanos/cab-americanas-con-2-cajones.json",
+        "/assets/json/categorias/dormitorios/2-plazas/rucay/americanos/cab-americanas-pedestales-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/rucay/americanos/cab-americanas-pedestales.json",
         "/assets/json/categorias/dormitorios/2-plazas/rucay/americanos/cab-americanas.json",
         "/assets/json/categorias/dormitorios/2-plazas/rucay/americanos/cab-coronas-pedestales.json",
+        "/assets/json/categorias/dormitorios/2-plazas/rucay/americanos/cab-coronas.json",
 
         "/assets/json/categorias/dormitorios/2-plazas/safynnte/americanos/cab-americanas-pedestales-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/safynnte/americanos/cab-americanas-pedestales.json",
@@ -77,8 +90,13 @@
         "/assets/json/categorias/dormitorios/2-plazas/sarki/americanos/cab-coronas-pedestales-majestad.json",
         "/assets/json/categorias/dormitorios/2-plazas/sarki/americanos/cab-coronas.json",
         "/assets/json/categorias/dormitorios/2-plazas/sarki/clasicos-de-madera/madera-cedro.json",
+        "/assets/json/categorias/dormitorios/2-plazas/sarki/europeos/cab-americanas-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/sarki/europeos/cab-americanas-con-marco.json",
+        "/assets/json/categorias/dormitorios/2-plazas/sarki/europeos/cab-americanas-pedestales-con-2-cajones.json",
         "/assets/json/categorias/dormitorios/2-plazas/sarki/europeos/cab-americanas-pedestales.json",
+        "/assets/json/categorias/dormitorios/2-plazas/sarki/europeos/cab-americanas.json",
+        "/assets/json/categorias/dormitorios/2-plazas/sarki/europeos/cab-coronas-pedestales.json",
+        "/assets/json/categorias/dormitorios/2-plazas/sarki/europeos/cab-coronas.json",
         
         
         
@@ -115,10 +133,9 @@
         "/assets/json/categorias/dormitorios/king/ramat/americanos/cab-coronas-pedestales-majestad.json",
         "/assets/json/categorias/dormitorios/king/ramat/nube/cab-pedestales.json",
 
-        "/assets/json/categorias/dormitorios/king/rucay/americanos/cab-americanas-con-baul-sofa.json",
         "/assets/json/categorias/dormitorios/king/rucay/americanos/cab-americanas.json",
-        "/assets/json/categorias/dormitorios/king/rucay/americanos/cab-bloques-con-baul.json",
         "/assets/json/categorias/dormitorios/king/rucay/americanos/cab-bloques.json",
+        "/assets/json/categorias/dormitorios/king/rucay/europeos/cab-coronas-pedestales.json",
 
         "/assets/json/categorias/dormitorios/king/safynnte/americanos/cab-americanas.json",
         "/assets/json/categorias/dormitorios/king/safynnte/americanos/cab-bloques.json",
