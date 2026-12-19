@@ -7,7 +7,7 @@
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
             "ruta": "/productos/dormitorios/2-plazas/americanos-con-cajones/sarki/13/",
-            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 2 - LILA",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - LILA",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/2-plazas/sarki/aereas-con-patas/con-marco/sin-brazos/cuadros-2/4/",
             "precioRegular": 1909,
             "precioNormal": 1549,
@@ -20,13 +20,15 @@
                     "categoría": "dormitorios",
                     "tamaño": "2 plazas",
                     "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
                     "línea": "americanos",
                     "cajones": "Si",
                     "base-encajonada": "No",
+                    "madera":"Pino",
                     "tipo-de-cabecera": "aéreas con patas" ,
                     "diseño-de-cabecera": "con marco",
                     "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Cuadros 2"
+                    "modelo-de-cabecera": "Cuadros 1"
                 }
             ]
         },
@@ -36,7 +38,7 @@
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
             "ruta": "/productos/dormitorios/2-plazas/americanos-con-cajones/sarki/14/",
-            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 2 - ROSADO BEBÉ",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - ROSADO BEBÉ",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/2-plazas/sarki/aereas-con-patas/con-marco/sin-brazos/cuadros-2/5/",
             "precioRegular": 1909,
             "precioNormal": 1549,
@@ -49,13 +51,15 @@
                     "categoría": "dormitorios",
                     "tamaño": "2 plazas",
                     "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
                     "línea": "americanos",
                     "cajones": "Si",
                     "base-encajonada": "No",
+                    "madera":"Pino",
                     "tipo-de-cabecera": "aéreas con patas" ,
                     "diseño-de-cabecera": "con marco",
                     "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Cuadros 2"
+                    "modelo-de-cabecera": "Cuadros 1"
                 }
             ]
         },
@@ -65,7 +69,7 @@
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
             "ruta": "/productos/dormitorios/2-plazas/americanos-con-cajones/sarki/15/",
-            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 2 - ROJO",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - ROJO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/2-plazas/sarki/aereas-con-patas/con-marco/sin-brazos/cuadros-2/6/",
             "precioRegular": 1909,
             "precioNormal": 1549,
@@ -78,13 +82,374 @@
                     "categoría": "dormitorios",
                     "tamaño": "2 plazas",
                     "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
                     "línea": "americanos",
                     "cajones": "Si",
                     "base-encajonada": "No",
+                    "madera":"Pino",
                     "tipo-de-cabecera": "aéreas con patas" ,
                     "diseño-de-cabecera": "con marco",
                     "brazos-de-cabecera": "Sin brazos",
-                    "modelo-de-cabecera": "Capitoneada"
+                    "modelo-de-cabecera": "Cuadros 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CLÁSICA 2- BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/1/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N16",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Clásica 2"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "ruta": "/productos/dormitorios/2-plazas/americanos-con-cajones/sarki/15/",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/2/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N17",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "con marco",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Cuadros 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - HUESO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/3/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N18",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "con marco",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Cuadros 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CUADROS 1 - VINO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/4/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N19",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "con marco",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Cuadros 1"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/5/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N20",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - PLATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/6/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N21",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/7/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N22",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/8/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N23",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - LILA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/9/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N24",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/10/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N25",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADO - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/11/",
+            "precioRegular": 1909,
+            "precioNormal": 1549,
+            "precioVenta": 1099,
+            "stock": 9,
+            "sku": "K322134N26",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "Sarki",
+                    "línea-de-colchón":"Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas" ,
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneado"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "sarki",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS SARKI + 2 CAJONES + CABECERA AÉREA VELUTO - CUERO CENIZO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos-con-cajones/19/",
+            "precioRegular": 2299,
+            "precioNormal": 1699,
+            "precioVenta": 1149,
+            "stock": 13,
+            "sku": "K322235N21",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "sarki",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Veluto"
                 }
             ]
         }

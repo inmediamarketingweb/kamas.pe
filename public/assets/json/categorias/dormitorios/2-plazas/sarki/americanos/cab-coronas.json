@@ -5,9 +5,8 @@
             "tamaño": "2 plazas",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/2-plazas/americanos/sarki/4/",
             "nombre": "DORMITORIO AMERICANO 2 PLAZAS + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA - NEGRO",
-            "fotos": "/assets/imagenes/productos/dormitorios/americanos/2-plazas/sarki/aereas-con-patas/coronas/sin-brazos/capitoneado/1/",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/14/",
             "precioRegular": 1849,
             "precioNormal": 1399,
             "precioVenta": 1049,
@@ -19,13 +18,45 @@
                     "categoría": "dormitorios",
                     "tamaño": "2 plazas",
                     "modelo-de-colchón": "sarki",
+                    "línea-de-colchón": "Ortopédicos",
                     "línea": "americanos",
                     "cajones": "No",
                     "base-encajonada": "No",
+                    "madera":"Pino",
                     "tipo-de-cabecera": "Aéreas con patas",
                     "diseño-de-cabecera": "Coronas",
                     "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "americanos",
+            "nombre": "DORMITORIO AMERICANO 2 PLAZAS + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA - BEIGE",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/americanos/13/",
+            "precioRegular": 1849,
+            "precioNormal": 1399,
+            "precioVenta": 1049,
+            "stock": 13,
+            "sku": "K322234N11",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "modelo-de-colchón": "sarki",
+                    "línea-de-colchón": "Ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Coronas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Princesa"
                 }
             ]
         }

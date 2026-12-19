@@ -1,0 +1,35 @@
+{
+   "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "1 plaza y media",
+            "modelo-de-colchón": "rucay",
+            "línea": "americanos",            
+            "nombre": "DORMITORIO 1 PLAZA Y MEDIA AMERICANO + COLCHÓN KAMAS RUCAY + CABECERA PEDESTAL CLÁSICA 1 - PLOMO RATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/rucay/americanos/4/",
+            "precioRegular": 1699,
+            "precioNormal": 1229,
+            "precioVenta": 949,
+            "stock": 13,
+            "sku": "K312222N10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "1 plaza y media",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anatómicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"pino",
+                    "línea de cabecera": "Tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Clásica 1"
+                }
+            ]
+        }
+     ]
+}

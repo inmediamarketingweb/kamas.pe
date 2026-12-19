@@ -1,0 +1,36 @@
+{
+    "productos":[
+        {
+            "Id":"1",
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "modelo-de-colchón": "sarki",
+            "línea": "europeos",
+            "nombre": "DORMITORIO 2 PLAZAS EUROPEO + COLCHÓN KAMAS SARKI + 2 CAJONES + CABECERA AÉREA CAPITONEADA - GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/sarki/europeos-con-cajones/1/",
+            "precioRegular": 2339,
+            "precioNormal": 1549,
+            "precioVenta": 1199,
+            "stock": 23,
+            "sku": "K332233N25",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca":"KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "Europeos",
+                    "modelo-de-colchón": "Sarki",
+                    "Línea-de-colchón": "Ortopédicos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "madera":"Pino",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "capitoneada"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO CON 2 CAJONES + COLCHÓN KAMAS RUCAY + CABECERA PEDESTAL CAPITONEADA - ROJO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/rucay/americanos-con-cajones/4/",
+            "precioRegular": 1799,
+            "precioNormal": 1549,
+            "precioVenta": 1199,
+            "stock": 13,
+            "sku": "K321515NX13",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "KAMAS",
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "rucay",
+                    "línea-de-colchón": "anatómicos",
+                    "cajones": "si",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "piecera": "no",
+                    "madera":"Pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "Americanas",
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+   ]
+}

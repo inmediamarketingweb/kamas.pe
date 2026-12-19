@@ -1,0 +1,209 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - PLOMO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/1/",
+            "precioRegular": 1499,
+            "precioNormal": 1199,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32113ANX10",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "línea-de-colchón": "anátomicos",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "Madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": " 2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - GRIS",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/2/",
+            "precioRegular": 1499,
+            "precioNormal": 1199,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32113ANX11",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": " 2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "línea-de-colchón": "anátomicos",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "Madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/3/",
+            "precioRegular": 1499,
+            "precioNormal": 1199,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32113ANX13",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "línea-de-colchón": "anátomicos",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "Madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - ROSADO BEBÉ",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/4/",
+            "precioRegular": 1499,
+            "precioNormal": 1199,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32113ANX14",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "línea-de-colchón": "anátomicos",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "Madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        },
+        {
+            "id":5,
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - ROSADO FUCSIA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/5",
+            "precioRegular": 1499,
+            "precioNormal": 1199,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32113ANX15",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "línea-de-colchón": "anátomicos",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "Madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        },
+        {
+            "id":6,
+            "categoría": "dormitorios",
+            "tamaño": "2 plazas",
+            "línea": "americanos",
+            "modelo-de-colchón": "adel",
+            "nombre": "DORMITORIO 2 PLAZAS AMERICANO + COLCHÓN KAMAS ADEL + CABECERA PEDESTAL OSITO - PALO ROSA",
+            "fotos": "/assets/imagenes/productos/dormitorios/2-plazas/adel/infantiles/6",
+            "precioRegular": 1499,
+            "precioNormal": 1199,
+            "precioVenta": 999,
+            "stock": 13,
+            "sku": "K32113ANX16",
+            "tipo-de-envio": "Envío preferente",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "2 plazas",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "Adel",
+                    "línea-de-colchón": "anátomicos",
+                    "cajones": "No",
+                    "base-encajonada": "si",
+                    "baúl": "no",
+                    "Madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "infantiles",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "osito"
+                }
+            ]
+        }
+                   
+    ]
+}
