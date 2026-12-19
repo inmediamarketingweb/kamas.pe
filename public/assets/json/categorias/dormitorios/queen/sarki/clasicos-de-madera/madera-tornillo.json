@@ -1,0 +1,76 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "king",
+            "modelo-de-colchón": "sarki",
+            "línea": "clásicos de madera",
+            "madera": "tornillo",
+            "nombre": "DORMITORIO KING DE MADERA TORNILLO CON VELADORES + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL CORONA",
+            "fotos": "/assets/imagenes/productos/dormitorios/premium/cedro/sarki/11/",
+            "precioRegular": 4299,
+            "precioNormal": 4999,
+            "precioVenta": 4399,
+            "stock": 10,
+            "sku": "K354237N20",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "king",
+                    "modelo-de-colchón": "sarki",
+                    "línea-de-colchón": "ortopédicos",
+                    "línea": "clásicos de madera",
+                    "cajones": "no",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "veladores": "no",
+                    "baúl": "no",
+                    "madera": "tornillo",
+                    "línea-de-cabecera": "de madera",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "otros modelos",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "king",
+            "modelo-de-colchón": "sarki",
+            "línea": "clásicos de madera",
+            "madera": "tornillo",
+            "nombre": "DORMITORIO KING DE MADERA TORNILLO CON PIECERA Y VELADORES + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL",
+            "fotos": "/assets/imagenes/productos/dormitorios/premium/cedro/sarki/12/",
+            "precioRegular": 4299,
+            "precioNormal": 4999,
+            "precioVenta": 4399,
+            "stock": 10,
+            "sku": "K354237N21",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "king",
+                    "modelo-de-colchón": "sarki",
+                    "línea-de-colchón": "ortopédicos",
+                    "línea": "clásicos de madera",
+                    "cajones": "no",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "veladores": "no",
+                    "baúl": "no",
+                    "madera": "tornillo",
+                    "línea-de-cabecera": "de madera",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "otros modelos",
+                    "brazos-de-cabecera": "sin brazos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        }
+    ]
+}
