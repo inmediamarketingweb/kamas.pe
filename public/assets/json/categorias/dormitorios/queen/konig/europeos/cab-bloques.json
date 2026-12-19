@@ -1,0 +1,40 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "konig",
+            "línea": "europeos",
+            "nombre": "DORMITORIO QUEEN EUROPEO + COLCHÓN KAMAS KONIG + CABECERA AÉREA BLOQUES - PLOMO",
+            "fotos": "/assets/imagenes/productos/dormitorios/europeos/king/konig/pedestales/bloques/sin-brazos/otros-modelos/1/",
+            "precioRegular": 3199,
+            "precioNormal": 2999,
+            "precioVenta": 2349,
+            "stock": 23,
+            "sku": "K3342116NQ10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "línea": "Europeos",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Konig",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "veladores": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Otros modelos"
+                }
+            ]
+        }
+    ]
+}

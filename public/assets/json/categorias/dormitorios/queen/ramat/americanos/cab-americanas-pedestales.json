@@ -1,0 +1,74 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "ramat",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS RAMAT + CABECERA PEDESTAL EMPERATRIZ - HUESO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/ramat/pedestales/americanas/brazos-rectos/emperatriz/1/",
+            "precioRegular": 3099,
+            "precioNormal": 2759,
+            "precioVenta": 2049,
+            "stock": 13,
+            "sku": "K324273NQ20",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "ramat",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "veladores": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "ramat",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS RAMAT + CABECERA PEDESTAL EMPERATRIZ - PLOMO PLATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/ramat/pedestales/americanas/brazos-rectos/emperatriz/7/",
+            "precioRegular": 3099,
+            "precioNormal": 2759,
+            "precioVenta": 2049,
+            "stock": 13,
+            "sku": "K324273NQ26",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "ramat",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "veladores": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        }
+    ]
+}

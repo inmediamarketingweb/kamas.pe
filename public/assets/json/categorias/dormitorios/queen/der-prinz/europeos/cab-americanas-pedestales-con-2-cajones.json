@@ -1,0 +1,134 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "der prinz",
+            "línea": "europeos",
+            "nombre": "DORMITORIO QUEEN EUROPEO CON 2 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL EMPERATRIZ - HUESO",
+            "fotos": "/assets/imagenes/productos/dormitorios/europeos-con-cajones/king/der-prinz/pedestales/americanas/brazos-rectos/emperatriz/1/",
+            "precioRegular": 3149,
+            "precioNormal": 2899,
+            "precioVenta": 2399,
+            "stock": 23,
+            "sku": "K334153NQ10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "europeos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "der prinz",
+            "línea": "europeos",
+            "nombre": "DORMITORIO QUEEN EUROPEO CON 2 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL EMPERATRIZ - BEIGE OSCURO",
+            "fotos": "/assets/imagenes/productos/dormitorios/europeos-con-cajones/king/der-prinz/pedestales/americanas/brazos-rectos/emperatriz/3/",
+            "precioRegular": 3149,
+            "precioNormal": 2899,
+            "precioVenta": 2399,
+            "stock": 23,
+            "sku": "K334153NQ12",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "europeos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "der prinz",
+            "línea": "europeos",
+            "ruta": "/productos/dormitorios/king/europeos-con-cajones/der-prinz/6/",
+            "nombre": "DORMITORIO QUEEN EUROPEO CON 2 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL EMPERATRIZ - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/dormitorios/europeos-con-cajones/king/der-prinz/pedestales/americanas/brazos-rectos/emperatriz/6/",
+            "precioRegular": 3149,
+            "precioNormal": 2899,
+            "precioVenta": 2399,
+            "stock": 23,
+            "sku": "K334153NQ15",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "europeos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "der prinz",
+            "línea": "europeos",
+            "ruta": "/productos/dormitorios/king/europeos-con-cajones/der-prinz/8/",
+            "nombre": "DORMITORIO QUEEN EUROPEO CON 2 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL EMPERATRIZ - MORO",
+            "fotos": "/assets/imagenes/productos/dormitorios/europeos-con-cajones/king/der-prinz/pedestales/americanas/brazos-rectos/emperatriz/8/",
+            "precioRegular": 3149,
+            "precioNormal": 2899,
+            "precioVenta": 2399,
+            "stock": 23,
+            "sku": "K334153NQ17",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "europeos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Emperatriz"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "der prinz",
+            "línea": "nube",
+            "nombre": "DORMITORIO QUEEN NUBE + COLCHON KAMAS DER PRINZ - TEJIDO AZUL DENIN",
+            "fotos": "/assets/imagenes/productos/dormitorios/cama-nube/king/der-prinz/1/",
+            "precioRegular": 4299,
+            "precioNormal": 3799,
+            "precioVenta": 2599,
+            "stock": 23,
+            "sku": "K334257NQ10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "nube",
+                    "cajones": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "base-encajonada": "No",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "nube",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Cama Nube"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "der prinz",
+            "línea": "nube",
+            "nombre": "DORMITORIO QUEEN NUBE + COLCHON KAMAS DER PRINZ - TEJIDO PLATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/cama-nube/king/der-prinz/2/",
+            "precioRegular": 4299,
+            "precioNormal": 3799,
+            "precioVenta": 2599,
+            "stock": 23,
+            "sku": "K334257NQ11",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "línea": "nube",
+                    "cajones": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "base-encajonada": "No",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
+                    "diseño-de-cabecera": "nube",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Cama Nube"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "thaleo pocket",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO CON 3 CAJONES + COLCHÓN KAMAS THALEO POCKET + CABECERA AÉREA MOKI - TEJIDO PLOMO RATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/king/thaleo-pocket/aereas-con-patas/americanas/sin-brazos/moki/1/",
+            "precioRegular": 3149,
+            "precioNormal": 3019,
+            "precioVenta": 2259,
+            "stock": 9,
+            "sku": "K3241106NQ10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "americanos",
+                    "tamaño": "queen",
+                    "modelo": "sarki",
+                    "modelo-de-colchón": "Thaleo pocket",
+                    "línea": "americanos",
+                    "cajones": "si",
+                    "base-encajonada": "No",
+                    "piecera": "No",
+                    "baúl": "No",
+                    "madera": "pino",
+                    "veladores": "No",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Moki"
+                }
+            ]
+        }
+
+    ]
+}

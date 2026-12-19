@@ -1,0 +1,39 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "konig",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS KONIG + CABECERA PEDESTAL CAPITONEADA - MORO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/konig/pedestales/americanas/brazos-rectos/emperatriz/5/",
+            "precioRegular": 3399,
+            "precioNormal": 2749,
+            "precioVenta": 2549,
+            "stock": 13,
+            "sku": "K3242113NQ23",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Konig",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "veladores": "no",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Pedestales",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Brazos rectos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+    
+}
