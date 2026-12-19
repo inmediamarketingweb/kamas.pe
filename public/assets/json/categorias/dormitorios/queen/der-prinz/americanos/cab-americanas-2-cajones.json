@@ -1,0 +1,39 @@
+{
+    "productos":[
+        {
+            "marca": "kamas",
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "der prinz",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO CON 2 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA AÉREA CAPITONEADA - TEJIDO PLOMO PLATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/king/der-prinz/aereas-con-patas/americanas/sin-brazos/capitoneado/5/",
+            "precioRegular": 3609,
+            "precioNormal": 2899,
+            "precioVenta": 1999,
+            "stock": 9,
+            "sku": "K324153NQ14",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+}

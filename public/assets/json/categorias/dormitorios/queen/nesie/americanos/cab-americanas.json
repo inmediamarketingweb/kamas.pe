@@ -1,0 +1,73 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "nesie",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NESIE + CABECERA AÉREA CAPITONEADA - GRIS RATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/nesie/aereas-con-patas/americanas/sin-brazos/capitoneado/5/",
+            "precioRegular": 2899,
+            "precioNormal": 2199,
+            "precioVenta": 1799,
+            "stock": 13,
+            "sku": "K3242873NQ14",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "nesie",
+                    "línea-de-colchón": "hoteleros",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "veladores": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "nesie",
+            "línea": "americanos",
+            "ruta": "/productos/dormitorios/king/americanos/nesie/6/",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NESIE + CABECERA AÉREA CAPITONEADA - AZUL NOCHE",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/nesie/aereas-con-patas/americanas/sin-brazos/capitoneado/6/",
+            "precioRegular": 2899,
+            "precioNormal": 2199,
+            "precioVenta": 1799,
+            "stock": 13,
+            "sku": "K3242873NQ15",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "nesie",
+                    "línea-de-colchón": "hoteleros",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "veladores": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+}

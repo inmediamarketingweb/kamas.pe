@@ -1,0 +1,38 @@
+{
+    "productos":[
+        { 
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "norole",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NOROLE + CABECERA AÉREA XPLORER - AZUL NOCHE",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/norole/aereas-con-patas/bloques/sin-brazos/xplorer/1/",
+            "precioRegular": 3199,
+            "precioNormal": 2899,
+            "precioVenta": 2049,
+            "stock": 9,
+            "sku": "K324293NQ16",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "norole",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "No",
+                    "veladores": "No",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Xplorer"
+                }
+            ]
+        }
+    ]
+}

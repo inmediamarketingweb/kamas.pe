@@ -1,0 +1,39 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "konig",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS KONIG + CABECERA AÉREA XPLORER - COBALTO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/konig/aereas-con-patas/bloques/sin-brazos/xplorer/1/",
+            "precioRegular": 3199,
+            "precioNormal": 2999,
+            "precioVenta": 2349,
+            "stock": 13,
+            "sku": "K3242873NQ30",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "konig",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "baúl": "no",
+                    "piecera": "no",
+                    "veladores": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "Bloques",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Xplorer"
+                }
+            ]
+        }
+    ]
+}

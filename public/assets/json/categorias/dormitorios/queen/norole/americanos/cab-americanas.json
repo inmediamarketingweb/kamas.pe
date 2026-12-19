@@ -1,0 +1,213 @@
+{
+    "productos":[
+        {
+            "categoría": "dormitorios",
+            "modelo-de-colchón": "norole",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NOROLE + CABECERA AÉREA CAPITONEADA - CHOCOLATE",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/norole/aereas-con-patas/americanas/sin-brazos/capitoneado/1/",
+            "precioRegular": 3199,
+            "precioNormal": 2899,
+            "precioVenta": 2049,
+            "stock": 13,
+            "sku": "K324293N10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Norole",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "veladores": "no",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "modelo-de-colchón": "norole",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NOROLE + CABECERA AÉREA CAPITONEADA - VERDE CERCETA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/norole/aereas-con-patas/americanas/sin-brazos/capitoneado/2/",
+            "precioRegular": 3199,
+            "precioNormal": 2899,
+            "precioVenta": 2049,
+            "stock": 13,
+            "sku": "K324293N11",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Norole",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "veladores": "no",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },       
+        {
+            "categoría": "dormitorios",
+            "modelo-de-colchón": "norole",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "ruta": "/productos/dormitorios/king/americanos/norole/3/",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NOROLE + CABECERA AÉREA CAPITONEADA - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/norole/aereas-con-patas/americanas/sin-brazos/capitoneado/3/",
+            "precioRegular": 3199,
+            "precioNormal": 2899,
+            "precioVenta": 2049,
+            "stock": 13,
+            "sku": "K324293N12",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Norole",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "veladores": "no",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "modelo-de-colchón": "norole",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "ruta": "/productos/dormitorios/king/americanos/norole/4/",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NOROLE + CABECERA AÉREA CAPITONEADA - PLOMO RATA",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/norole/aereas-con-patas/americanas/sin-brazos/capitoneado/4/",
+            "precioRegular": 3199,
+            "precioNormal": 2899,
+            "precioVenta": 2049,
+            "stock": 13,
+            "sku": "K324293N13",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Norole",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "veladores": "no",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },
+        {
+            "categoría": "dormitorios",
+            "modelo-de-colchón": "norole",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "ruta": "/productos/dormitorios/king/americanos/norole/5/",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NOROLE + CABECERA AÉREA CAPITONEADA - PLOMO AZULADO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/norole/aereas-con-patas/americanas/sin-brazos/capitoneado/5/",
+            "precioRegular": 3199,
+            "precioNormal": 2899,
+            "precioVenta": 2049,
+            "stock": 13,
+            "sku": "K324293N14",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Norole",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "veladores": "no",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        },
+        {
+            "id": 374,
+            "categoría": "dormitorios",
+            "modelo-de-colchón": "norole",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "ruta": "/productos/dormitorios/king/americanos/norole/7/",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS NOROLE + CABECERA AÉREA LINEAL 3 - NEGRO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/norole/aereas-con-patas/bloques/sin-brazos/lineal-3/1/",
+            "precioRegular": 3199,
+            "precioNormal": 2899,
+            "precioVenta": 2049,
+            "stock": 9,
+            "sku": "K24286N10",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "queen",
+                    "modelo-de-colchón": "Norole",
+                    "línea-de-colchón": "extra ortopédicos",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "veladores": "no",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "lineal 3"
+                }
+            ]
+        }
+    ]
+}

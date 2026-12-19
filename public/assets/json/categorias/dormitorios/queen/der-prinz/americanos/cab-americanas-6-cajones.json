@@ -1,0 +1,39 @@
+{
+    "productos":[
+        {
+            "marca": "kamas",
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "línea": "americanos",
+            "modelo-de-colchón": "der prinz",
+            "nombre": "DORMITORIO QUEEN AMERICANO CON 6 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA AÉREA CAPITONEADA - AZUL NOCHE",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/king/der-prinz/aereas-con-patas/americanas/sin-brazos/capitoneado/7/",
+            "precioRegular": 3999,
+            "precioNormal": 3249,
+            "precioVenta": 2199,
+            "stock": 9,
+            "sku": "K324153NQ16",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "kamas",
+                    "categoría": "dormitorios",
+                    "tamaño": "queen",
+                    "línea": "americanos",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "cajones": "Si",
+                    "base-encajonada": "No",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Capitoneada"
+                }
+            ]
+        }
+    ]
+}

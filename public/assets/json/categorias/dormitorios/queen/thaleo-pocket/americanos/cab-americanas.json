@@ -1,0 +1,74 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "thaleo pocket",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS THALEO POCKET + CABECERA AÉREA LINEAL 4 - PLOMO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/thaleo-pocket/aereas-con-patas/bloques/sin-brazos/lineal-4/1/",
+            "precioRegular": 3099,
+            "precioNormal": 2879,
+            "precioVenta": 2149,
+            "stock": 13,
+            "sku": "K3242106NQ15",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "americanos",
+                    "tamaño": "queen",
+                    "modelo": "sarki",
+                    "modelo-de-colchón": "Thaleo pocket",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "No",
+                    "baúl": "No",
+                    "madera": "pino",
+                    "veladores": "No",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Lineal 4"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "categoría": "dormitorios",
+            "tamaño": "queen",
+            "modelo-de-colchón": "thaleo pocket",
+            "línea": "americanos",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS THALEO POCKET + CABECERA AÉREA RECTANGULAR 2 - ANTIFLUIDO PLOMO OSCURO",
+            "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/thaleo-pocket/aereas-con-patas/bloques/sin-brazos/rectangular-2/1/",
+            "precioRegular": 3099,
+            "precioNormal": 2879,
+            "precioVenta": 2149,
+            "stock": 13,
+            "sku": "K3242106NQ19",
+            "tipo-de-envio": "Gratis",
+            "descripcion":[
+                {
+                    "marca": "americanos",
+                    "tamaño": "queen",
+                    "modelo": "sarki",
+                    "modelo-de-colchón": "Thaleo pocket",
+                    "línea": "americanos",
+                    "cajones": "No",
+                    "base-encajonada": "No",
+                    "piecera": "No",
+                    "baúl": "No",
+                    "madera": "pino",
+                    "veladores": "No",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "Aéreas con patas",
+                    "diseño-de-cabecera": "americanas",
+                    "brazos-de-cabecera": "Sin brazos",
+                    "modelo-de-cabecera": "Rectangular 2"
+                }
+            ]
+        }
+    ]
+}
