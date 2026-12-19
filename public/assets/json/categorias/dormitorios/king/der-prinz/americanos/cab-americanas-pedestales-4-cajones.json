@@ -5,8 +5,7 @@
             "tamaño": "king",
             "modelo-de-colchón": "der prinz",
             "línea": "americanos",
-            "ruta": "/productos/dormitorios/king/americanos-con-cajones/der-prinz/8/",
-            "nombre": "DORMITORIO AMERICANO KING CON 4 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL CAPITONEADO - PLOMO OSCURO",
+            "nombre": "DORMITORIO KING AMERICANOS CON 4 CAJONES + COLCHÓN KAMAS DER PRINZ + CABECERA PEDESTAL CAPITONEADO - PLOMO OSCURO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/king/der-prinz/pedestales/americanas/brazos-rectos/capitoneado/1/",
             "precioRegular": 3999,
             "precioNormal": 3099,
@@ -18,13 +17,18 @@
                 {
                     "categoría": "dormitorios",
                     "tamaño": "king",
-                    "modelo-de-colchón": "der prinz",
                     "línea": "americanos",
-                    "cajones": "Si",
+                    "modelo-de-colchón": "der prinz",
+                    "línea-de-colchón": "súper ortopédicos",
+                    "cajones": "si",
                     "base-encajonada": "No",
-                    "tipo-de-cabecera": "Pedestales",
+                    "piecera": "no",
+                    "baúl": "no",
+                    "madera": "pino",
+                    "línea-de-cabecera": "tapizadas",
+                    "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
+                    "brazos-de-cabecera": "Sin brazos",
                     "modelo-de-cabecera": "Capitoneada"
                 }
             ]

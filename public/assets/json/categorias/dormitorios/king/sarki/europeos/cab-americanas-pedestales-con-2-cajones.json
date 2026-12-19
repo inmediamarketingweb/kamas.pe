@@ -4,9 +4,8 @@
             "categoría": "dormitorios",
             "tamaño": "king",
             "línea": "europeos",
-            "modelo": "sarki",
-            "ruta": "/productos/dormitorios/king/europeos-con-cajones/sarki/2/",
-            "nombre": "DORMITORIO EUROPEO KING CON 2 CAJONES AL PIE + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL EMPERATRIZ + 1 PUFF - NEGRO",
+            "modelo-de-cochón": "sarki",
+            "nombre": "DORMITORIO KING EUROPEO CON 2 CAJONES + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL EMPERATRIZ + 1 PUFF - NEGRO",
             "fotos": "/assets/imagenes/productos/dormitorios/europeos-con-cajones/king/sarki/pedestales/americanas/brazos-rectos/emperatriz/2/",
             "precioRegular": 4099,
             "precioNormal": 3399,
@@ -16,20 +15,23 @@
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
+                    "marca": "kamas",
+                    "categorías": "dormitorios",
+                    "tamaño": "king",
+                    "modelo-de-colchón": "sarki",
+                    "línea-de-colchón": "ortopédicos",
                     "línea": "europeos",
-                    "tamaño": "King",
-                    "cajones": "Si",
+                    "cajones": "no",
                     "base-encajonada": "No",
                     "piecera": "no",
                     "veladores": "no",
                     "baúl": "no",
                     "madera": "pino",
-                    "modelo-de-colchón": "Sarki",
                     "línea-de-cabecera": "tapizadas",
-                    "tipo-de-cabecera": "Pedestales",
+                    "tipo-de-cabecera": "pedestales",
                     "diseño-de-cabecera": "americanas",
-                    "brazos-de-cabecera": "Brazos rectos",
-                    "modelo-de-cabecera": "Emperatriz"
+                    "brazos-de-cabecera": "brazos rectos",
+                    "modelo-de-cabecera": "capitoneado"
                 }
             ]
         }
