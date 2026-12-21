@@ -1,23 +1,24 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA LINEAL - VIOLETA CLARO",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CORONA LINEAL - VIOLETA CLARO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/aereas-con-patas/coronas/sin-brazos/lineal/6/",
-            "precioRegular": 3699,
-            "precioNormal": 2799,
-            "precioVenta": 1819,
+            "precioRegular": 2139,
+            "precioNormal": 1879,
+            "precioVenta": 1549,
             "stock": 9,
-            "sku": "K324234N15",
+            "sku": "K324234NQ15",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",

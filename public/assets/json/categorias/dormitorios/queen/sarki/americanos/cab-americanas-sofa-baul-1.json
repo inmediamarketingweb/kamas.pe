@@ -1,24 +1,24 @@
 {
     "productos":[
         {
-            "id": 489,
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA LINEAL 3 + SOFÁ BAÚL 1 - NEGRO",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA LINEAL 3 + SOFÁ BAÚL 1 - NEGRO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/aereas-con-patas/americanas/sin-brazos/lineal-3/2/",
-            "precioRegular": 3499,
-            "precioNormal": 3099,
-            "precioVenta": 2149,
+            "precioRegular": 3019,
+            "precioNormal": 2249,
+            "precioVenta": 1799,
             "stock": 13,
-            "sku": "K323236N1001",
+            "sku": "K323236NQ1001",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",

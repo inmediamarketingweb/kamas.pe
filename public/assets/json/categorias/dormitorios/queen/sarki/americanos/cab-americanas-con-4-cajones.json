@@ -1,23 +1,24 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO AMERICANO KING CON 4 CAJONES + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADA - NEGRO",
+            "nombre": "DORMITORIO QUEEN AMEIRCANO CON 4 CAJONES + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADA - NEGRO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/king/sarki/aereas-con-patas/americanas/sin-brazos/capitoneado/1/",
-            "precioRegular": 2399,
-            "precioNormal": 2799,
-            "precioVenta": 1899,
+            "precioRegular": 3099,
+            "precioNormal": 2299,
+            "precioVenta": 1699,
             "stock": 9,
-            "sku": "K324133N10",
+            "sku": "K324133NQ10",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",

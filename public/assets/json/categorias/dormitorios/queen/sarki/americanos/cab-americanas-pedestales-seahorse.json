@@ -1,15 +1,16 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL SEAHORSE CAPITONEADA - CHOCOLATE",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL SEAHORSE CAPITONEADA - CHOCOLATE",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/pedestales/americanas/brazos-seahorse/capitoneado/2/",
-            "precioRegular": 3299,
-            "precioNormal": 2589,
-            "precioVenta": 2049,
+            "precioRegular": 2819,
+            "precioNormal": 2479,
+            "precioVenta": 1849,
             "stock": 9,
             "sku": "K324233N56",
             "tipo-de-envio": "Gratis",
@@ -17,7 +18,7 @@
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",
@@ -29,30 +30,31 @@
                     "madera": "pino",
                     "línea-de-cabecera": "tapizadas",
                     "tipo-de-cabecera": "pedestales",
-                    "diseño-de-cabecera": "con marco",
+                    "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Brazos seahorse",
                     "modelo-de-cabecera": "Capitoneada"
                 }
             ]
         },
         {
+            "id": 2,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL SEAHORSE CAPITONEADA - MORO",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS SARKI + CABECERA PEDESTAL SEAHORSE CAPITONEADA - MORO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/pedestales/americanas/brazos-seahorse/capitoneado/3/",
-            "precioRegular": 3299,
-            "precioNormal": 2589,
-            "precioVenta": 2049,
+            "precioRegular": 2819,
+            "precioNormal": 2479,
+            "precioVenta": 1849,
             "stock": 9,
-            "sku": "K324233N58",
+            "sku": "K324233NQ58",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",
@@ -64,7 +66,7 @@
                     "madera": "pino",
                     "línea-de-cabecera": "tapizadas",
                     "tipo-de-cabecera": "pedestales",
-                    "diseño-de-cabecera": "con marco",
+                    "diseño-de-cabecera": "americanas",
                     "brazos-de-cabecera": "Brazos seahorse",
                     "modelo-de-cabecera": "Capitoneada"
                 }
