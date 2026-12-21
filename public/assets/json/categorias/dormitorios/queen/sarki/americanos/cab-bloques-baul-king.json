@@ -1,24 +1,24 @@
 {
     "productos":[
         {
-            "id": 351,
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA EGYPT + 1 BAÚL - ANTIFLUIDO PLOMO",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA EGYPT + 1 BAÚL - ANTIFLUIDO PLOMO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/aereas-con-patas/bloques/sin-brazos/egyp/3/",
-            "precioRegular": 3049,
-            "precioNormal": 2899,
-            "precioVenta": 2199,
+            "precioRegular": 3079,
+            "precioNormal": 2429,
+            "precioVenta": 1999,
             "stock": 9,
-            "sku": "K324236N124",
+            "sku": "K324236NQ124",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",
@@ -32,7 +32,7 @@
                     "tipo-de-cabecera": "aéreas con patas",
                     "diseño-de-cabecera": "bloques",
                     "brazos-de-cabecera": "sin brazos",
-                    "modelo-de-cabecera": "Egypt"
+                    "modelo-de-cabecera": "egypt"
                 }
             ]
         }

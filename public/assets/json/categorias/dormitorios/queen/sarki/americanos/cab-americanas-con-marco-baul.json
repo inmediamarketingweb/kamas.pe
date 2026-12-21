@@ -1,23 +1,24 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CON MARCO CAPITONEADA + BAÚL CLÁSICO - NEGRO",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CON MARCO CAPITONEADA + BAÚL CLÁSICO - NEGRO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/aereas-con-patas/con-marco/sin-brazos/capitoneado/8/",
             "precioRegular": 3559,
             "precioNormal": 2749,
             "precioVenta": 1949,
             "stock": 9,
-            "sku": "K324234N1000",
+            "sku": "K324234NQ1000",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",

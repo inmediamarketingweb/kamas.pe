@@ -1,15 +1,16 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADA + 2 VELADORES VINTAGE - PLOMO OSCURO",
+            "nombre": "DORMITORIO QUEEN AMERICANO + COLCHÓN KAMAS SARKI + CABECERA AÉREA CAPITONEADA + 2 VELADORES VINTAGE - PLOMO OSCURO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos/king/sarki/aereas-con-patas/americanas/sin-brazos/capitoneado/14/",
-            "precioRegular": 2999,
-            "precioNormal": 2489,
-            "precioVenta": 1939,
+            "precioRegular": 3099,
+            "precioNormal": 2289,
+            "precioVenta": 1739,
             "stock": 9,
             "sku": "K324233N23",
             "tipo-de-envio": "Gratis",
@@ -17,7 +18,7 @@
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",

@@ -1,23 +1,24 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
-            "tamaño": "king",
+            "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "línea": "americanos",
-            "nombre": "DORMITORIO KING AMERICANO CON 4 CAJONES + COLCHÓN KAMAS SARKI + CABECERA AÉREA BLOQUES - CUERO NEGRO",
+            "nombre": "DORMITORIO QUEEN AMERICANO CON 4 CAJONES + COLCHÓN KAMAS SARKI + CABECERA AÉREA BLOQUES - CUERO NEGRO",
             "fotos": "/assets/imagenes/productos/dormitorios/americanos-con-cajones/king/sarki/aereas-con-patas/bloques/sin-brazos/otros-modelos/1/",
-            "precioRegular": 3399,
-            "precioNormal": 2599,
-            "precioVenta": 1899,
+            "precioRegular": 2989,
+            "precioNormal": 2349,
+            "precioVenta": 1699,
             "stock": 9,
-            "sku": "K324136N10",
+            "sku": "K324136NQ10",
             "tipo-de-envio": "Gratis",
             "descripcion":[
                 {
                     "marca": "kamas",
                     "categorías": "dormitorios",
-                    "tamaño": "king",
+                    "tamaño": "queen",
                     "modelo-de-colchón": "sarki",
                     "línea-de-colchón": "ortopédicos",
                     "línea": "americanos",

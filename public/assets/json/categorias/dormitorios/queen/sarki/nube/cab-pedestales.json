@@ -1,15 +1,16 @@
 {
     "productos":[
         {
+            "id": 1,
             "categoría": "dormitorios",
             "línea": "nube",
             "tamaño": "queen",
             "modelo-de-colchón": "sarki",
             "nombre": "DORMITORIO NUBE QUEEN + COLCHON KAMAS SARKI - TEJIDO MARFIL CLARO",
             "fotos": "/assets/imagenes/productos/dormitorios/king/sarki/nube/1/",
-            "precioRegular": 3999,
-            "precioNormal": 3399,
-            "precioVenta": 2099,
+            "precioRegular": 3799,
+            "precioNormal": 2599,
+            "precioVenta": 1999,
             "stock": 23,
             "sku": "K334237NQ10",
             "tipo-de-envio": "Gratis",
