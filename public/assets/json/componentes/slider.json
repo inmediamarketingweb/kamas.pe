@@ -4,58 +4,53 @@
             "foto-desktop": "/assets/imagenes/pag-principal/slider/4-plazas.png",
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/4-plazas.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/4-plazas.png",
-            "alt": "Dormitorios circulares | Kamas"
+            "link": "/productos/dormitorios/?tamaño=4-plazas",
+            "alt": "Dormitorios 4 plazas | Kamas"
         },
         {
             "foto-desktop": "/assets/imagenes/pag-principal/slider/circulares.png",
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/circulares.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/circulares.png",
-            "alt": "Kamas | Fabricantes de colchones, camas y juegos de dormitorios"
+            "link": "/productos/dormitorios/?línea=circulares",
+            "alt": "Dormitorios circulares | Kamas"
         },
         {
             "foto-desktop": "/assets/imagenes/pag-principal/slider/corona.png",
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/corona.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/corona.png",
-            "alt": "Envíos gratis todo Lima y Callao | Kamas"
+            "link": "/productos/dormitorios/?tamaño=king&línea=americanos&modelo-de-colchón=der-prinz&diseño-de-cabecera=coronas",
+            "alt": "Dormitorios súper ortopédicos | Kamas"
         },
         {
             "foto-desktop": "/assets/imagenes/pag-principal/slider/dormitorios-premium.png",
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/dormitorios-premium.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/dormitorios-premium.png",
-            "alt": "Envíos a provincia | Kamas"
+            "link": "/productos/dormitorios/?línea=clasicos-de-madera",
+            "alt": "Dormitorios clásicos de madera | Kamas"
         },
         {
             "foto-desktop": "/assets/imagenes/pag-principal/slider/envios-lima.png",
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/envios-lima.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/envios-lima.png",
-            "alt": "Medios de pago | Kamas"
-        },
-        {
-            "foto-desktop": "/assets/imagenes/pag-principal/slider/envios-provincia.png",
-            "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/envios-provincia.png",
-            "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/envios-provincia.png",
-            "alt": "Dormitorios modelo Orion | Kamas"
+            "link": "/envios/envios-a-lima-y-callao/",
+            "alt": "Envíos gratis en todo Lima y Callao | Kamas"
         },
         {
             "foto-desktop": "/assets/imagenes/pag-principal/slider/infantiles.png",
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/infantiles.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/infantiles.png",
-            "alt": "Dormitorios nube | Kamas"
+            "link": "/productos/camas/?línea=infantiles",
+            "alt": "Dormitorios infantiles | Kamas"
         },
         {
             "foto-desktop": "/assets/imagenes/pag-principal/slider/nube.png",
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/nube.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/nube.png",
-            "alt": "Dormitorios 4 plazas | Kamas"
+            "link": "/productos/dormitorios/?línea=nube",
+            "alt": "Dormitorios nube | Kamas"
         },
         {
-            "foto-desktop": "/assets/imagenes/pag-principal/slider/orion.png",
-            "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/orion.png",
-            "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/orion.png",
-            "alt": "Dormitorios infantiles | Kamas"
-        },
-        {
-            "foto-desktop": "/assets/imagenes/pag-principal/slider/reserva.png",
+            "foto-desktop": "/assets/imagenes/pag-principal/slider/reserva.png", 
             "foto-tablet": "/assets/imagenes/pag-principal/slider/tablet/reserva.png",
             "foto-mobile": "/assets/imagenes/pag-principal/slider/telefono/reserva.png",
             "alt": "Dormitorios clásicos de madera | Kamas"
