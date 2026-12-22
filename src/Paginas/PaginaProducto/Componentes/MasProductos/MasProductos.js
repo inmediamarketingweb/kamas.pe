@@ -192,21 +192,14 @@ export default function MasProductos({ categoriaActual }){
                             <nav className="product-page-more-products-content">
                                 <ul className='d-grid-5-3-2fr gap-10'>
                                     {products.map((producto) => (
-                                        <Producto
-                                            key={producto.sku}
-                                            producto={producto}
-                                            truncate={truncate}
-                                        />
+                                        <Producto key={producto.sku} producto={producto} truncate={truncate} />
                                     ))}
                                 </ul>
                             </nav>
                         )}
                     </div>
 
-                    <button
-                        onClick={handleRefresh}
-                        className='button-link button-link-2 margin-left'
-                    >
+                    <button onClick={handleRefresh} className='button-link button-link-2 margin-left'>
                         <p className='button-link-text'>Ver más</p>
                         <span className="material-symbols-outlined">cached</span>
                     </button>

@@ -1,4 +1,3 @@
-// src/utils/loadProductos.js
 let cachePromise = null;
 
 const fetchJSON = async (url) => {
@@ -13,12 +12,8 @@ const fetchJSON = async (url) => {
     return res.json();
 };
 
-// Recorre cualquier nodo del manifest:
-// - si tiene "productos" -> los devuelve
-// - si tiene "files" -> baja un nivel recursivamente
 const recolectar = async (url, depth = 0) => {
     if (depth > 5) {
-        console.warn(`⚠️ Profundidad máxima alcanzada en: ${url}`);
         return [];
     }
 
@@ -42,8 +37,6 @@ const recolectar = async (url, depth = 0) => {
             .filter((r) => r.status === 'fulfilled')
             .flatMap((r) => r.value);
     }
-
-    console.warn(`⚠️ Archivo sin "productos" ni "files": ${url}`);
     return [];
 };
 
@@ -51,19 +44,16 @@ export const cargarTodosLosProductos = () => {
     if (!cachePromise) {
         cachePromise = recolectar('/assets/json/manifest.json')
             .then((productos) => {
-                console.log(`✅ loadProductos: ${productos.length} productos cargados`);
                 return productos;
             })
             .catch((err) => {
-                console.error('💥 Error crítico cargando productos:', err);
-                cachePromise = null; // permite reintentar
+                cachePromise = null;
                 return [];
             });
     }
     return cachePromise;
 };
 
-// Útil si en algún momento quieres forzar recarga
 export const resetProductosCache = () => {
     cachePromise = null;
 };
