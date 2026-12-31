@@ -548,6 +548,11 @@ button{
     grid-template-columns: 1fr auto;
 }
 
+.d-grid-1-auto-to-1fr{
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+
 .d-grid-2fr{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -593,6 +598,11 @@ button{
     grid-template-columns: repeat(3, 1fr);
 }
 
+.d-grid-4-1fr{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
 .d-grid-4-2{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -628,6 +638,11 @@ button{
 .d-grid-auto-1fr-auto-1fr{
     display: grid;
     grid-template-columns: auto 1fr;
+}
+
+.d-grid-3fr-2-auto-inter{
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr;
 }
 
 .margin-auto{
@@ -1258,6 +1273,13 @@ input[type="checkbox"]{
     overflow: hidden;
 }
 
+.yape-plin{
+    display: flex;
+    width: 140px;
+    height: auto;
+    aspect-ratio: 1/1;
+}
+
 @media screen and (max-width: 800px){
     main{
         margin-top: 142px !important;
@@ -1287,13 +1309,16 @@ input[type="checkbox"]{
         font-size: 17px;
     }
 
+    .d-grid-1-auto-to-1fr,
+    .d-grid-4-1fr,
     .d-grid-2-1fr,
     .d-grid-3-2-1fr,
     .d-grid-auto-1fr,
     .d-grid-1-3fr,
     .d-grid-3-1fr,
     .work-w-out,
-    .d-grid-4-2-1{
+    .d-grid-4-2-1,
+    .d-grid-3fr-2-auto-inter{
         grid-template-columns: 1fr;
     }
 
@@ -1350,5 +1375,9 @@ input[type="checkbox"]{
 
     .scroll-oculta{
         display: none !important;
+    }
+
+    .yape-plin{
+        width: 100px;
     }
 }

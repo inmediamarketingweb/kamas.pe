@@ -16,7 +16,7 @@ function UsoYCuidado(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="w-100 d-flex border-r-4"/>
+                        <img src="/assets/imagenes/paginas/uso-y-cuidados/item-1.png" alt="" className="w-100 d-flex border-r-4"/>
                     </section>
                 </div>
 
@@ -83,7 +83,7 @@ function UsoYCuidado(){
                             <p className="block-title">Encuentra los cuidados de tu producto</p>
                             <p className="text">Despliega una categoría para consultar sus recomendaciones</p>
 
-                            <div className="d-grid-1-auto gap-20">
+                            <div className="d-grid-1-auto-to-1fr gap-20">
                                 <div className="d-flex-column gap-10">
                                     <div className="border-1-component d-flex-column border-r-4 overflow-hidden">
                                         <div className="d-flex-center-between gap-10 bg-color-2 padding-10-20">

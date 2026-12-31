@@ -16,7 +16,7 @@ function EntregasYEnvios(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="w-100 d-flex" />
+                        <img src="/assets/imagenes/paginas/envios/item-2.png" alt="" className="w-100 d-flex" />
                     </section>
                 </div>
 
@@ -66,14 +66,16 @@ function EntregasYEnvios(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <div className="d-flex-center-center padding-20 border-1-color-2 bg-light-color-2 gap-20">
-                            <span class="material-symbols-outlined super-icon">calendar_today</span>
+                        <div className="d-flex-center-center padding-20 border-1-color-2 bg-light-color-2 gap-20 d-flex-wrap">
+                            <div className="d-flex gap-10">
+                                <span class="material-symbols-outlined super-icon">calendar_today</span>
 
-                            <div className="d-flex-column">
-                                <p className="margin-bottom-10 padding-5 border-r-25 bg-color-2 color-white uppercase font-bold margin-right">Servicio adicional</p>
-                                <p className="title-outfit color-color-2">Envío programado express</p>
-                                <p className="text">Elige el día y la hora de tu entrega con nuestro envío programado express</p>
-                                <p className="text">Servicio con costo adicional, sujeto a cobertura, disponibilidad y confirmación de nuestro equipo</p>
+                                <div className="d-flex-column">
+                                    <p className="margin-bottom-10 padding-5 border-r-25 bg-color-2 color-white uppercase font-bold margin-right">Servicio adicional</p>
+                                    <p className="title-outfit color-color-2">Envío programado express</p>
+                                    <p className="text">Elige el día y la hora de tu entrega con nuestro envío programado express</p>
+                                    <p className="text">Servicio con costo adicional, sujeto a cobertura, disponibilidad y confirmación de nuestro equipo</p>
+                                </div>
                             </div>
                             
                             <a href="/" title="" className="button-link button-link-2 margin-left">
@@ -182,12 +184,13 @@ function EntregasYEnvios(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <div className="bg-color-2 d-flex-center-left padding-10-20 gap-10">
-                            <span class="material-symbols-outlined super-icon color-white">delivery_truck_speed</span>
+                        <div className="bg-color-2 d-flex-center-left padding-10-20 gap-20 d-flex-wrap">
+                            <div className="d-flex-center-left gap-10">
+                                <span class="material-symbols-outlined super-icon color-white">delivery_truck_speed</span>
+                                <p className="title color-white">¿Quieres coordinar o consultar tu entrega?</p>
+                            </div>
 
-                            <p className="title color-white">¿Quieres coordinar o consultar tu entrega?</p>
-
-                            <div className="d-flex-center-center gap-10 gap-10 margin-left">
+                            <div className="d-flex-center-center gap-10 gap-10 margin-left d-flex-wrap">
                                 <a href="/" className="button-link button-link-14">
                                     <p className="button-link-text">Contactar con un asesor</p>
                                 </a>

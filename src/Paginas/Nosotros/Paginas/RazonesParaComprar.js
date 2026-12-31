@@ -21,14 +21,9 @@ function RazonesParaComprar(){
                 </div>
 
                 <div className="block-container">
-                    <section className="block-content d-flex-center-center mn-h-350-unset">
-                        <div className="h-100 d-flex-columm-left margin-right mx-w-30-then-100">
-                            <h1 className="block-title">10 razones para elegir KAMAS</h1>
-                            <p className="text">Fabricamos tu dormitorio a tu gusto y hacemos que comprarlo sea práctico.</p>
-                        </div>
-
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="img-trapecio-bg"/>
-                    </section>
+                    <div className="block-content">
+                        <img src="/assets/imagenes/paginas/razones-para-comprar/item-1.png" alt="Razones para comprar | Kamas" className="d-flex w-100"/>
+                    </div>
                 </div>
 
                 <div className="block-container">

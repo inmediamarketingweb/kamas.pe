@@ -30,7 +30,7 @@ function ProyectosYAlianzas(){
                                 </div>
                             </div>
 
-                            <img src='/assets/imagenes/pag-principal/slider/C.png' alt='' className='d-flex w-100' />
+                            <img src='/assets/imagenes/paginas/proyectos-y-alianzas/item-1.png' alt='' className='d-flex w-100' />
                         </div>
                     </section>
                 </div>
@@ -104,7 +104,7 @@ function ProyectosYAlianzas(){
 
                         <div className='d-grid-3-1fr gap-10'>
                             <div className='d-flex-column bg-component border-r-4'>
-                                <img src='/assets/imagenes/pag-principal/slider/C.png' alt='' className='d-flex w-100 border-r-4' />
+                                <img src='/assets/imagenes/paginas/proyectos-y-alianzas/item-2.png' alt='' className='d-flex w-100 border-r-4' />
 
                                 <div className='d-flex-column padding-20'>
                                     <p className='title-outfit color-color-2'>Dormitorios para hoteles</p>
@@ -113,7 +113,7 @@ function ProyectosYAlianzas(){
                             </div>
 
                             <div className='d-flex-column bg-component border-r-4'>
-                                <img src='/assets/imagenes/pag-principal/slider/C.png' alt='' className='d-flex w-100 border-r-4' />
+                                <img src='/assets/imagenes/paginas/proyectos-y-alianzas/item-3.png' alt='' className='d-flex w-100 border-r-4' />
 
                                 <div className='d-flex-column padding-20'>
                                     <p className='title-outfit color-color-2'>Dormitorios para hoteles</p>
@@ -122,7 +122,7 @@ function ProyectosYAlianzas(){
                             </div>
 
                             <div className='d-flex-column bg-component border-r-4'>
-                                <img src='/assets/imagenes/pag-principal/slider/C.png' alt='' className='d-flex w-100 border-r-4' />
+                                <img src='/assets/imagenes/paginas/proyectos-y-alianzas/item-4.png' alt='' className='d-flex w-100 border-r-4' />
 
                                 <div className='d-flex-column padding-20'>
                                     <p className='title-outfit color-color-2'>Mobiliario funcional</p>
@@ -136,7 +136,7 @@ function ProyectosYAlianzas(){
                 <div className='block-container'>
                     <section className='block-content'>
                         <div className='d-grid-2-1fr'>
-                            <img src='/assets/imagenes/pag-principal/slider/C.png' alt='' className='d-flex w-100'/>
+                            <img src='/assets/imagenes/paginas/proyectos-y-alianzas/item-5.png' alt='' className='d-flex w-100'/>
 
                             <div className='bg-component padding-20 d-flex-column gap-20'>
                                 <p className='block-title'>Un aliado para llevar tu proyecto a la realidad</p>

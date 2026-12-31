@@ -36,6 +36,11 @@ function Footer(){
                                         </a>
                                     </li>
                                     <li>
+                                        <a href='/ventas-al-por-mayor/' title='Ventas al por mayor | Kamas'>
+                                            <p>Ventas mayoristas</p>
+                                        </a>
+                                    </li>
+                                    <li>
                                         <a href='/nosotros/razones-para-comprar/' title='Razones para comprar | Kamas'>
                                             <p>Razones para comprar</p>
                                         </a>
