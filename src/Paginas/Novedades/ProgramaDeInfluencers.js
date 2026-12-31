@@ -16,7 +16,27 @@ function ProgramaDeInfluencers(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100 border-r-4" />
+                        <div className="d-grid-2-1fr">
+                            <div className="d-flex-column gap-20">
+                                <div className="d-flex-column gap-10">
+                                    <p className="title uppercase font-bold">Programa de influencers y creadores</p>
+                                    <p className="block-title text-left">Inspira a tu comunidad crece con KAMAS</p>
+                                    <p className="text">Comparte nuestra propuesta de descanso y decoración y recibe comisiones por las ventas que generes</p>
+                                </div>
+
+                                <div className="d-flex-center-left gap-10">
+                                    <a href="/" className="button-link button-link-2">
+                                        <p className="button-link-text">Quiero ser parte</p>
+                                    </a>
+
+                                    <a href="/" className="button-link button-link-10">
+                                        <p className="button-link-text">Conoce como funciona</p>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <img src="/assets/imagenes/paginas/influencers/item-1.png" alt="" className="d-flex w-100" />
+                        </div>
                     </section>
                 </div>
 

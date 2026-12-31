@@ -22,7 +22,7 @@ function GarantiaDeProductos(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100 border-r-4"/>
+                        <img src="/assets/imagenes/paginas/garantia-de-productos/item-1.png" alt="" className="d-flex w-100 border-r-4"/>
                     </section>
                 </div>
 
@@ -72,7 +72,7 @@ function GarantiaDeProductos(){
                             <p className="block-title">Consulta según tu producto</p>
                         </div>
 
-                        <div className="d-grid-1-auto gap-20">
+                        <div className="d-grid-1-auto-to-1fr gap-20">
                             <div className="d-flex-column gap-10">
                                 <p className="text">Selecciona una categoría para ver sus condiciones y cuidados.</p>
 

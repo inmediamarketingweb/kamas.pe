@@ -16,7 +16,7 @@ function PoliticaDeCambiosYDevoluciones(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100"/>
+                        <img src="/assets/imagenes/paginas/cambios-y-devoluciones/item-1.png" alt="" className="d-flex w-100"/>
                     </section>
                 </div>
 

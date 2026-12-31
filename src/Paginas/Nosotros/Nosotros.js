@@ -28,7 +28,7 @@ function Nosotros(){
 
                 <div className="block-container">
                     <div className="block-content">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100"/>
+                        <img src="/assets/imagenes/paginas/nosotros/nosotros.png" alt="Nosotros | Kamas" className="d-flex w-100"/>
                     </div>
                 </div>
 
@@ -80,7 +80,7 @@ function Nosotros(){
 
                         <div className="d-grid-3-2-1fr gap-20">
                             <div className="d-flex-column gap-10">
-                                <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100" />
+                                <img src="/assets/imagenes/paginas/nosotros/item-1.png" alt="" className="d-flex w-100" />
                                 
                                 <div className="d-flex-column gap-10">
                                     <p className="title-outfit color-color-2">Materiales seleccionados</p>
@@ -89,7 +89,7 @@ function Nosotros(){
                             </div>
 
                             <div className="d-flex-column gap-10">
-                                <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100" />
+                                <img src="/assets/imagenes/paginas/nosotros/item-2.png" alt="" className="d-flex w-100" />
                                 
                                 <div className="d-flex-column gap-10">
                                     <p className="title-outfit color-color-2">Experiencia y tecnología</p>
@@ -98,7 +98,7 @@ function Nosotros(){
                             </div>
 
                             <div className="d-flex-column gap-10">
-                                <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100" />
+                                <img src="/assets/imagenes/paginas/nosotros/item-3.png" alt="" className="d-flex w-100" />
                                 
                                 <div className="d-flex-column gap-10">
                                     <p className="title-outfit color-color-2">Cuidado con cada detalle</p>
@@ -141,7 +141,7 @@ function Nosotros(){
                     <section className="block-content">
                         <div className="d-grid-2-1fr gap-20">
                             <div className="d-flex w-100">
-                                <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100"/>
+                                <img src="/assets/imagenes/paginas/nosotros/item-4.png" alt="" className="d-flex w-100"/>
                             </div>
 
                             <div className="d-flex-column gap-10">

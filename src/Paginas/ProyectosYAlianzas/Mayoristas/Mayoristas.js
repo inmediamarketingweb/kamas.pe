@@ -22,7 +22,7 @@ function Mayoristas(){
                             </div>
                         </div>
 
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="img-trapecio-bg"/>
+                        <img src="/assets/imagenes/paginas/mayoristas/item-1.png" alt="" className="img-trapecio-bg"/>
                     </section>
                 </div>
 
@@ -97,21 +97,21 @@ function Mayoristas(){
 
                         <div className="d-grid-3-2-1fr gap-20">
                             <a href="/productos/camas/" title="Camas y cabeceras | Kamas" className="d-flex-column border-r-4 bg-component border-4-r">
-                                <img src="/assets/imagenes/pag-principal/slider/C.png" className="d-flex w-100" alt="" />
+                                <img src="/assets/imagenes/paginas/mayoristas/item-2.png" className="d-flex w-100" alt="" />
                                 <div className="d-flex-center-center padding-20">
                                     <p className="text font-bold">Camas y cabeceras</p>
                                 </div>
                             </a>
 
                             <a href="/productos/colchones/" title="Colchones | Kamas" className="d-flex-column border-r-4 bg-component border-4-r">
-                                <img src="/assets/imagenes/pag-principal/slider/C.png" className="d-flex w-100" alt="" />
+                                <img src="/assets/imagenes/paginas/mayoristas/item-3.png" className="d-flex w-100" alt="" />
                                 <div className="d-flex-center-center padding-20">
                                     <p className="text font-bold">Colchones</p>
                                 </div>
                             </a>
 
-                            <a href="/productos/camas/" title="Dormitorios | Kamas" className="d-flex-column border-r-4 bg-component border-4-r">
-                                <img src="/assets/imagenes/pag-principal/slider/C.png" className="d-flex w-100" alt="" />
+                            <a href="/productos/dormitorios/" title="Dormitorios | Kamas" className="d-flex-column border-r-4 bg-component border-4-r">
+                                <img src="/assets/imagenes/paginas/mayoristas/item-4.png" className="d-flex w-100" alt="" />
                                 <div className="d-flex-center-center padding-20">
                                     <p className="text font-bold">Dormitorios completos</p>
                                 </div>
@@ -123,7 +123,7 @@ function Mayoristas(){
                 <div className="block-container">
                     <section className="block-content">
                         <div className="d-grid-2-1fr gap-20">
-                            <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100" />
+                            <img src="/assets/imagenes/paginas/mayoristas/item-5.png" alt="" className="d-flex w-100" />
 
                             <div className="d-flex-column gap-20">
                                 <p className="block-title">Trabaja directamente con fabricantes</p>

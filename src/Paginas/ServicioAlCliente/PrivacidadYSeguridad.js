@@ -16,7 +16,7 @@ function PrivacidadYSeguridad(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100 border-r-4"/>
+                        <img src="/assets/imagenes/paginas/privacidad-y-seguridad/item-1.png" alt="" className="d-flex w-100 border-r-4"/>
                     </section>
                 </div>
 

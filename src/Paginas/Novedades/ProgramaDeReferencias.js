@@ -15,9 +15,33 @@ function ProgramaDeReferencias(){
                 </div>
 
                 <div className="block-container">
-                    <section className="block-content d-flex-column">
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt=""/>
+                    <section className="block-content">
+                        <div className="d-grid-2-1fr">
+                            <div className="d-flex-column gap-20">
+                                <div className="d-flex-column gap-10">
+                                    <p className="uppercase title font-bold">Programa de referidos KAMAS</p>
+                                    <p className="block-title uppercase text-left">Una buena recomendación tiene su recompensa</p>
+                                    <p className="text">¿Conoces a alguien que busca una cama, un colchón o un dormitorio? Recomienda KAMAS y recibe un beneficio por cada compra válida.</p>
+                                </div>
+                                
+                                <div className="d-flex-center-left gap-10">
+                                    <a href="/" className="button-link button-link-2">
+                                        <p className="button-link-text">Quiero ser parte</p>
+                                    </a>
 
+                                    <a href="/" className="button-link button-link-10">
+                                        <p className="button-link-text">Conoce como funciona</p>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <img src="/assets/imagenes/paginas/influencers/item-11.png" alt="" className="d-flex w-100 border-r-4" />
+                        </div>
+                    </section>
+                </div>
+
+                <div className="block-container">
+                    <section className="block-content">
                         <div className="d-grid-3-1fr padding-20 bg-light-color-2">
                             <div className="d-flex-center-center gap-10">
                                 <span class="material-symbols-outlined super-icon">group</span>
@@ -86,7 +110,7 @@ function ProgramaDeReferencias(){
                 <div className="block-container">
                     <section className="block-content">
                         <div className="d-grid-2-1fr gap-20">
-                            <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="d-flex w-100"/>
+                            <img src="/assets/imagenes/paginas/influencers/item-12.png" alt="" className="d-flex w-100 border-r-4" />
 
                             <div className="d-flex-column-center-left gap-10">
                                 <p className="block-title">Tú recomiendas. Nosotros nos encargamos</p>

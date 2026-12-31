@@ -16,15 +16,7 @@ function TerminosYCondiciones(){
 
                 <div className="block-container">
                     <section className="block-content">
-                        <div className="d-grid-2-1fr">
-                            <div className="d-flex-column-center-left h-100 bg-beige-claro padding-20">
-                                <p className="uppercase color-color-2">Información para tu compra</p>
-                                <p className="block-title color-black-2">Términos y condiciones</p>
-                                <p className="text">Información clara antes, durante y después</p>
-                            </div>
-
-                            <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="w-100 d-flex" />
-                        </div>
+                        <img src="/assets/imagenes/paginas/terminos-y-condiciones/item-1.png" alt="" className="w-100 d-flex" />
                     </section>
                 </div>
 

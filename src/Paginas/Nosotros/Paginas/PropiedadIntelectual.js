@@ -15,15 +15,9 @@ function PropiedadIntelectual(){
                 </div>
 
                 <div className="block-container">
-                    <section className="block-content d-flex-center-center mn-h-350-unset">
-                        <div className="d-flex-column gap-10 margin-right">
-                            <p className="font-bold uppercase title-outfit color-color-2 font-13">Información institucional</p>
-                            <h1 className="block-title color-color-2">Propiedad intelectual</h1>
-                            <p className="title text">Respetamos la creatividad. Cuidamos nuestra identidad</p>
-                        </div>
-
-                        <img src="/assets/imagenes/pag-principal/slider/C.png" alt="" className="img-trapecio-bg"/>
-                    </section>
+                    <div className="block-content">
+                        <img src="/assets/imagenes/paginas/propiedad-intelectual/item-1.png" alt="Propiedad intelectual | Kamas" className="d-flex w-100"/>
+                    </div>
                 </div>
 
                 <div className="block-container">
